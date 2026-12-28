@@ -1,0 +1,206 @@
+\bpage{An exact variational answer for the cube}
+\label{sec:cubedual}
+Use the gap as the unit of length. Write $K=[-1,1]^3$, $k=|\mathbf k|$,
+$\dd\sigma=\dd^3\mathbf k/(2\pi)^3$. A relaxed pair consists of continuous real $Q,P$ of at most polynomial growth, invariant under signed permutations, with inverse transforms supported in $K$ and
+\[
+       Q,P>0,\qquad QP\ge\tfrac14,\qquad
+       E=\int n\,\dd\sigma<\infty,\qquad n=\tfrac12(P+k^2Q-k).
+\]
+The mixed entry is zero. Relaxation drops the rapid approach to the vacuum at large $k$. Denote the regular infimum by $C_{\square}$, as in \cite[Theorem~14]{XI}.
+
+Let $\mathcal D$ consist of the Fourier transforms of real smooth functions compactly supported in $\R^3\setminus K$, averaged over signed permutations. Our convention is $\widehat f(\mathbf k)=\int e^{-i\mathbf k\cdot x}f(x)\,\dd^3x$. Thus the tests are real. For $\alpha,\beta\in\mathcal D$ set
+\[
+       A=k^2+\alpha,\qquad B=1+\beta,\qquad
+       I(A,B)=\frac12\int(\sqrt{AB}-k)\,\dd\sigma .
+\]
+Only nonnegative $A,B$ are admitted. The integral converges absolutely by rapid decay of the perturbations.
+
+\begin{theorem}[Duality and attainment]\label{thm:cubedual}
+\[
+       \boxed{\displaystyle
+       C_{\square}=\min_{\text{relaxed pairs}} E
+                 =\sup_{\alpha,\beta\in\mathcal D,\ A,B\ge0} I(A,B).}
+\]
+Every minimising sequence of relaxed pairs has a subsequence converging to a relaxed minimum in tempered distributions and locally uniformly with all frequency derivatives.
+\end{theorem}
+Weak duality is immediate. The two support conditions kill $\int(\alpha Q+\beta P)\dd\sigma$. The inequality $AQ+BP\ge\sqrt{AB}$ gives $E\ge I(A,B)$. The reverse direction requires some care because the price $k^2$ of field variance vanishes at the origin.
+
+\bpage{Preventing an escape through zero frequency}
+\label{sec:cubecompact}
+\begin{proof}[Proof of Theorem~\ref{thm:cubedual}, compactness]
+Temporarily admit measurable positive pairs satisfying uncertainty almost everywhere, locally integrable with finite energy. Impose only finitely many of the linear conditions
+\[
+               \int gQ\,\dd\sigma=\int gP\,\dd\sigma=0
+                         \qquad(g\in\mathcal D).
+\]
+Retain symmetry. Allow errors in these equations tending to zero. Include a test $g_1$ with $g_1(0)>0$, obtained from a nonnegative spatial bump of positive mass. On a small fixed ball $g_1\ge c>0$. We have
+\[
+               P\le 2n+k,\qquad k^2Q\le 2n+k .
+\]
+A uniform bound on $E$ controls $\int |g_1|Q\,\dd\sigma$ outside the ball. The equation for $g_1$ now bounds the mass of $Q$ inside. This is the only place where an estimate on $k^2 Q$ would lose a possible singular component at zero.
+
+These estimates give a uniform polynomial bound on masses on growing balls. A subsequence of the two measures converges vaguely, hence on Schwartz tests by the tail bounds. Positivity of the matrix with diagonal measures $Q\,\dd\sigma,P\,\dd\sigma$ and off-diagonal entries $\pm i\,\dd\sigma/2$ passes to the limit by testing constant vectors against nonnegative compactly supported functions. The excess measure also stays positive. Its total mass is lower semicontinuous by compact exhaustion.
+
+Choose a sequence $g_1,g_2,\ldots$ dense among the tests, by exhausting the open exterior by compacts and taking smooth approximations there. If every fixed equation holds in the limit, the inverse distributions are supported in $K$ by density and symmetry. Compact spatial support gives entire frequency functions of polynomial growth on real space, by pairing with the exponential times a fixed cutoff. The limiting positive matrix therefore gives the stated pointwise inequalities everywhere. For pairs already supported in $K$, the same cutoff gives convergence of all frequency derivatives locally uniformly. Indeed the exponentials with cutoff and a fixed derivative order range over a compact set of test functions on each bounded frequency ball, and the distributions are uniformly bounded on Schwartz seminorms by the mass estimates.
+\end{proof}
+
+\bpage{The price of finitely many equations}
+\begin{proof}[Proof of Theorem~\ref{thm:cubedual}, separation]
+For the first $m$ tests form the set of vectors $(u,t)$ in $\R^{2m+1}$, where $u$ records the $2m$ integrals for the measurable pairs of the preceding page and $t\ge E$. It is convex by matrix positivity. Take its closure and let $c_m$ be the least ordinate over $u=0$. This is finite by the radial competitor in \cite[Lemmas~3 and~4]{X}, and nonnegative.
+
+If $s<c_m$, strictly separate $(0,s)$ from the closed convex set. The coefficient of the last coordinate is nonnegative because the set contains upward rays. It cannot vanish because there is a point over $0$. Normalise it to one. Absorbing a factor of two in the coefficients, we obtain
+\[
+ s<\inf_{Q,P}\left\{ E+\tfrac12\int(\alpha Q+\beta P)\,\dd\sigma\right\}
+\]
+for $\alpha,\beta$ in the span of the first $m$ tests. Here the infimum runs over all the measurable pairs without any test equations. If $A$ or $B$ were negative anywhere, one variance could grow without bound on a bounded symmetric open set, with the other chosen reciprocally. Taking vacuum values elsewhere would force the infimum to $-\infty$.
+
+For nonnegative $A,B$ the infimum is exactly $I(A,B)$. On a fixed ball minimise with $A+z,B+z$ in place of $A,B$, for $z>0$, taking
+\[
+      Q=\tfrac12\sqrt{(B+z)/(A+z)},\qquad P=1/(4Q).
+\]
+The actual sum $AQ+BP$ lies between $\sqrt{AB}$ and $\sqrt{(A+z)(B+z)}$. Use the vacuum outside the ball, with its locally integrable singularity at zero understood almost everywhere. First let $z$ decrease to zero, then exhaust frequency space. The vacuum contribution to the modified energy on the tail is the integral of $\alpha/(4k)+k\beta/4$, which tends to zero. Weak duality for the closed set gives the other inequality. Thus $c_m$ is exactly the dual supremum restricted to this finite span.
+\end{proof}
+
+\bpage{Closing the relaxation}
+\begin{proof}[Conclusion of Theorem~\ref{thm:cubedual}]
+The numbers $c_m$ increase weakly and are bounded above by every relaxed energy. For each $m$ choose a measurable pair with all $2m$ errors below $1/m$ in modulus and energy below $c_m+1/m$. This is why we closed the set of vectors. Compactness produces a relaxed pair costing at most $\lim c_m$. Consequently the limit is a minimum and equals the full dual supremum. The same compactness argument gives the assertion about minimising sequences.
+
+For the last equality with the regular infimum, dilate a relaxed minimum and a fixed regular radial reference of range one from \cite[Lemmas~3 and~4]{X} by the common factor $q<1$,
+\[
+        (Q,P)\longmapsto (qQ(q\mathbf k),q^{-1}P(q\mathbf k)).
+\]
+Their energies scale by $q^{-4}$. Weight the first pair by
+$|\widehat b((1-q)\mathbf k)|^2$ for a smooth radial nonnegative bump $b$ of unit mass supported in the ball of radius $1/2$. Give the second the complementary weight. Pointwise convexity preserves uncertainty. The autocorrelation enlarges support by at most $1-q$ and the decaying weight restores the vacuum behaviour. After changing variables the sum of the two original integrable excesses dominates the weighted integrand up to a bounded factor for $q$ near one. Dominated convergence gives the claimed equality, as in \cite[p.~32]{XI}.
+\end{proof}
+
+\lead{Why two prices are needed}
+Putting $\alpha=k^2\beta$ merely tests $n$ by a common nonnegative weight. This forgets how the field and momentum share the excess. The dual theorem also permits the two costs to vary separately. On a frequency where $A,B>0$, equality in the local minimisation would require $4QP=1$ and $AQ=BP$. These two equations prescribe both variances. There need not be ordinary functions $A,B$ that achieve the supremum. We shall see why the limiting prices must concentrate.
+
+\feature{A lower bound can now be proved using functions supported outside the permitted region in space. To approach the exact energy one must also approximate the pair of variances from above.}
+
+\bpage{An upper sequence of finite trials}
+\label{sec:cubeupper}
+Choose a fixed relaxed radial pair $(Q_0,P_0)$ of range one with known energy $C_{\rm rad}=\pi^2/30$, the trial of \cite[Theorem~9]{X}. Let $Q_{0,q},P_{0,q}$ be its dilates as above. Fix rational $a>0$ with $16a<1$, and set
+\[
+ w(\mathbf k)=\int_a^{2a}\left(\frac{\sin(tk)}{tk}\right)^8\dd t .
+\]
+Its inverse transform is supported in $K$ by convolution of sphere measures. As in \cite[p.~27]{XI}, it is comparable to $(1+k)^{-8}$. It is positive on compact sets and there are proportionally many full periods in the integral at large $k$.
+
+Use rational $0<q<1$, rational $\tau>0$ and real signed-permutation invariant test functions $f,g$ compactly supported in the interior of $K$. Take the pair
+\[
+     Q_{0,q}+\widehat f+\tau w,\qquad
+     P_{0,q}+\widehat g+\tau w .
+\]
+Retain only strictly positive variances with product strictly greater than $1/4$ everywhere. Their energies are
+\begin{equation}\label{eq:cubeupper}
+     q^{-4}C_{\rm rad}+\frac{g(0)-\Delta f(0)}2
+          +\frac{\tau}2\int (1+k^2)w\,\dd\sigma .
+\end{equation}
+
+\begin{proposition}[Bracketing]\label{prop:cubebracket}
+A countable list of these trials suffices to give upper bounds converging down to $C_{\square}$ by taking successive minima, starting at $C_{\rm rad}$. The lower bounds $c_m$ of the dual problem converge up to the same value.
+\end{proposition}
+\begin{proof}
+Blend a relaxed minimum with the relaxed reference as in the preceding proof but with a bump of radius $1/4$. Relative to the dilated reference, the differences are Schwartz with inverse transforms supported strictly inside $K$. Approximate those two spatial functions from a countable dense list, with errors in the Fourier variables less than $\tau w/2$ by rapid decay. Adding $\tau w$ now gives strict feasibility. The blend costs asymptotically the minimum as $q\uparrow1$ and the extra cost tends to zero as $\tau\downarrow0$ by integrability of $(1+k^2)w$.
+\end{proof}
+
+\bpage{What finite certification would require}
+\label{sec:cubecert}
+Here is one way to make the two lists precise. Take finite rational linear combinations of translates and positive dilates, also rational, of the bump $\exp[-1/(1-|x|^2)]$ on $|x|<1$, extended by zero. Average over signed permutations. Keep each closed supporting ball inside the prescribed open set. Approximate identities followed by Riemann sums approximate any fixed smooth compact test in any prescribed finite number of derivatives on a common compact. Rational coefficients suffice by perturbation.
+
+For the lower list it suffices to test rational combinations with $A,B$ strictly positive. Indeed $A_0=k^2+\epsilon g_1$ is positive everywhere for sufficiently small positive rational $\epsilon$, by positivity near zero and boundedness elsewhere. Mix any admissible prices with $(A_0,1)$ and then approximate strictly feasible coefficients. The positive lower margins persist. The objective converges by dominated convergence, using
+\[
+ |\sqrt{AB}-k|\le (|\alpha|+k^2|\beta|+|\alpha\beta|)/k
+                       \qquad(k>0).
+\]
+
+For each trial the tail signs reduce to estimates on the known perturbations. For example $(1+k^2)^5|\widehat f|\le\|(1-\Delta)^5 f\|_1$, and $w$ has an explicit positive lower bound of order $k^{-8}$ by counting periods. Beyond a sufficiently large radius both upper perturbations including $\tau w$ are positive. The corresponding dual signs follow from the same decay. The remaining sign tests concern strict inequalities on compact balls. Subdivision with convergent enclosures suffices. For the reference at the origin one can use the even divided differences of \cite[p.~19]{X} before dividing by $k^2$. Bounds on the resulting integrals are detailed below.
+
+A search can interleave refinements across candidates so that a test at exact equality never holds up another. Integrate certified trials with outward error bounds, using the preceding tail estimates in the dual and \eqref{eq:cubeupper} in the primal. Taking running upper and lower bounds gives arbitrarily narrow intervals in principle. No useful bound on the running time or on the index needed for a given precision is asserted.
+
+\bpage{Removing the apparent singularity in the test}
+The following details make the upper list independent of a numerical decision at zero frequency. In the radius $2\pi$ convention of \cite[pp.~18--21]{X}, before rescaling to range one, put $y=k^2$, $S(y)=(\sin(\pi\sqrt y)/(\pi\sqrt y))^2$ by its entire series. Define
+\[
+ W(y)=S(y)/3,\qquad
+ V(y)=\frac2\pi\int_0^\infty
+           \frac{y+t^2 S(y)/S(-t^2)}{y+t^2}\,\dd t .
+\]
+The two reference entries at this scale are $(V-W)/(2y)$ and $(V+W)/2$. Indeed $S(-t^2)=(\sinh(\pi t)/(\pi t))^2$ and this is the continuation formula of \cite[p.~19]{X}. At $y=0$, $V(0)=W(0)=1/3$ by integrating the exponential series for $1/\sinh^2(\pi t)$. On a bounded $t$ interval the integrand before the prefactor is identically
+\[
+ 1+\frac{t^2}{S(-t^2)}
+       \int_0^1 S'(-t^2+u(y+t^2))\,\dd u.
+\]
+This expression and its first $y$ derivative are enclosed by convergent power series with factorial tails on compacts. For $y$ in a fixed nonnegative compact interval the original integrand and its first $y$ derivative on $t\ge1$ are bounded by a computable multiple of $t^{-2}+t^2e^{-2\pi t}$, by the explicit denominator. Use
+\[
+   \frac{V(y)-W(y)}{2y}
+       =\frac12\int_0^1 [V'(uy)-W'(uy)]\,\dd u
+\]
+also at zero. Thus both entries admit uniform enclosures of arbitrary precision on bounded real balls. Scaling from range $2\pi$ to one uses the factor $1/(2\pi)$.
+
+The smooth test functions require only finite derivative bounds. Differentiation on the open unit ball gives polynomials in the coordinates and $(1-|x|^2)^{-1}$ times the original exponential, bounded up to the boundary using $s^m e^{-s}$ on $s\ge1$. This also provides bounds for integration by parts and errors of quadrature. These observations specify a convergent procedure. They do not provide numerical evidence of its speed.
+
+\bpage{The support of a limiting price}
+\label{sec:cubecontact}
+\begin{theorem}[A common set of contact frequencies]\label{thm:cubecontact}
+There is a positive measure $\mu$ with uniformly bounded mass on unit balls whose support $S$ meets every ball of some fixed radius. For any relaxed minimum $(Q_*,P_*)$ and every relaxed pair $(Q,P)$,
+\begin{equation}\label{eq:cubegap}
+ E-C_{\square}=\frac12\int\left(
+        \frac{QP-1/4}{Q}+\frac{(Q-Q_*)^2}{4Q Q_*^2}
+                              \right)\dd\mu .
+\end{equation}
+All minima agree on $S$, and $4Q_*P_*=1$ there. Yet $S$ has zero three-dimensional Lebesgue measure.
+\end{theorem}
+
+\begin{proof}[Proof, extracting the measure]
+Choose a sequence of admissible prices with $I(A_j,B_j)\to C_{\square}$. For a nonnegative Schwartz function $H=|\widehat h|^2$ bounded below by one on the unit ball, take $h$ smooth and supported sufficiently close to zero that the inverse transform of $H$ is supported inside $K$. This is possible by concentrating and rescaling a bump. For every translate $H_y(\mathbf k)=H(\mathbf k-y)$,
+\[
+ \int H_y B_j\,\dd\sigma=\int H\,\dd\sigma,\qquad
+ \int H_y A_j\,\dd\sigma=\int H_y k^2\,\dd\sigma=O(1+|y|^2).
+\]
+The inverse transforms have unchanged support under translation in frequency. Thus along a subsequence $A_j\dd\sigma,B_j\dd\sigma$ converge vaguely and on Schwartz tests to positive measures $\nu,\mu$. The first identity persists. By rapid decay of $H$ and the uniform unit-ball bound, the contribution outside a sufficiently large ball about $y$ is smaller than half this positive constant uniformly in $y$. This proves the assertion about holes in $S$.
+
+For any minimum, the integral of
+$A_jQ_*+B_jP_*-\sqrt{A_jB_j}$ tends to zero. The integrand dominates $(\sqrt{A_jQ_*}-\sqrt{B_jP_*})^2$. Cauchy--Schwarz on compact sets gives $Q_*\dd\nu=P_*\dd\mu$. On every compact subset of $4Q_*P_*>1$, the integrand also dominates a fixed positive multiple of $A_jQ_*+B_jP_*$. Thus both measures are supported on the contact set.
+\end{proof}
+
+\bpage{Passing from smooth tests to actual competitors}
+\label{sec:cubetail}
+\begin{proof}[Proof of Theorem~\ref{thm:cubecontact}, tails]
+For a relaxed pair put $v=(P-k^2Q)/2$. We have
+\[
+       v^2\le n^2+kn,\qquad
+       \sum_{m\in\mathbb Z^3}\sup_{m+[0,1]^3} n <\infty.
+\]
+The first assertion follows by multiplying the variances. For the second, take $U$ the Fourier transform of a smooth compact cutoff equal to one near $K$, and write $*$ for convolution with measure $\dd\sigma$. Since $k/2+n$ has inverse support in $K$,
+\[
+         n=U*n+\tfrac12(U*k-k).
+\]
+The first term has summable local suprema by integrability and the uniform summability of translated Schwartz tails. The second decreases faster than any power at infinity. Indeed $U$ has mass one and every higher moment zero. Taylor expand $|\mathbf k-\mathbf h|$ for $|\mathbf h|<k/2$, where its derivatives of order $l$ are bounded by a constant times $k^{1-l}$, and use rapid decay on the complement, including the omitted polynomial tails.
+
+Write $R=P_*/Q_*$ on $S$. It is bounded on compact sets and at large $k$ satisfies
+\[
+          |R/k^2-1|\le c\sqrt{n_*/k}.
+\]
+Indeed $k^2Q_*=k/2+n_*-v_*$ and $|v_*|\le\sqrt{n_*^2+kn_*}$. Use $\Delta$ here for the difference from the minimum, and abbreviate $F_q(\mathbf k)=F(q\mathbf k)$ for $1/2\le q<1$. Then
+\begin{align*}
+ qR(\Delta Q)_q+q^{-1}(\Delta P)_q
+  &=q^{-1}\big[(1+R/k^2)(\Delta n)_q
+               +(1-R/k^2)(\Delta v)_q\big]\quad(k>0).
+\end{align*}
+On the tail its absolute value is bounded by a constant times $n_*+n_q+(n_*)_q$ by the preceding estimates and $2ab\le a^2+b^2$. Their integrals against $\mu$ have uniformly vanishing tails as the radius increases. Indeed each contracted unit cube meets a bounded number of unit cubes, with uniformly bounded overlap in this count.
+\end{proof}
+
+\bpage{What the contacts determine}
+\begin{proof}[Conclusion of Theorem~\ref{thm:cubecontact}]
+Multiply the two dilated differences $q(\Delta Q)_q,q^{-1}(\Delta P)_q$ by $\chi_q=|\widehat b((1-q)\mathbf k)|^2$ as in the regularisation proof. They become Schwartz functions with inverse support in $K$. The identities defining the limiting measures give
+\[
+ \int \chi_q\big[qR(\Delta Q)_q+q^{-1}(\Delta P)_q\big]\,\dd\mu
+       =2q^{-1}\int\chi_q(\Delta n)_q\,\dd\sigma .
+\]
+Let $q\uparrow1$. The previous tail estimate and local uniform convergence apply on the left. A change of variable and dominated convergence apply on the right. Thus twice the energy difference equals $\int[ R\Delta Q+\Delta P]\dd\mu$. On $S$ use $P_*=1/(4Q_*)$ and complete the square to obtain \eqref{eq:cubegap}. Continuity and nonnegativity show that all minima coincide on $S$.
+
+Finally $4Q_*P_*-1$ is real analytic and cannot vanish identically. Otherwise on every complex line through zero in a real direction, analytic continuation makes $Q_*$ zero-free with reciprocal $4P_*$. Both have at most polynomial times exponential growth by compact support. Hence the harmonic function $\log|Q_*|$ on each line grows in modulus at most linearly. Its second derivatives vanish by the interior estimates on discs of increasing radii. Evenness makes it constant, so the entire function on each line is constant. Constant variances have infinite energy. A nonzero real analytic function here has a null zero set, by the isolated zeros in one variable and induction using Fubini on slices through a nonzero value. Thus $S$ is null.
+\end{proof}
+
+\lead{Partial rigidity}
+No ordinary dual pair attains the supremum. Otherwise the constant sequence would give $\dd\mu=B\dd\sigma$, impossible since $B\to1$. If the two inverse differences of two minima are supported in $K/2$, the minima coincide everywhere. Indeed $|\Delta Q|^2$ has inverse support in $K$ and summable local suprema by the estimates on $v,n$ at infinity. Its integrals against $B_j\dd\sigma$ equal its integral against $\dd\sigma$ by disjoint supports. They tend to zero by convergence on compacts, the unit-ball bound and agreement on $S$. Hence $\Delta Q=0$. Now $\Delta P=2\Delta n$, so the same argument applies to $|\Delta P|^2$. No unrestricted uniqueness assertion follows.

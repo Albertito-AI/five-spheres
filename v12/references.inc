@@ -1,0 +1,2 @@
+\bibitem{noise} A. Eftekharzadeh, J. D. Bates, A. Roura, P. R. Anderson and B. L. Hu. Noise kernel for a quantum field in Schwarzschild spacetime under the Gaussian approximation. \emph{Physical Review D} 85 (2012), 044037. \href{https://arxiv.org/abs/1011.4903v2}{arXiv:1011.4903v2}, equation (2.9) and Appendix. The conformal transformation there is exact.
+\bibitem{KM} I. Khavkine and V. Moretti. Algebraic quantum field theory in curved spacetime and quasifree Hadamard states, an introduction. \href{https://arxiv.org/abs/1412.5945}{arXiv:1412.5945}, Theorems 7 and 9.

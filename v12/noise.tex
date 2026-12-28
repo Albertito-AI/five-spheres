@@ -1,0 +1,132 @@
+\bpage{The energy in a single laboratory}
+\label{sec:noise}
+An integral over every point of a spatial section is of little use to an observer with a horizon. We shall measure a quadratic field in a bounded region of \emph{spacetime}. The averaging in time will have an essential part in the argument.
+
+Use gap units throughout this calculation. Put $t=\eta/\delta$, $x=\mathbf x/\delta$, and write $\phi(t,x)$ for the rescaled flat field, multiplied by $\delta$ to give its dimensionless form. Fix $F\in C_c^\infty((0,\infty)\times\R^3)$ nonnegative, of integral one. The observable is
+\begin{equation}\label{eq:window}
+ X_F=\int F(t,x)\,{:}\left[
+ \tfrac12(\dot\phi^2+|\nabla\phi|^2)-\tfrac16\Delta(\phi^2)
+ \right]{:}\,\dd t\,\dd^3x ,
+\end{equation}
+where the dot here denotes $\partial_t$ and the colons use flat vacuum subtraction. The last term disappears from the homogeneous mean $E$. Discarding it from the variance would require a separate argument.
+
+On the expanding spacetime this tests the fluctuating comoving orthonormal energy density multiplied by $\delta^4 a^4$. The two covariant indices supply a conformal factor $a^{-2}$ in the centred stress and the two unit vectors another $a^{-2}$, by \cite[equation (2.9) and Appendix]{noise}. The local geometric subtraction is deterministic. The calculation below uses no approximation of the two-point function.
+
+\lead{Which observers have the same variance?}
+If a single lifted past contains the support of $F$, equality of the local quasifree states implies equality of the variances. Indeed their two-point distributions agree there, so the Wick contractions defining the smeared second moment agree as well. Each connected contraction multiplies two differentiated two-point functions with the \emph{same} ordering of their spacetime arguments. The wavefront covectors at the first argument have a common time orientation, so cannot sum to zero. Thus these products are well defined even across coincidence \cite[Theorems 7 and 9]{KM}. For a fixed window this containment holds eventually if $T/\delta\to\infty$. One may take an apex later than $\sup_{\mathrm{supp}\,F}(t+|x|)$ in gap units. The window in physical coordinates varies along such a sequence.
+
+\bpage{A comparison uniform in squeezing}
+Use the conventions $k=|\mathbf k|$, $s_{\mathbf k}=\mathbf k/k$, $\dd\sigma_{\mathbf k}=\dd^3\mathbf k/(2\pi)^3$ and
+\[
+ \widehat F(u,z)=\int F(t,x)e^{iut-iz\cdot x}\,\dd t\,\dd^3x,\qquad
+ A_F(s)=\int|\widehat F(s\cdot z,z)|^2\,\dd\sigma_z .
+\]
+On the unit sphere $A_F$ is continuous and bounded above and strictly away from zero, by rapid decay and $\widehat F(0,0)=1$. Let
+\[
+ J_F=\int A_F(s_{\mathbf k}) k\, n(\mathbf k)\,\dd\sigma_{\mathbf k},
+ \qquad \mathcal V_F=\operatorname{Var}(X_F).
+\]
+
+\begin{theorem}[Local stress and the spectral moment]\label{thm:noise}
+For centred, homogeneous, inversion invariant quasifree states with the regularity of \cite{XI}, there is a constant $b_F$ independent of the state such that
+\[
+                \sqrt{\mathcal V_F}\ \ge\ \sqrt{J_F}-b_F(1+E).
+\]
+If the initial field covariance has spatial support in a fixed bounded set $D$, there is also a uniform upper estimate
+\[
+                \sqrt{\mathcal V_F}\ \le\ \sqrt{2J_F}+b_{F,D}(1+E).
+\]
+The bounds allow mixed states and nonzero symmetrised field--momentum covariance. No optimality of the factor $2$ is asserted.
+\end{theorem}
+
+\lead{The source of the high frequency term}
+A pair of quanta created from the vacuum enters with the sum of their frequencies. A transition between occupied and available modes enters with their difference. Arbitrarily high frequencies can have a small difference. The latter part survives smooth averaging. A priori, interference in a squeezed state could still remove it. The positivity needed to prevent this lies in one particular part of the energy.
+
+\bpage{Removing the low modes from the lower bound}
+\begin{proof}[Proof of Theorem~\ref{thm:noise}, mode decomposition]
+Use plane waves $e^{-ikt+i\mathbf k\cdot x}/\sqrt{2k}$ with annihilators $a_{\mathbf k}$ and their conjugates, integrated against $\dd\sigma_{\mathbf k}$. Let $\delta_\sigma$ denote the delta function relative to this measure. Then
+\begin{align*}
+ \langle a_{\mathbf k}^\dagger a_{\mathbf l}\rangle
+  &= N_{\mathbf k}\delta_\sigma(\mathbf k-\mathbf l),&
+ \langle a_{\mathbf k}a_{\mathbf l}\rangle
+  &= M_{\mathbf k}\delta_\sigma(\mathbf k+\mathbf l),\\
+ kN_{\mathbf k}&=n(\mathbf k),&
+ |M_{\mathbf k}|^2&\le N_{\mathbf k}(1+N_{\mathbf k}).
+\end{align*}
+These identities follow by writing $a$ in terms of the two initial data. In particular $M=(kQ-P/k)/2+iB_{\rm mix}$, and the last estimate is the uncertainty inequality. Both densities are even. We only use the separated oscillator terms away from $k=0$.
+
+Split the field at $k=1$. The two parts commute and have zero cross covariance, since the cut respects inversion. The centred low quadratic, high quadratic and cross term in \eqref{eq:window} are mutually orthogonal in the state norm $\|Y\|_2^2=\langle Y^\dagger Y\rangle$, by Wick's rule. Thus the high quadratic alone gives a lower bound on the variance.
+
+Within $k,l\ge1$, the number preserving kernel multiplying $a_{\mathbf k}^\dagger a_{\mathbf l}$ is $H+R$, and the pair term is $\tfrac12 S a_{\mathbf k}a_{\mathbf l}$ plus its adjoint, each with both measures understood. Substitution gives
+\begin{align*}
+ (H,R)(\mathbf k,\mathbf l)&=
+ \frac{\widehat F(k-l,\mathbf k-\mathbf l)}{2\sqrt{kl}}
+ \left(kl+\mathbf k\cdot\mathbf l,\ \tfrac13 |\mathbf k-\mathbf l|^2\right),\\
+ S(\mathbf k,\mathbf l)&=\frac{\widehat F(-k-l,-\mathbf k-\mathbf l)}{2\sqrt{kl}}
+ \left(-kl-\mathbf k\cdot\mathbf l+\tfrac13|\mathbf k+\mathbf l|^2\right).
+\end{align*}
+One may first work in bounded frequency bands. The estimates below justify passage to the limit by absolute convergence of the contracted integrals.
+\end{proof}
+
+\bpage{A positive term that squeezing cannot undo}
+\begin{proof}[Proof of Theorem~\ref{thm:noise}, number preserving part]
+Write $Y_U$ for the centred number preserving quadratic with Hermitian kernel $U$. In all double integrals on this page both frequencies are at least one, with product measure $\dd\sigma_{\mathbf k}\dd\sigma_{\mathbf l}$ suppressed. Wick's rule gives
+\begin{align*}
+ \|Y_U\|_2^2 &= I_U+L_U,\\
+ I_U &=\iint |U(\mathbf k,\mathbf l)|^2 N_{\mathbf k}(1+N_{\mathbf l}),\\
+ L_U &=\iint U(\mathbf k,\mathbf l) U(-\mathbf k,-\mathbf l)
+                         \overline{M_{\mathbf k}}M_{\mathbf l}.
+\end{align*}
+Cauchy--Schwarz, inversion and exchange of the momenta give $|L_U|\le I_U$. Indeed the two factors can be taken as $|U(\mathbf k,\mathbf l)|\sqrt{N_{\mathbf k}(1+N_{\mathbf l})}$ and $|U(-\mathbf k,-\mathbf l)|\sqrt{N_{\mathbf l}(1+N_{\mathbf k})}$.
+
+More is true of $H$. It is a Gram kernel, obtained by integrating the time and space derivatives of the plane waves against the positive weight $F$. Its pointwise product with its simultaneously inverted kernel is again a Gram kernel, by taking tensor products. Consequently $L_H\ge0$, even for complex $M$. The argument works on each bounded band and passes to the limit by the preceding estimate. Thus
+\[
+                       I_H\le\|Y_H\|_2^2\le 2I_H .
+\]
+No such sign is assumed for the improved stress as a whole.
+
+The contribution to $I_H$ containing two factors $N$ is at most $E^2$, since $|H|\le\sqrt{kl}$. For the part linear in $N$ we shall use
+\begin{equation}\label{eq:noiseprincipal}
+  \int_{l\ge1}|H(\mathbf k,\mathbf l)|^2\dd\sigma_{\mathbf l}
+       =k^2 A_F(s_{\mathbf k})+O_F(k)\qquad(k\ge1).
+\end{equation}
+The integrated remainder is $O_F(E)$. The omitted part of $J_F$ below one is also $O_F(E)$.
+\end{proof}
+
+\bpage{What the averaging suppresses}
+\begin{proof}[Proof of Theorem~\ref{thm:noise}, error estimates]
+For \eqref{eq:noiseprincipal} put $z=\mathbf k-\mathbf l$. If $k\ge2$ and $|z|\le k/2$, then
+\[
+ k-l=s_{\mathbf k}\cdot z+O(|z|^2/k),\qquad
+ \frac{(kl+\mathbf k\cdot\mathbf l)^2}{4kl}=k^2+O(k|z|).
+\]
+Both $\widehat F$ and its frequency derivative decay faster than any power of $1+|z|$, uniformly in the first argument. The mean value theorem gives an integrated error $O_F(k)$. Outside this ball use $|H|^2\le kl|\widehat F|^2$ and $l\le k+|z|$ to bound both tails. The range $1\le k\le2$ is bounded directly. This proves \eqref{eq:noiseprincipal} and hence
+\[
+                   I_H=J_F+O_F(E+E^2).
+\]
+
+For the improvement term, $|R|$ is bounded by a rapidly decreasing function of $|\mathbf k-\mathbf l|$ on the high band. As $\int_{k\ge1}N_{\mathbf k}\dd\sigma_{\mathbf k}\le E$, this gives $I_R=O_F(E+E^2)$. For the pair term, $|S|$ decays faster than any power of $1+k+l$ by time averaging. If $Z$ denotes the centred annihilation part, Wick contraction gives
+\[
+ \|Z\|_2^2=\tfrac12\iint |S|^2 N_{\mathbf k}N_{\mathbf l},\qquad
+ \|Z^\dagger\|_2^2=\tfrac12\iint |S|^2 (1+N_{\mathbf k})(1+N_{\mathbf l}).
+\]
+The disconnected anomalous terms cancel upon centring. Both integrals are $O_F((1+E)^2)$.
+
+Using the triangle inequality and its reverse on $Y_H+Y_R+Z+Z^\dagger$ proves the stated lower bound and the desired upper bound for the high part. The argument has retained all possible destructive interference between these four terms.
+\end{proof}
+
+\bpage{How the spatial support controls soft modes}
+\begin{proof}[Conclusion of Theorem~\ref{thm:noise}]
+The energy controls $k^2Q$ but does not directly control $Q$ near zero. Choose a real smooth unit-mass bump $b$ so narrow that $|\widehat b|\ge1/2$ on the unit ball, and a fixed translation $y$ so far away that the autocorrelation of $b$ shifted by $y$ misses $D$. By the support hypothesis,
+\begin{align*}
+ \int |\widehat b|^2 Q\,\dd\sigma
+ &=\int |\widehat b|^2(1-\cos(\mathbf k\cdot y))Q\,\dd\sigma\\
+ &\le \tfrac12 |y|^2\int |\widehat b|^2(k+2n)\,\dd\sigma
+   =O_D(1+E).
+\end{align*}
+Consequently the integral of $Q+P+|B_{\rm mix}|+1$ on $k<1$ is $O_D(1+E)$, by $P\le k+2n$ and the determinant inequality. On any fixed compact time interval all low field covariances and their derivatives of fixed order have the same bound. Indeed the propagators $\cos(kt)$ and $\sin(kt)/k$ and their time derivatives are bounded there. Wick's rule bounds the variance of the low quadratic by $O_{F,D}((1+E)^2)$.
+
+For the cross term, expand the two derivatives in the improvement by the product rule. Every variance integral contains one low covariance with bounded derivatives times the two compact windows, paired with one high covariance. The former product has Fourier transform bounded by $C_{m,F,D}(1+E)(1+k)^{-m}$ at the high plane-wave arguments, for any $m$, by integration by parts. The latter brings at most a fixed polynomial in $k$ times $1+N_{\mathbf k}+|M_{\mathbf k}|$. Since $|M|\le N+1/2$, taking $m$ large bounds this variance by $O_{F,D}((1+E)^2)$ as well. Adding the three orthogonal contributions concludes the proof.
+\end{proof}
+
+\feature{At bounded mean energy and fixed bounded support, controlling the local variance in any one such window is equivalent to bounding the first frequency moment of the excess energy. Only the implication from noise to moment needs no support assumption.}

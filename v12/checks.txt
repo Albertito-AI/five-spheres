@@ -1,0 +1,16 @@
+Stress audit passed for 24 finite Gaussian systems, including pure squeezing.
+Lattice lower limit 0.195710164775, radial upper comparison 0.328986813370
+M =  2   lower test 0.1196152862
+M =  3   lower test 0.1478613459
+M =  4   lower test 0.1608500746
+M =  6   lower test 0.1731092825
+M =  8   lower test 0.1789882393
+M = 12   lower test 0.1847097864
+M = 16   lower test 0.1875138339
+M = 24   lower test 0.1902812960
+M = 32   lower test 0.1916515967
+M = 48   lower test 0.1930130979
+M = 64   lower test 0.1936905849
+M = 96   lower test 0.1943659154
+Algebraic test only, without a spatial support claim. Dilation and uncertainty identities passed.
+Comparison measure checked over seven doubling ranges.

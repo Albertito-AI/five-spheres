@@ -1,0 +1,23 @@
+\bpage{An independent check from the contact frequencies}
+One can see why a finite first moment is impossible without using the repair lemma. Take a relaxed minimum and write $R=P_*/Q_*$ on $S$ as in Theorem~\ref{thm:cubecontact}. For $s>0$ define on $S$
+\[
+ G(s,\mathbf k)=sR(\mathbf k)Q_*(s\mathbf k)
+                      +s^{-1}P_*(s\mathbf k)-2P_*(\mathbf k).
+\]
+This is nonnegative for every $s$ by uncertainty and $4Q_*P_*=1$ on $S$. Thus $G(1,\mathbf k)=\partial_sG(1,\mathbf k)=0$. On the other hand, the dilate for $s\le1$ is a competitor. Equation~\eqref{eq:cubegap} gives
+\[
+             \int G(s,\mathbf k)\dd\mu=2C_{\square}(s^{-4}-1),
+\]
+whose left derivative at one is $-8C_{\square}$. Where is the missing derivative?
+
+For $1/2\le s\le1$ the only varying part at large $k$ is
+\[
+ \frac1s\big[(1+R/k^2)n_*(s\mathbf k)+(1-R/k^2)v_*(s\mathbf k)\big].
+\]
+Using $|1-R/k^2|\lesssim\sqrt{n_*/k}$ on $S$, estimate \eqref{eq:local} and $2ab\le a^2+b^2$ give
+\[
+       |\partial_s G|\lesssim k\,[W(\mathbf k)+W(s\mathbf k)] .
+\]
+At bounded frequencies use smoothness directly. If $J$ were finite, $(1+k)W$ would be integrable against Lebesgue measure by its definition. The displayed majorants would then have uniformly vanishing tails against $\mu$. Indeed partition into unit cubes, use the bounded mass of each and compare a supremum of $W$ to its average on each contracted cube by local comparability. The contracted cubes have volume at least $1/8$, disjoint interiors and distances from zero growing at least half as fast.
+
+The mean value integral and compact exhaustion would now permit differentiation from below at one, giving zero. This contradicts the strictly negative derivative. The discrepancy is carried by frequencies leaving every bounded region. This argument detects divergence, while the variation above determines its order.

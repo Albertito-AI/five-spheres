@@ -1,0 +1,40 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Where does the last bit of energy go?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d42;background:#f5f4f0;font:17px/1.55 Georgia,serif}
+main{margin:0 auto;max-width:940px;padding:clamp(15px,4vw,48px)}header,small,label,strong,button,output,footer{font-family:system-ui,sans-serif}
+header,footer{color:var(--a);font-size:13px;font-weight:660;letter-spacing:.09em}header{border-bottom:1px solid #ccd3d3;padding-bottom:16px}h1{font-size:clamp(32px,5vw,48px);line-height:1.13;margin:24px 0 10px}p{margin:10px 0 18px}section{padding:clamp(14px,3vw,25px);background:white;border-radius:12px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}label,output{font-weight:640;font-size:14px}output{float:right;color:var(--a)}input{display:block;accent-color:var(--a);width:100%;margin:13px 0 8px}
+svg{display:block;margin:12px auto;width:100%;max-width:680px}svg text{font:16px system-ui;fill:#152d42}strong{font-size:24px;color:var(--a);display:block}
+button{background:var(--a);color:white;border:0;font-weight:620;padding:11px 16px;border-radius:5px;cursor:pointer}
+small{display:block;font-size:14px}footer{letter-spacing:0;margin-top:18px}a{color:inherit}button:focus-visible{outline:3px solid #d48c48;outline-offset:2px}
+@media(max-width:580px){.controls,.grid{grid-template-columns:1fr} body{font-size:16px}svg text{font-size:20px}}
+</style>
+<body style="--a:#00635c"><main><header>ATLAS OPEN MATHEMATICS &nbsp; / &nbsp; FIVE SPHERES XII</header><h1>Where does the last bit of energy go?</h1><p>Change the cubic support and count more sites in the alternating lattice test. The shaded interval separates a necessary lower bound from the radial comparison. Its width is not a measured saving.</p>
+<section><div class="controls"><label>Sites per edge, M<output id="a0v"></output><input type="range" id="a0" min="2" max="40" step="1" value="12"></label><label>Support half-width, δ<output id="a1v"></output><input type="range" id="a1" min="0.5" max="3" step="0.05" value="1"></label><label>Frequency doublings<output id="a2v"></output><input type="range" id="a2" min="1" max="16" step="1" value="7"></label></div><svg id="plot" viewBox="0 0 520 220" role="img" aria-label="Bounds on the density and contributions of successive frequency ranges to a comparison first moment."></svg>
+<div class="grid" aria-live="polite"><div><small>Finite lower bound on density</small><strong id="left"></strong></div><div><small>Radial infimum at this gap</small><strong id="right"></strong></div></div><p id="note"></p>
+<button id="reset">Restore example</button></section><p>The first panel evaluates the alternating sum in section 4 directly. No numerical value of the cubic optimum has been assumed. The second panel uses radial mass du/u² above one as a comparison. The paper proves the same order of growth for the least first moment and stress variance, with unknown multipliers.</p>
+<footer>Albert Tan Sin Hon · 28 December 2026 · <a href="https://github.com/Albertito-AI/five-spheres/tree/main/v12">Source and paper</a> · CC BY 4.0 / MIT</footer></main>
+<script>
+const el=id=>document.getElementById(id), txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>', rect=(x,y,w,h,col)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+col+'"/>'
+const controls=[...document.querySelectorAll('input')];
+const run=()=>{let args=controls.map(a=>{el(a.id+'v').textContent=a.value;return Number(a.value)});update(...args)}
+controls.forEach(c=>c.oninput=run);el('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);run()}
+
+function update(M,d,j){
+ let total=0;
+ for(let x=0;x<M;x++)for(let y=0;y<M;y++)for(let z=0;z<M;z++){
+   let n=x*x+y*y+z*z;if(n===0)continue;
+   let s=(x+y+z)%2?-1:1;
+   total+=s*(x?2:1)*(y?2:1)*(z?2:1)*(1-x/M)*(1-y/M)*(1-z/M)/(n*n)
+ }
+ const c=-total/(2*Math.PI**2),r=Math.PI**2/30,lo=c/d**4,hi=r/d**4,u=25+460*c/r;
+ el('left').textContent=lo.toFixed(8);el('right').textContent=hi.toFixed(8);
+ let plot=txt(20,22,'Density, rescaled to the radial value')+rect(25,39,460,21,'#dde4db')+rect(25,39,u-25,21,'#00635c')+rect(25+460*.195710164775/r,32,3,36,'#a44225')+txt(25,89,'0')+txt(372,89,'Radial limit')+txt(20,133,'First moment by octave');
+ for(let i=0;i<16;i++)plot+=rect(24+29*i,152,25,38,i<j?(i%2?'#152d42':'#00635c'):'#e3e8e9')
+ el('plot').innerHTML=plot;
+ el('note').textContent='The red mark is the infinite lattice bound '+(.195710164775/d**4).toFixed(8)+'. At cutoff '+(2**j)+', the comparison tail above it has mass '+(2**-j).toPrecision(4)+'. The first moment below it reaches '+(j*Math.log(2)).toFixed(5)+' because each coloured bar adds log 2.'
+}
+
+run()
+</script></body></html>

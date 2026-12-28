@@ -1,0 +1,149 @@
+\bpage{The energy in each range of frequencies}
+\label{sec:scales}
+The value of an infimum leaves an elementary physical question unanswered. Where must the energy be put? A small amount at very high frequency can contribute much more to the fluctuations than to the mean. We shall need estimates uniform over every way of approaching the infimum.
+
+Write $C=C_{\square}$ throughout this argument, $E=\int n\,\dd\sigma$,
+$\Delta=E-C$, $J=\int k n\,\dd\sigma$ and
+$H(R)=\int_{k>R}n\,\dd\sigma$. Put $v=(P-k^2 Q)/2$.
+The class is the relaxed one of Theorem~\ref{thm:cubedual}. Fix an upper bound $E_0>C$ on $E$. Constants in estimates may depend on it and the fixed cutoffs, never on the particular pair. The notation $\lesssim$ permits a fixed positive multiplier.
+
+\begin{theorem}[A compulsory tail]\label{thm:tail}
+There are $a,b,c,c_0,R_0>0$, with $a<1<b$, such that
+\begin{align}
+ H(R)&\lesssim R^{-1}+\Delta &&(R\ge1),\label{eq:upperH}\\
+ \int_{aR<k<bR} n\,\dd\sigma&\ge c/R
+      &&(R_0\le R,\ R\Delta\le c_0).\label{eq:lowerH}
+\end{align}
+In particular every relaxed minimiser has $H(R)\asymp R^{-1}$. Its moment of order $s\ge0$ is finite precisely for $s<1$. No regular minimiser exists. More quantitatively, as $\epsilon\downarrow0$,
+\begin{equation}\label{eq:logJ}
+ \inf\{J:\ \text{regular pair},\ E\le C+\epsilon\}
+                   \asymp\log(1/\epsilon).
+\end{equation}
+\end{theorem}
+Here $\asymp$ bounds a ratio above and below by positive constants. It makes no claim of convergence of that ratio. The theorem concerns the supported construction. Periodic agreement alone supplies no box support for the cover kernels.
+
+\bpage{Exchanging the distant frequencies}
+\begin{proof}[Proof of the upper tail estimate]
+Take a smooth, nonnegative radial probability density supported in a ball of radius $\rho/2$, $0<\rho<1$. Let $\chi$ be the squared modulus of its Fourier transform. Thus $\chi(0)=1$, $0\le\chi\le1$, $\chi$ is Schwartz and $1-\chi(z)\lesssim |z|^2$. On $|z|\ge1$ we have $\sup\chi<1$, by the strict triangle inequality and decay.
+
+Choose a fixed regular competitor with spectrum $n_0$. At each frequency mix the original pair with this reference, giving the original weight $\chi(h\mathbf k)$ for $0<h<1$. The matrix inequality survives by convexity. In space the supports grow by at most $\rho h$ in each direction. Compress them back by the factor $(1+\rho h)^{-1}$. This multiplies energy by $(1+\rho h)^4$, and restores a regular pair even when the original was relaxed. Therefore
+\[
+ \int(1-\chi(h\mathbf k))n\,\dd\sigma
+ \le E-\frac{C}{(1+\rho h)^4}
+       +\int(1-\chi(h\mathbf k))n_0\,\dd\sigma
+ \le\Delta+4\rho Ch+O(h^2).
+\]
+Set $h=1/R$. This proves \eqref{eq:upperH}, enlarging the constant at $R=1$.
+\end{proof}
+
+For a relaxed minimiser the same construction gives regular energy at most $C+O(h)$ and first moment $O(1+\log(1/h))$. Indeed the moment up to $1/h$ is bounded by $\int_0^{1/h}H(u)\dd u$. Above that point each successive doubling interval contributes a bounded amount before weighting and the weights are summable by rapid decay. The reference has finite first moment and compression adds a factor $(1+\rho h)^5$. Choosing $h$ a sufficiently small fixed multiple of $\epsilon$ proves the upper half of \eqref{eq:logJ}.
+
+\feature{Replacing a distant tail cannot cost less energy than the infimum. This elementary comparison gives an upper bound. To force energy into the same range we must find a variation which would improve the infimum if that range were empty.}
+
+\bpage{A variation which almost dilates the state}
+A true dilation by $s>1$ lowers energy by a factor $s^{-4}$ but breaches the support constraint. Its derivative at one, however, is a differential operator and preserves support. Multiply just this derivative by a smooth frequency cutoff. The gain is of first order and the price of support is smaller by the factor $\rho$. The difficulty is to repair a possible violation of uncertainty without spending the difference.
+
+Let $D=\mathbf k\cdot\nabla_{\mathbf k}$ and $t=h\chi(h\mathbf k)$. Form the trial entries
+\[
+ Q_1=Q+t(Q+DQ),\qquad P_1=P+t(-P+DP).
+\]
+Their inverse supports lie in $(1+\rho h)K$, where $K=[-1,1]^3$. On both $n$ and $v$ this acts as $f_1=f+t(D-1)f$. In particular
+\begin{equation}\label{eq:dilation}
+ \int n_1\,\dd\sigma
+ =E-4hE+h\int [4(1-\chi)-D\chi](h\mathbf k)n\,\dd\sigma .
+\end{equation}
+This is integration by parts in three dimensions. The term $k$ in the definition of $n$ is homogeneous of degree one and drops out. The bracket is bounded in modulus by a constant times $\min((hk)^2,1)$. From \eqref{eq:upperH},
+\[
+ \int_{k\le R} k^2 n\,\dd\sigma\le 2\int_0^R uH(u)\dd u
+ \lesssim R+\Delta R^2 \qquad (R\ge1),
+\]
+so the last term of \eqref{eq:dilation} is $O(h^2+h\Delta)$.
+
+\begin{lemma}[The price of restoring uncertainty]\label{lem:repair}
+For all sufficiently small $h$ there is a nonnegative, symmetric addition to $P_1$ of inverse support in $K$ which makes the pair admissible in the enlarged relaxed class. The increase in energy is at most
+\[
+ A h^2\left[1+\int k^2(1+hk)^{-6} n\,\dd\sigma\right].
+\]
+Here $A$ is uniform at bounded energy.
+\end{lemma}
+
+\bpage{Control of the two quadratures}
+\begin{proof}
+All convolution constants in this proof are absorbed into the kernel. Choose a real even Schwartz reproducing kernel $\psi$ whose spatial multiplier is smooth, compactly supported and identically one near $K$. It reproduces $P,Q,v$ and $n+k/2$. Its integral is one and its positive order moments vanish. For $k\ge1$ the difference $(\psi*k)-k$, with $k$ denoting the norm, and each of its first two derivatives decrease faster than any power. To see this, Taylor expand the norm or its derivatives on translations of length below $k/2$ to arbitrary order. Vanishing moments leave only the remainder and rapidly decreasing tails. The second derivatives are locally integrable even at the translated origin.
+
+Use the positive function
+\[
+ W(\mathbf k)=(1+k)^{-16}
+        +\int(1+|\mathbf k-\mathbf l|)^{-16}n(\mathbf l)\,\dd\sigma(\mathbf l).
+\]
+It is uniformly bounded. A bounded translation changes it by at most a constant factor. For $|\alpha|\le2$ and $k\ge1$,
+\begin{equation}\label{eq:local}
+ |\partial^\alpha n|\lesssim W,\qquad
+ |\partial^\alpha v|\lesssim\sqrt{(1+k)W}.
+\end{equation}
+The first bound follows by reproduction and the preceding remainder. In particular $n$ is bounded, also on $k<1$ by the undifferentiated formula. The determinant gives $v^2\le kn+n^2$. Convolve the resulting bound for $|v|$ with $|\partial^\alpha\psi|$ and use Cauchy--Schwarz with the weight in $W$ to obtain the second estimate.
+
+On each fixed ball all derivatives of $Q,P$ of fixed order are uniformly bounded. For $P$ use $P\le k+2n$ and reproduction. For $Q$ use $Q\le(k+2n)/k^2$ away from zero. The last majorant is locally integrable in dimension three. Both entries also have a uniform positive lower bound there, by $QP\ge1/4$. These estimates are the reason that the very small frequencies do not require an extra hypothesis.
+\end{proof}
+
+\bpage{The repair is quadratic in the step}
+\begin{proof}[Proof of Lemma~\ref{lem:repair}, continued]
+At each fixed $\mathbf k$ compare the trial with the exact dilate
+\[
+ Q_2=(1+t)Q((1+t)\mathbf k),\quad
+ P_2=(1+t)^{-1}P((1+t)\mathbf k).
+\]
+This comparison is pointwise only. The inverse support of the exact, frequency-dependent expression is immaterial. The displacement $tk$ is uniformly bounded. Taylor's theorem in the scalar argument $t$, keeping the chosen value fixed at that frequency, and \eqref{eq:local} imply for $k\ge1$
+\[
+ |n_1-n_2|\lesssim t^2 k^2 W,\qquad
+ |v_1-v_2|\lesssim t^2 k^2\sqrt{kW},\qquad
+ |v_1|+|v_2|\lesssim\sqrt{kW}.
+\]
+Both $n_1,n_2$ are uniformly bounded. For large $k$ these estimates give $Q_i\sim1/(2k)$ uniformly. On any remaining fixed ball, $Q_1$ stays uniformly positive for small $h$, and $Q_1-Q_2,P_1-P_2=O(h^2)$.
+
+For $k>0$ uncertainty on the positive branch is equivalent to
+\[
+ n\ge f_k(v)=\frac{\sqrt{k^2+4v^2}-k}{2}.
+\]
+Since $|f_k'(v)|\le 2|v|/k$, the deficit $[f_k(v_1)-n_1]_+$ is $O(t^2 k^2W)$ for large $k$. To convert this into a correction of the momentum use
+\[
+ \frac{1}{4Q_1}-P_1
+  =\frac{(f_k(v_1)-n_1)(k+f_k(v_1)+n_1)}{k^2Q_1}.
+\]
+The multiplier is bounded at large $k$. On the remaining ball use the entrywise estimate against $Q_2,P_2$. Since $W$ has a fixed positive lower bound there, for all frequencies
+\[
+ [1/(4Q_1)-P_1]_+
+     \lesssim h^2(1+k)^2(1+hk)^{-6}W(\mathbf k).
+\]
+\end{proof}
+
+\bpage{A positive addition with the right support}
+\begin{proof}[Conclusion of Lemma~\ref{lem:repair}]
+Call the right hand weight, including $h^2$, $w_h$. Its values at points a unit distance apart are comparable in both directions, uniformly in $h$. Convolve $w_h$ with a nonnegative radial Schwartz function of inverse support inside $K$ and positive near zero, for instance $\chi$. A sufficiently large fixed multiple of the convolution dominates the deficit everywhere by the local comparison. The convolution is nonnegative and invariant under signed permutations, and its inverse transform is supported in $K$ by multiplication. Its integral is bounded by a constant times $\int w_h\,\dd\sigma$.
+
+For $0<h\le1$ the ratio of the weights $(1+k)^2(1+hk)^{-6}$ at $\mathbf k$ and $\mathbf l$ is bounded by $(1+|\mathbf k-\mathbf l|)^8$. The exponent $16$ in $W$ therefore leaves an integrable kernel in three dimensions. Fubini's theorem gives the asserted cost, absorbing $E_0$ and the first term of $W$ in the constant. The repaired pair is continuous, has finite excess, obeys uncertainty and has the promised support.
+\end{proof}
+
+\begin{proof}[Proof of the lower estimate in Theorem~\ref{thm:tail}]
+Compress the repaired trial to $K$ as before. By \eqref{eq:dilation}, for a constant $A'$,
+\[
+ 4(1-\rho)Eh\le\Delta+
+ A'\left[h^2+h\Delta+h^2\int k^2(1+hk)^{-6}n\,\dd\sigma\right].
+\]
+The coefficient on the left is bounded below after division by $h$, since $C>0$. Thus for $R=1/h$ sufficiently large and $\Delta R$ sufficiently small there is a fixed $c_1>0$ with
+\[
+ \frac1R\int k^2(1+k/R)^{-6}n\,\dd\sigma\ge c_1.
+\]
+The part below $aR$ is $O(a+a^2R\Delta)$ for $aR\ge1$. Above $bR$ the bound is $O(b^{-4}(1/b+R\Delta))$ by \eqref{eq:upperH}. Choose $a$ small and $b$ large, then increase $R_0$. At least $c_1/2$ remains and the weight is at most $R$. This proves \eqref{eq:lowerH}.
+\end{proof}
+
+\bpage{How the divergence accumulates}
+\begin{proof}[Conclusion of Theorem~\ref{thm:tail}]
+Take radii $R_j=R_0(2b/a)^j$. The annuli in \eqref{eq:lowerH} are disjoint. Each supplies at least $ac$ to $J$, until $R_j\Delta>c_0$. For $\Delta\le\epsilon$ the number guaranteed is at least a positive constant times $\log(1/\epsilon)$ for small $\epsilon$. This proves the lower half of \eqref{eq:logJ}. For a minimiser there is no last annulus. Taking $R=u/a$ shows $H(u)\gtrsim u^{-1}$ for large $u$. The moment assertion follows by integration of the tail, and regularity would give all moments.
+\end{proof}
+
+\fig{shells.pdf}{A comparison law, with radial mass $u^{-2}\dd u$ above one. Each octave contributes the same first moment. The shaded quantities illustrate the proof and are not data from an optimising field.}
+
+The result does not select a unique angular spectrum. Even the constants in the two tail inequalities may differ. What is compulsory is the order of the mass in a succession of annuli whose ratio of outer to inner radii stays fixed. The regular sequence used above shows that this conclusion has the correct order of magnitude.
+
+There is also a useful distinction between the infimum over regular preparations and an ideal extremiser. The latter exists in the enlarged variational class. It has a finite mean energy but cannot itself be offered as a regular physical example. All statements about stress measurements below use regular states before taking a limit.

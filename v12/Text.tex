@@ -1,0 +1,157 @@
+\par\smallskip{\footnotesize\color{slate}Left, the support of both initial covariance kernels in units of the gap. Right, equal masses of first moment contributed by successive frequency doublings in a comparison model.}
+\lead{Abstract}
+What does an observer measure as the mean energy required to conceal a spatial period approaches its infimum? For a free conformal scalar I study initial correlations supported in a cube. I give a dual formula for the infimum and prove existence of a minimiser after relaxing high frequency regularity. Every minimiser has excess energy above frequency $R$ of order $1/R$. No regular state attains the infimum. For a fixed smooth nonnegative spacetime average in gap units the least variance of the improved stress energy density within $\epsilon$ of optimal cost grows as $\log(1/\epsilon)$ up to constant factors. The rise is common to the two locally agreeing spaces. The numerical optimum, uniqueness and the response of a fluctuating metric remain open.
+\lead{Guide to the results}
+The variational formula is on page~\pageref{sec:cubedual}, the forced spectral tail on page~\pageref{sec:scales} and the local variance law on page~\pageref{thm:logvariance}. The last result concerns one bounded laboratory.
+\input{cover.inc}
+
+\bpage{The cost of the last improvement}
+A measurement may have a finite mean even when a sequence of attempts to make that mean as small as possible leaves its variance unbounded. In the problem of a concealed universe the distinction matters twice. The equation which sets the cosmological horizon uses the mean. A laboratory receives a fluctuating field.
+
+Consider an infinite Euclidean space and a finite space made by identifying opposite faces of a cube. A light signal has insufficient time to go round the finite space. This by itself cannot give equality of observations. An observer can compare correlations between two points on the same initial surface. To remove the contribution of the periodic copies one may arrange that the initial correlations vanish beyond a prescribed region. The uncertainty relation makes that arrangement costly.
+
+\feature{The least mean cost in a particular construction admits an exact variational formula. A regular observer cannot be supplied with a regular preparation achieving the minimum. As the price approaches its lower limit, a succession of distant frequency ranges must remain occupied.}
+
+The paper has three parts. The first gives two ways of approaching the same number and identifies frequencies on which any two minimisers agree. The second asks how much energy must be present at each scale. Its proof uses a variation which only approximately dilates the state. The third shows that the spectral estimate has a consequence inside one bounded laboratory. An integral of the Hamiltonian over the full spatial section would not answer that question.
+
+There is no appeal to a statistical mixture of different geometries. We choose one state on each space, before selecting the observer. The observer need only have access to the past of one event. A measurement combining regions outside any such past would constitute another experiment.
+
+\bpage{Which geometry is hidden?}
+Use units $c=\hbar=1$ and metrics
+\[
+ g=a(\eta)^2(-\dd\eta^2+\dd\mathbf x^2),\qquad
+ 0\le\eta<T,\qquad a(0)=1
+\]
+on spatial sections $\R^3$ and $\R^3/L\mathbb Z^3$. A real massless conformally coupled scalar with ordinary periodic identification obeys the flat wave equation after multiplication by $a$. Use the rescaled field and its conformal derivative as initial canonical data. Assume a regular initial surface. The gap is $\delta=L-2T>0$. This is the difference between the shortest translation and the supremal diameter of the initial ball seen from one event.
+
+Take centred, homogeneous, parity invariant Gaussian states, also called quasifree states. The symmetric initial covariance has Fourier entries $Q,P$ for the field and momentum and mixed entry $B_{\rm mix}$. We use the inverse measure $\dd^3\mathbf k/(2\pi)^3$ and the sign $+i\mathbf k\cdot\mathbf x$. Positivity including the commutator requires
+\[
+             Q,P>0,\qquad QP-B_{\rm mix}^2\ge\tfrac14 .
+\]
+The flat vacuum entries are $1/(2k),k/2,0$, $k=|\mathbf k|$. The regular pairs used below are continuous at zero with vacuum differences decreasing rapidly at high frequency. Polynomially weighted integrability of these differences suffices for smoothness of the subtracted two-point function by wave evolution. This gives the vacuum short-distance singularity, the Hadamard condition \cite{KM}. Kernels in space may be distributions.
+
+Write $\rho_*=\int(P+k^2Q-k)\dd^3\mathbf k/[2(2\pi)^3]$. This excess over the flat vacuum is nonnegative by uncertainty. The conformal improvement is a spatial divergence whose mean vanishes by translation invariance. Signed permutations enforce zero mean flux and equal principal pressures. They do not impose full rotational invariance on the fluctuations.
+
+\bpage{Why the cube suffices}
+Require the inverse transforms of the initial entries to be supported in $\delta K$, $K=[-1,1]^3$. Periodise the kernels. In Fourier variables this samples the covariance at $2\pi\mathbf j/L$ with inverse volume factor $L^{-3}$. The positive matrix condition includes the zero mode, so this defines periodic data with the required commutator. Equivalently, sum the translates of the compact distributions in space. For $|\mathbf x|<2T$ every nonzero translate has some coordinate of modulus at least $L-|\mathbf x|>\delta$. The corresponding term vanishes. All pairs of initial tests in a ball of radius $s<T$ therefore have identical covariances in the two spaces. Finite propagation and the Gaussian rule give equality in every stipulated past. This is sufficient for agreement. It is no classification of all matching states.
+
+Measure wave numbers in gap units. Dilation by $u$ takes $Q,P$ to $uQ(u\mathbf k),u^{-1}P(u\mathbf k)$, multiplying spatial lengths by $u$ and energy density by $u^{-4}$. Thus $u=1/\delta$ gives a unit box with dimensionless energy $E=\delta^4\rho_*$. The mixed entry may be set to zero while preserving positivity and cost. The infimum $C_{\square}$ is unaffected. Later, where it could affect noise, we allow that entry again.
+
+\lead{Precedents and dependencies}
+The causal threshold and fourth-power scale have antecedents in Vemprala \cite{V}. The existence of a regular radial competitor and an explicit relaxed one is an input from \cite{X}. The strict improvement over rotational symmetry in \cite{XI} is used only for the upper comparison with $\pi^2/30$. Rectangular Fourier support also occurs in the approximation problem of Gon\c{c}alves, Kelly and Madrid \cite{GKM}. A single scalar majorant does not by itself give two admissible canonical variances. Smeared energy fluctuations were studied, in particular, by Phillips and Hu \cite{PH}. Here the state is varied subject to support and a mean cost ceiling.
+
+\bpage{A lower bound one can evaluate}
+Let $D(x)=\int e^{i\mathbf k\cdot x} n(\mathbf k)\dd\sigma$, where $\dd\sigma=\dd^3\mathbf k/(2\pi)^3$ and $n=(P+k^2 Q-k)/2$ in unit coordinates. Outside $K$ the full energy kernel vanishes. The inverse transform of $k/2$ there is $-1/(2\pi^2|x|^4)$, by applying $-\Delta$ to the vacuum field kernel $1/(4\pi^2|x|^2)$ obtained by Abel damping the radial integral. Continuity of $D$ extends the resulting identity to the boundary. In particular $D(j)=1/(2\pi^2|j|^4)$ at every nonzero integer point.
+
+Test positive definiteness on $\{0,\ldots,M-1\}^3$ with coefficients $(-1)^{j_1+j_2+j_3}$. Dividing by $M^3$ gives a lower bound $B_M$ by inserting weights $\prod_i(1-|j_i|/M)_+$ in the sum below. Absolute convergence gives the first inequality, as in \cite{XI},
+\[
+ B_\infty=-\frac{1}{2\pi^2}\sum_{j\in\mathbb Z^3\setminus\{0\}}
+           \frac{(-1)^{j_1+j_2+j_3}}{|j|^4}
+ \ \le\ C_{\square}\ <\ \frac{\pi^2}{30}.
+\]
+Strict positivity already follows from $E\ge D(1,0,0)=1/(2\pi^2)$. The value $B_\infty\simeq0.1957102$ is a lower bound. The difference between it and $0.3289868\ldots$ is not a measured saving.
+
+\fig{lattice.pdf}{Finite alternating tests and their infinite limit. The second panel compares lower bounds at two support sizes with the radial infimum. The values scale as the inverse fourth power of the support half-width.}
+\input{cube}
+\input{scales}
+\input{contact}
+\input{noise}
+
+\bpage{The price observed in one past}
+Let $\mathcal W_F(\epsilon)$ be the infimum of $\mathcal V_F$ over the regular supported preparations with $E\le C_{\square}+\epsilon$, allowing a mixed entry of the same support and symmetry. Fix the dimensionless window once and for all.
+
+\begin{theorem}[Least local variance]\label{thm:logvariance}
+There are constants $0<c_F\le C_F<\infty$ such that for sufficiently small $\epsilon>0$,
+\[
+ \boxed{c_F\log(1/\epsilon)\ \le\ \mathcal W_F(\epsilon)
+                         \ \le\ C_F\log(1/\epsilon).}
+\]
+The ratio of the least root mean square fluctuation to a mean of order $C_{\square}$ therefore has order $\sqrt{\log(1/\epsilon)}$.
+\end{theorem}
+\begin{proof}
+Dropping the mixed entry leaves an admissible pair with unchanged $n$. Theorem~\ref{thm:tail} bounds $J$ below for all such pairs. The minimum and maximum of $A_F$ on the unit sphere are finite and positive. Thus $J_F$ is comparable with $J$. In the lower bound of Theorem~\ref{thm:noise} the bounded subtraction is eventually less than half the first term. Squaring now gives the lower assertion. For the converse choose the regularised sequence from the upper proof of Theorem~\ref{thm:tail} with zero mixed entry. Apply the upper estimate of Theorem~\ref{thm:noise} with $D=K$.
+\end{proof}
+
+A fixed finite variance ceiling therefore exacts a strictly positive premium in mean energy. More precisely, if $e(V)$ is the infimum of $E-C_{\square}$ at variance at most $V$, then for large $V$,
+\[
+                    e^{-V/c_F}\le e(V)\le e^{-V/(2C_F)} .
+\]
+The factor two allows for an unattained variance infimum. Apply the lower bound at the actual excess of a candidate when small, and for the upper choose $\epsilon=e^{-V/(2C_F)}$ and use the strict slack. The constants are not evaluated by this argument.
+
+\bpage{A large fluctuation need not reveal a period}
+The variance bound is uniform from below. It is deliberately an infimum from above. Even inside a fixed energy allowance there need be no bound on the worst variance. Start with a regular pair strictly below the ceiling and add to $P$ a fixed small mass of nonnegative Schwartz density translated out along the coordinate axes to radius $R$, averaged over signed permutations. Use a squared Fourier bump of inverse support inside $K$. Translation preserves inverse support, the energy increment is independent of $R$ and the increment in $J$ grows linearly. The lower stress bound makes the variance unbounded as $R$ increases.
+
+The same local measurement has the same law in the two spaces whenever it lies in the lifted past and is interpreted through the same local observable. For the variance this follows directly from the Wick calculation. Large fluctuations therefore give a reason to question the accuracy of a mean-source description, but no test of topology by themselves. A theory that responds to those fluctuations needs a law for the metric and its correlations. We supplied none.
+
+\lead{An implication without compact support}
+For the radial matching sequences of \cite{XI} with $\delta/T\to0$ and $\rho_*\delta^4\to\pi^2/30$, the limiting excess measure has infinite first absolute moment. In the present convention the positive radial measure is $k^2 n(k)\dd k/(2\pi^2)$ in gap units. Splitting its mass between the two signs and multiplying by $2\pi^2/3$ gives the measure in the spectral rigidity theorem there. Truncation of the moment therefore forces $J\to\infty$. The support-free lower estimate of Theorem~\ref{thm:noise} implies divergence of the variance in every stated window. The box argument supplies no rate for those unrestricted radial sequences.
+
+\feature{A window held fixed in gap units has physical extent proportional to the gap times the local scale factor. It is neither a fixed apparatus in metres nor an instantaneous measurement of a point field. The order of limits is part of the observable.}
+
+\bpage{Returning the energy to the expansion equation}
+Restore dimensions and regard the regular expanding mean equation of \cite{XI} as an explicit assumption. With $G>0$, $\lambda>0$, $s=G/(360\pi)$, $K_B=8\pi GB/3$, fix an initial excess density ceiling $B>0$ with $4s(\lambda+K_B)<1$. Write
+\[
+ X_B(z)=\frac{2(\lambda+K_Bz^4)}
+ {1+\sqrt{1-4s(\lambda+K_Bz^4)}},\qquad
+ T_B=\int_0^1 X_B(z)^{-1/2}\dd z .
+\]
+Here $X_B$ is the square of the proper Hubble rate at $a=1/z$. The lower root increases with its source by implicit differentiation of $X-sX^2=\lambda+K_Bz^4$. The available conformal duration therefore decreases as $B$ increases. We exclude the singular endpoint.
+
+\begin{corollary}[The supported period at fixed budget]\label{cor:clock}
+The infimum of the periods for the regular cube construction at this budget is
+\[
+                 L_*=2T_B+(C_{\square}/B)^{1/4}.
+\]
+It is unattained. At $L=L_*+u$ the least variance for a window fixed in gap units is of order $\log(\delta_*/u)$ as $u\downarrow0$, where $\delta_*=(C_{\square}/B)^{1/4}$. For an observation in one past assume $\sup_{\mathrm{supp}\,F}(t+|x|)<T_B/\delta_*$.
+\end{corollary}
+\begin{proof}
+At actual density $b\le B$, the supported pair has
+$C_{\square}<E=b(L-2T_b)^4\le B(L-2T_B)^4$ on the positive-gap branch. This proves necessity. Conversely, if $L>L_*$ take $b=B$. A regular pair below the required dimensionless energy exists by the infimum. Add nonnegative momentum noise supported in the inverse box to hit that energy exactly. Scale to the gap and periodise. This proves sufficiency. The strict condition on the window ensures containment for small $u$.
+\end{proof}
+
+\bpage{A ceiling and an equality are different constraints}
+\begin{proof}[Conclusion of Corollary~\ref{cor:clock}]
+The greatest available dimensionless excess above $C_{\square}$ is
+\[
+ \epsilon(u)=C_{\square}\{(1+u/\delta_*)^4-1\}
+             \sim 4 C_{\square}u/\delta_* .
+\]
+Theorem~\ref{thm:logvariance} gives the lower bound. For the upper assertion use the regularising construction at tolerance $\epsilon(u)/2$ and fill the remaining allowance with a multiple of a fixed nonnegative squared Fourier bump in $P$. This costs only $O(\epsilon(u))$ in $J$. Thus Theorem~\ref{thm:noise} still gives the required upper bound. Choosing the density exactly $B$ yields precisely the clock and gap used to size the window.
+\end{proof}
+
+\lead{Why no hidden numerical constant is being claimed}
+For the lattice computation write $\vartheta(t)=\sum_{n\in\mathbb Z}(-1)^n e^{-tn^2}$. Then
+\[
+ B_\infty=\frac1{2\pi^2}\int_0^\infty t(1-\vartheta(t)^3)\dd t.
+\]
+Use $|j|^{-4}=\int_0^\infty t e^{-t|j|^2}\dd t$ and absolute summability. Below $\pi$ the code uses the Gaussian Poisson formula $\vartheta(t)=2\sqrt{\pi/t}\sum_{j\ge0}e^{-\pi^2(j+1/2)^2/t}$. It also computes the finite sums directly. The independent calculations concern the lower test. No reported digit is a digit certified for $C_{\square}$ itself.
+
+\input{wick}
+
+\bpage{What belongs to the cube?}
+The mechanism behind the logarithm is more general than the chosen topology. Let $K'$ be a compact convex set invariant under signed permutations with the origin in its interior. Replace $K$ by $K'$ for the support of both entries. Let the new optimum be $C(K')$.
+
+\begin{corollary}[Persistence under changes of support]
+The existence of a relaxed minimum, the order $R^{-1}$ of its high frequency mass and the logarithmic order of the least regular variance hold for $K'$, with constants allowed to depend on $K'$.
+\end{corollary}
+\begin{proof}
+A ball inside $K'$ supplies a regular radial competitor by dilation. A point outside it and outside $K'$ gives the positive lower bound from $D(x)$. The compactness proof uses only bounded support and an exterior test. For smoothing and variation take inverse support of $\chi$ inside $\rho K'$ by choosing a sufficiently small radial bump. The only support inclusions required are $K'+h\rho K'=(1+h\rho)K'$ and its contracted counterpart. All estimates for the reproducing kernel still hold using a cutoff near $K'$. The noise comparison only needs the initial field support to be bounded. This proves each assertion.
+\end{proof}
+
+The geometric implication needs a separate check. A larger set may allow images to re-enter one past. In particular the period formula is for the stipulated cube. The variational result on a general set is not permission to use that formula unchanged.
+
+\lead{The remaining problems}
+The two sides of the dual formula could converge very slowly. A useful numerical enclosure for $C_{\square}$, an angular description of the extremisers and the leading constant for the best variance are missing. One could also ask whether an equally sharp noise obstruction follows from local matching with cubic symmetry alone. The present variation acts on the supports of the kernels. It need not preserve a more general matching condition.
+
+\lead{Provenance}
+Albert Tan Sin Hon, 28 December 2026. OpenAI Codex assisted in the research, mathematical arguments, writing, computation, figures and internal adversarial review. Some reviewers developed parts of the proofs. Independent peer review and historical priority remain open.
+
+\clearpage\begingroup\small
+\begin{thebibliography}{10}
+\bibitem{X} A. Tan Sin Hon. \emph{What Does It Cost to Hide a Universe?} Five Spheres X (2026). \href{https://doi.org/10.5281/zenodo.25705648}{Zenodo 25705648}. Finite-range construction and the relaxed radial trial.
+\bibitem{XI} A. Tan Sin Hon. \emph{Can the Universe Afford to Hide Itself?} Five Spheres XI (2026). \href{https://doi.org/10.5281/zenodo.25706214}{Zenodo 25706214}. Spectral rigidity, cubic perturbation and the expanding branch.
+\bibitem{V} S. Vemprala. Pure Hadamard states and the observability of spatial topology. \href{https://hexagonmath.org/pdf/2612.09744v1#page=1}{Hexagon 2612.09744v1} (2026), abstract and Theorem 5.1. Unrefereed preprint. The identifier is specific to Hexagon.
+\bibitem{GKM} F. Gon\c{c}alves, M. Kelly and J. Madrid. One-sided band-limited approximations of some radial functions. \pre{1410.3366}, Theorems 2 and 11.
+\bibitem{PH} N. G. Phillips and B. L. Hu. Vacuum energy density fluctuations in Minkowski and Casimir states via smeared quantum fields and point separation. \emph{Physical Review D} 62 (2000), 084017. \pre{gr-qc/0005133}, abstract.
+\input{references.inc}
+\end{thebibliography}\endgroup
