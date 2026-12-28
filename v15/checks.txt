@@ -1,0 +1,7 @@
+Initial illustration only: radius 1, density 1, epsilon .001
+sign, centre density, ball volume, particle flux (w=1/4), energy 1 1.0009501693 4.1959948897 4.1959952204 4.1959962800
+sign, centre density, ball volume, particle flux (w=1/4), energy -1 0.9990402813 4.1816068231 4.1816071532 4.1816082135
+77 radial Laplacians and six central divergence inputs checked
+20 conformal distance quadratures using two variables
+All words at every offset for 2x2x2 and 3x3. Further 500 three-dimensional inversions at sides three and five.
+120 Gaussian tail comparisons

@@ -1,0 +1,247 @@
+\bpage{Why the dust calculation cannot simply be repeated}\label{sec:fluid}
+Let $u$ be the future unit velocity of a perfect fluid in signature $(-,+,+,+)$. Work in units $G=c=1$. Our equations, with $\Lambda>0$ and $0<w<1/3$, are
+\[
+ G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi T_{\mu\nu},\qquad
+ T_{\mu\nu}=(\rho+p)u_\mu u_\nu+p g_{\mu\nu},\qquad p=w\rho .
+\]
+Write $A=\nabla_u u$ and $\theta=\nabla_\mu u^\mu$. Resolving $\nabla_\mu T^{\mu\nu}=0$ along and across $u$ gives
+\begin{align}
+ u(\log\rho)&=-(1+w)\theta,\label{eq:fenergy}\\
+ A_\mu&=-\frac{w}{1+w}
+   \big(\partial_\mu\log\rho+u_\mu u(\log\rho)\big).\label{eq:feuler}
+\end{align}
+Here $\rho$ is the proper energy density, assumed positive. The pressure derivative $w$ is the square of the speed of sound in the rest frame.
+
+Suppose that one keeps the line element $-dt^2+\gamma_{ij}(t,x)dx^i dx^j$ and takes $u=\partial_t$, as one can for comoving irrotational dust. Then $A=0$. Equation~\eqref{eq:feuler} gives $\partial_i\rho=0$. Every distinction encoded in a spatial variation of density has already been removed. It would be a mistake to infer that the Euler equations remove it for \emph{every} choice of data.
+
+\lead{A background and a distance}
+Fix an initial density $\bar\rho>0$. Put $H=\sqrt{\Lambda/3}$ and let $a(0)=1$ with
+\[
+ \omega(t)=\dot a/a=\sqrt{H^2+(8\pi/3)\bar\rho\,a^{-3(1+w)}} ,
+ \qquad H_0=\omega(0).
+\]
+The flat expanding solution has metric $-dt^2+a^2\delta_{ij}dx^i dx^j$, velocity $\partial_t$ and density $\bar\rho\,a^{-3(1+w)}$. Since $a(t)\ge e^{Ht}$, there is room to allow a factor of two in the coordinate light speed and still have a finite distance
+\begin{equation}\label{eq:distanceXV}
+ d(t)=2\int_0^t\frac{ds}{a(s)},\qquad D=d(\infty)\le 2/H.
+\end{equation}
+The factor two will be proved sufficient for all metrics in any fixed finite list. The smallness threshold for the perturbation can depend on this list.
+
+For computation one may set $y=1/a$. The infinite integration interval becomes
+\[
+ D=2\int_0^1\frac{dy}{\sqrt{H^2+(8\pi/3)\bar\rho\,y^{3(1+w)}}}.
+\]
+It follows in particular that $2/H_0<D<2/H$. The future can have infinite duration in proper time while the total available coordinate distance is bounded.
+
+\bpage{A sign in the initial geometry}\label{sec:signXV}
+Fix $r>0$ and let $\mathbb T_L^3=\R^3/(L\mathbb Z)^3$ be a flat coordinate torus. About a chosen centre use
+\[
+ s=\frac{|x|^2}{r^2},\qquad
+ \phi(x)=
+ \begin{cases}
+ \exp\big(-s/(1-s)\big)&s<1,\\
+ 0&s\ge1 .
+ \end{cases}
+\]
+The function is smooth across its edge. We use $L>2r$ for an embedded ball. Take a smooth real function $F$ on the torus, typically a sum of disjoint translates of $\sigma\phi$ with signs $\sigma=\pm1$. For sufficiently small $\varepsilon>0$ prescribe
+\[
+ \psi=1+\varepsilon F,\qquad
+ \gamma=\psi^4\delta,\qquad K=-H_0\gamma,\qquad u=n
+\]
+on the initial slice. Here $n$ is the future unit normal and $K=-\frac12\mathcal L_n\gamma$ on tangent vectors. This fixes the velocity at the initial instant only.
+
+The momentum constraint is satisfied since $K$ is a constant multiple of the metric and the momentum density is zero. The other constraint reads
+\[
+ \operatorname{Scal}(\gamma)+(\tr_\gamma K)^2-|K|_\gamma^2
+   =16\pi\rho+2\Lambda.
+\]
+For $\gamma=e^{2f}\delta$ the spatial scalar curvature is $e^{-2f}(-4\Delta f-2|\partial f|^2)$, with $\Delta=\sum_i\partial_i^2$. Setting $f=2\log\psi$ gives $-8\psi^{-5}\Delta\psi$. The extrinsic terms give $6H_0^2$. We can therefore \emph{solve for the matter} without an elliptic tail,
+\begin{equation}\label{eq:densXV}
+ \rho(0,x)=\bar\rho-
+ \frac{\varepsilon\Delta F(x)}{2\pi\psi(x)^5},
+ \qquad p(0,x)=w\rho(0,x).
+\end{equation}
+All data off the support agree exactly with the background. Taking $\varepsilon$ small gives $\psi\ge 1/2$ and $\rho(0,\cdot)\ge\bar\rho/2$. The data obey the dominant energy condition. All differences from the homogeneous data are $O(\varepsilon)$ in any \emph{fixed} spatial Sobolev norm on this torus.
+
+For $s<1$ direct differentiation gives
+\[
+ \Delta\phi=\frac{4s\phi''(s)+6\phi'(s)}{r^2}
+ =\frac{2(s^2+4s-3)\phi}{r^2(1-s)^4},
+\]
+where the primes differentiate the displayed profile in $s$. The only internal zero occurs at $s=\sqrt7-2$. Thus a single sign creates both a central contrast and a compensating shell. The support of the contrast is the whole closed ball.
+
+\bpage{What the sign measures}\label{sec:markXV}
+There is an immediate local test. At the centre of a single signed bump $\Delta\phi=-6/r^2$, and hence
+\begin{equation}\label{eq:centreXV}
+ \rho_\sigma(0,0)-\bar\rho=
+ \frac{3\sigma\varepsilon}{\pi r^2(1+\sigma\varepsilon)^5}.
+\end{equation}
+Taking the spacetime trace of the field equation gives
+\[
+ \operatorname{Scal}(g)=4\Lambda+8\pi(1-3w)\rho .
+\]
+At the initial centre the change of spacetime scalar curvature therefore has sign $\sigma$. The sign is physical even though the coordinate location used to specify the measurement is part of the construction. Between centre and edge the pressure must have nonzero gradient somewhere.
+
+\lead{Which integral cancels?}
+The Laplacian in~\eqref{eq:densXV} integrates to zero. It follows that
+\[
+ \int(\rho-\bar\rho)\psi^5\,d^3x=0
+\]
+on the initial slice. This does not imply cancellation against the actual volume, which has weight $\psi^6$. Indeed for one bump integration by parts gives
+\[
+ \int(\rho-\bar\rho)\,dV_\gamma
+ =-\frac1{2\pi}\int\psi\Delta\psi\,d^3x
+ =\frac{\varepsilon^2}{2\pi}\int|\partial\phi|^2\,d^3x >0 .
+\]
+This excess is the same for both signs. Their initial volumes differ, since $\phi$ is nonnegative and positive on a set of positive volume. Total matter energy integrated on the slice thus differs too. In a fluid with pressure one should also distinguish that integral from the conserved flux of
+\[
+ J^\mu=\rho^{1/(1+w)}u^\mu,\qquad \nabla_\mu J^\mu=0,
+\]
+where conservation follows from~\eqref{eq:fenergy}. A choice of units fixes the arbitrary positive factor in $J$. Pairing opposite signs inside each cell equalises all these initial totals across cells of either orientation.
+
+There is also an intrinsic way of finding the initial centre within each connected component of the support of the contrast. From a point of coordinate radius $v$ the distance to that boundary is $\int_v^r\psi(s')^2\,ds'$, with $\psi$ here viewed as a function of radius. Every path to the boundary must pay at least this radial length and a radial segment attains it. The centre is the unique point maximising this distance.
+
+\bpage{The evolution of a finite catalogue}\label{sec:piece}
+\begin{theorem}[Evolution and local agreement]\label{thm:piece}
+Fix the background above and finitely many pairs $(L,F)$ of side lengths and smooth profiles. There is an $\varepsilon_0>0$ such that for $0<\varepsilon<\varepsilon_0$ all these data have smooth solutions on $[0,\infty)\times\mathbb T_L^3$, future causally geodesically complete, with $\rho>0$. There is a common choice of gauge in which $t$ is a time function with spacelike slices and every causal trajectory satisfies $|dx/dt|<2/a(t)$ where differentiable.
+
+Lift the solutions to $\R^3$ and allow spatial translations. If two initial profiles coincide on the closed ball of radius $d(t)$ about $x$, then the metric and fluid fields coincide at $(t,x)$ for $t>0$. For a single bump of radius $r$, the region at flat quotient distance greater than $r+d(t)$ from its centre is homogeneous. On the cover one must exclude every enlarged periodic image. When $L>2R$, $R=r+D$, a collar of each face of the cube centred on this ball remains homogeneous for all future times.
+\end{theorem}
+
+\begin{proof}[Proof, first step]\renewcommand{\qedsymbol}{}
+Choose the same generalised wave coordinates for every profile and for the background. Speck's prescription \cite[eq.~(5.1.1) and \S5.3]{spXV} is
+\[
+ g^{\alpha\beta}\Gamma^\mu_{\alpha\beta}=3\omega(t)\delta^\mu_0.
+\]
+At time zero set $g_{00}=-1$, $g_{0j}=0$, $g_{ij}=\gamma_{ij}$, $u^0=1$ and $u^i=0$. The remaining data are
+\begin{align*}
+ \partial_t g_{ij}&=2H_0\gamma_{ij},\qquad \partial_t g_{00}=0,\\
+ \partial_t g_{0j}
+ &=\gamma^{ab}(\partial_a\gamma_{bj}-\tfrac12\partial_j\gamma_{ab})
+ =-2\partial_j\log\psi .
+\end{align*}
+The spatial trace gives the contracted time symbol $3H_0$. The last line cancels the contracted spatial symbols. Thus matching profiles give matching gauge data. The positive second fundamental form for expansion in the cited convention is $-K$ here. Subsequent evolution need preserve neither the unit lapse nor the vanishing shift.
+\end{proof}
+
+\lead{A precedent for the local argument}
+Speck \cite[Remark~1.0.2]{spXV} discusses the possibility of adapting local patching to other spatial topologies. Here we only invoke a global fluid stability theorem on a finite list of tori. The remaining work is to establish exactly which parts of those solutions can be identified.
+
+\bpage{Exactly where future stability is used}
+\begin{proof}[Proof of Theorem~\ref{thm:piece}, continued]\renewcommand{\qedsymbol}{}
+We invoke Speck's nonlinear stability theorem \cite[Theorem~11.1 and Remark~11.2.1]{spXV}. In that work the matter variables absorb $8\pi$, the squared sound speed is $w$ and the spatial period is $2\pi$. To apply it for side $L$, set $\ell=L/(2\pi)$, pull back by $(s,y)\mapsto(\ell s,\ell y)$ and divide the pulled-back metric by $\ell^2$. The metric components are then the old ones at $(\ell s,\ell y)$. The new constants and fields in the cited units are
+\[
+ \ell^2\Lambda,\qquad 8\pi\ell^2\rho,\qquad
+ 8\pi\ell^2p,\qquad a(\ell s),\qquad \ell\,\omega(\ell s)
+\]
+with the same numerical velocity components at corresponding points. Indeed constant rescaling leaves the covariant Einstein tensor unchanged, while the rescaled unit velocity is $\ell$ times the pulled-back velocity. The contracted symbols acquire the factor $\ell$ by differentiation. Thus the common gauge is recovered after scaling back.
+
+Choose an integer $N\ge8$. In the rescaled variables the spatial metric perturbation in $H^{N+1}$, the second fundamental form perturbation, pressure perturbation and spatial velocities in $H^N$ are each bounded by $C_{L,F}\varepsilon$. This is criterion (11.2.3) of the cited work. Taking a common smallness threshold is legitimate for the finite list. The theorem gives future global classical solutions and causal geodesic completeness. The constraints and the initial wave conditions give solutions of the full equations by Proposition~5.6.1 there.
+
+Smoothness follows by persistence of regularity. At every higher finite Sobolev order launch the local solution by Theorem~5.1 there. By uniqueness it agrees with the lower-order solution, whose classical bounds on every compact time interval exclude each breakdown alternative of Theorem~5.2. Thus no higher-order solution stops at finite time. This uses smallness at a single fixed order. It requires no uniform bound on Sobolev constants as the order increases.
+\end{proof}
+
+\lead{Why one finite catalogue matters}
+The same bump repeated at infinitely many sites on $\R^3$ need not be small in a global Sobolev norm. Even on a finite torus it would be unjustified to let the number of sites tend to infinity at fixed amplitude on the strength of this argument. We choose the length scales, the comparison regions and the finite list first. Only then is $\varepsilon$ fixed.
+
+
+\bpage{One distance bound for every future date}
+\begin{proof}[Proof of Theorem~\ref{thm:piece}, continued]\renewcommand{\qedsymbol}{}
+Write $b_{ij}=a^{-2}g_{ij}$, $z_i=a^{-1}g_{0i}$ and $P=a^{3(1+w)}p$. On returning to the original variables, the bound (11.2.2) and Definition~6.1.1 of \cite{spXV} imply, with $0<q<1$ as in (8.1.2) there,
+\begin{align}
+ &\|g_{00}+1\|_{H^N}+\|z\|_{H^N}
+   +\|\partial_t b\|_{H^N}+\|(a u^i)_i\|_{H^{N-1}}
+      \le C\varepsilon a^{-q},\label{eq:boundsXV}\\
+ &\|\partial_t g_{00}\|_{H^N}+\|\partial_t z\|_{H^N}
+     \le C\varepsilon a^{-q},\qquad
+ \|P-w\bar\rho\|_{H^N}\le C\varepsilon .\nonumber
+\end{align}
+The constant may depend on the catalogue. For $\partial_t z$ we used the bound $\omega\le H_0$. The spatial metric itself needs another step. Integrating its rescaled time derivative using $\int_0^\infty a^{-q}dt\le(qH)^{-1}$ gives
+\[
+ \|b-\delta\|_{H^N}\le C'\varepsilon .
+\]
+Sobolev embedding therefore permits $P\ge w\bar\rho/2$, $|g_{00}+1|\le1/8$, $|z|\le1/8$ and $b\ge(7/8)\delta$ throughout the future. The slices are spacelike and $\partial_t$ is timelike. Orient time towards increasing $t$.
+
+For a causal vector normalised by $dt=1$, write $v=a\,dx/dt$. Then
+\[
+ 0\ge g_{00}+2z_i v^i+b_{ij}v^iv^j
+       \ge -9/8-|v|/4+7|v|^2/8 .
+\]
+The last polynomial is strictly positive for $|v|\ge2$. This proves the required speed bound even in the presence of the shift. A bound on sound speed alone would be insufficient, because the gravitational equations also propagate information.
+\end{proof}
+
+\lead{Two uniform consequences}
+The coordinate spatial derivative of $\log\rho$ is controlled by $\partial_iP/P$. On the $t$-slices this yields
+\[
+ |\nabla_{\mathrm{slice}}\log\rho|_{g_{ij}}\le C\varepsilon/a .
+\]
+Thus the fluid can carry genuine pressure gradients while their spatial size in this foliation remains bounded. The pressure itself tends to zero only in the limit of infinite time. For every finite slab the positive density and the differentiability bounds exclude a shock. These are small-data conclusions for fixed $w$, without an estimate uniform at either endpoint of its range.
+
+\bpage{The comparison on a shrinking ball}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:piece}]
+Work on a finite time slab and on the common spatial cover. We give the domain argument explicitly since local agreement in unspecified coordinates would not suffice to paste overlapping solutions.
+
+In wave gauge the metric equations have wave principal part $g^{\alpha\beta}\partial_\alpha\partial_\beta$ on each component \cite[\S\S5.1--5.2]{spXV}. First derivatives of the metric are lower-order variables in a first-order reduction. For a component $f$, use $f_t$ and $f_i=\partial_i f$. Multiply the wave equation by $-1$ and the equations $\partial_t f_i=\partial_i f_t$ by $(g^{ij})$. The time matrix is $\operatorname{diag}(-g^{00},(g^{ij}))>0$, since the slices are spacelike and $\partial_t$ timelike. The spatial matrices are symmetric. The speeds arise from the light cone and the zero modes of this reduction. Include $\partial_t f=f_t$ as well.
+
+For the fluid take $\sqrt w\log\rho/(1+w)$ and three independent velocity variables. In the instantaneous orthonormal rest frame, using orthonormal components of velocity variations in $u^\perp$, the principal matrix at a covector $\xi$ is
+\[
+ \begin{pmatrix}
+ \xi(u)&\sqrt w\,\xi_\perp^{\,t}\\
+ \sqrt w\,\xi_\perp&\xi(u) I_3
+ \end{pmatrix}
+\]
+by~\eqref{eq:fenergy}--\eqref{eq:feuler}. It is positive for future-positive timelike covectors. Changing the velocity basis by congruence preserves this property. Derivatives of the metric in the Euler equations are already state variables.
+
+The difference $Y$ of the two first-order states thus satisfies a linear symmetric hyperbolic system $A^0Y_t+A^iY_i=B Y$ with smooth bounded coefficients on the compact region of comparison. Here $Y_i=\partial_iY$. Use the principal matrices of one solution and put coefficient differences times derivatives of the other on the right. On the balls about $x$ of radius $d(t)-d(s)$ at times $0\le s<t$, the energy $\int Y^t A^0Y$ has derivative at most a constant times itself. Indeed the subtracted boundary form is $Y^t((2/a)A^0+\nu_i A^i)Y\ge0$ for outward unit normal $\nu$ by the speed bound. Equivalently the covector $(2/a,\nu)$ evaluates strictly positively on every future causal direction. For the wave reduction positivity follows also by taking the Schur complement $-g^{\alpha\beta}\xi_\alpha\xi_\beta/\xi_0>0$ at this covector $\xi$. The interior terms involve $B$, the first derivatives of the matrices and $(A^0)^{-1}$, all bounded on the slab in question. Zero initial difference persists by Gronwall's inequality and continuity at the vertex. Comparing with $F=0$ gives the exterior assertion.
+\end{proof}
+
+
+\bpage{A clock made from the matter}\label{sec:clockXV}
+The use of $t$ has an obvious limitation. The fluid particles need not measure that amount of proper time. A comparison at a given density avoids asking them to reconstruct the chart.
+
+\begin{corollary}[A common physical clock]\label{cor:clock}
+After decreasing $\varepsilon_0$ if necessary, $d\rho$ is timelike and $\rho$ decreases on every future causal curve. Each level $0<\rho_{\rm level}<\min_{F,x}\rho_F(0,x)$ in the finite list is a spacelike Cauchy surface in each development. In particular, for sufficiently large fixed $C_0$,
+\[
+                 \rho_*=\bar\rho(1-C_0\varepsilon)
+\]
+gives such a surface contained in $0<t\le C_1\varepsilon$, with $C_1$ independent of $\varepsilon$.
+\end{corollary}
+
+\begin{proof}
+Use the frame $\partial_t,a^{-1}\partial_i$. Its metric components are $g_{00},z_i,b_{ij}$. Their time and frame spatial derivatives are $O(\varepsilon a^{-q})$ by~\eqref{eq:boundsXV} and the bound for $b$. The frame commutators are $[\partial_t,a^{-1}\partial_i]=-\omega a^{-1}\partial_i$, with the spatial fields commuting. The frame components of $u$ differ from $(1,0,0,0)$ by $O(\varepsilon a^{-q})$ by normalisation. Their spatial frame derivatives and those of $\log\rho$ are $O(\varepsilon/a)$.
+
+To see the time derivative estimate, solve~\eqref{eq:fenergy}--\eqref{eq:feuler} for $\partial_t\log\rho$ and $\partial_t(a u^i)$. Eliminate $u^0$ by normalisation. At the background the time matrix is invertible, as in the rest frame calculation. The coefficients depend smoothly on the frame metric, velocity and $\omega$, with the metric derivatives entering the lower-order terms. At zero spatial derivatives and background metric and velocity the solution is $(-3(1+w)\omega,0,0,0)$. The perturbation is uniformly $O(\varepsilon)$ since $H\le\omega\le H_0$ and the equations use only derivatives of $\log\rho$.
+
+Thus $d\log\rho$ is timelike and its evaluation on any future causal vector with $dt=1$ is at most $-3(1+w)H/2$ for small $\varepsilon$. Every inextendible causal curve ranges over the whole time interval by the speed bound. Since $\rho(0,x)=\bar\rho+O(\varepsilon)$, integration gives the claims. More explicitly, take $C_0$ larger than a uniform bound on $|\rho(0,x)-\bar\rho|/(\bar\rho\varepsilon)$. The time needed to reach $\rho_*$ is at most
+\[
+ \frac{2}{3(1+w)H}\log\frac{1+C_0\varepsilon}{1-C_0\varepsilon}.
+\]
+Every later level of lower positive density is reached in finite time, once only. At a given $x$ the level is a smooth graph in $t$ by the implicit function theorem.
+\end{proof}
+
+\bpage{What if the clock conceals the sign?}
+On a constant-density surface the spacetime scalar curvature is constant as well. One cannot use the reading in~\eqref{eq:centreXV} a second time. A different scalar still distinguishes the preparations.
+
+\begin{proposition}[The divergence of the acceleration]\label{prop:accXV}
+Suppose $F$ agrees with $\sigma\phi$ near a centre. At the event above that centre on the level $\rho_*$, the scalar $B=\nabla_\mu A^\mu$ satisfies
+\[
+ B=-\frac{30w}{(1+w)\pi\bar\rho\,r^4}\,
+       \sigma\varepsilon+O(\varepsilon^2).
+\]
+\end{proposition}
+\begin{proof}
+At the initial centre $u=n$ and $A=0$. The contraction of $\nabla A$ in the time direction vanishes there, since $g(u,\nabla_u A)=-g(A,A)$. The spatial divergence is the intrinsic divergence on the slice at this point. Throughout that slice the tangential acceleration is $-w/(1+w)$ times the gradient of $\log\rho$. Hence at the centre
+\[
+ B(0,0)=-\frac{w}{1+w}\Delta_\gamma\log\rho
+       =-\frac{w}{1+w}\frac{\psi(0)^{-4}}{\rho(0,0)}
+             \Delta\rho(0,0).
+\]
+Expand $\phi=1-s-s^2/2+O(s^3)$. In three dimensions $\Delta^2\phi(0)=-60/r^4$. In fact~\eqref{eq:densXV} gives exactly
+\[
+ \Delta\rho(0,0)=\frac{30\sigma\varepsilon}{\pi r^4}
+                     \frac{1+4\sigma\varepsilon}{(1+\sigma\varepsilon)^6}.
+\]
+
+It remains to move the evaluation in time. On $0\le t\le1$,~\eqref{eq:boundsXV} and the bound for $b$ control the metric, its first time derivative and the fluid variables relative to the background by $O(\varepsilon)$ in spatial $H^{N-1}$. The first-order system on the preceding pages expresses a time derivative of the state by smooth functions of it and its first spatial derivatives. Differentiating twice more costs at most three spatial derivatives in total. This gives $O(\varepsilon)$ for the differences of all derivatives through order three in the uniform norm by $N\ge8$ and Sobolev embedding. As the background acceleration vanishes identically, $\partial_t B=O(\varepsilon)$ there. The required time shift is $O(\varepsilon)$ by Corollary~\ref{cor:clock}.
+\end{proof}
+
+
+\noindent This is a test at specified centres. It does not presume that an observer starting at an arbitrary site can locate every such event. The result also leaves open how much contrast is accessible to an instrument of fixed precision at late times.

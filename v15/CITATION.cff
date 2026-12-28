@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: Use the preferred citation for the paper. This file accompanies its verification software.
+title: Can Pressure Reveal a Hidden Universe? Lifetime observations, interacting fluids and the boundary of analyticity
+type: software
+authors:
+- family-names: Tan
+  given-names: Sin Hon Albert
+  orcid: https://orcid.org/0009-0001-8996-7933
+version: '15.0'
+date-released: '2026-12-28'
+url: https://github.com/Albertito-AI/five-spheres
+preferred-citation:
+  type: report
+  title: Can Pressure Reveal a Hidden Universe? Lifetime observations, interacting fluids and the boundary of analyticity
+  authors:
+  - family-names: Tan
+    given-names: Sin Hon Albert
+    orcid: https://orcid.org/0009-0001-8996-7933
+  version: '15.0'
+  year: 2026
+  url: https://github.com/Albertito-AI/five-spheres/blob/main/v15/Five_Spheres_XV.pdf

@@ -1,0 +1,75 @@
+\bpage{Arbitrarily close, but never isometric}\label{sec:heat}
+A small observational error and a small change in a hypothesis are different things. We can test both at once. Use the same $h,r,m$ as before, and reduce the common amplitude further if needed. For $\sigma>0$ put
+\[
+ G_\sigma(y)=(2\pi\sigma^2)^{-3/2}e^{-|y|^2/(2\sigma^2)},
+ \qquad F^{[\sigma]}=G_\sigma*F_\xi .
+\]
+Use the lift for either topology. Recompute the density by \eqref{eq:densXV} with this new function. Smoothing the density and the metric independently could violate the constraint.
+
+\begin{theorem}[Analytic approximation on finite time intervals]\label{thm:heat}
+The smoothed initial metrics have positive analytic conformal factors. For a periodic and a selected aperiodic array, there is no isometry between any two nonempty open patches of their initial metrics. Nevertheless they admit smooth future complete developments with the following property. For any fixed finite $T$ and integer $k\ge0$, in the common gauge the metric and fluid variables on matched cylinders for $0\le t\le T$ differ in $C^k$ by at most $C_{T,k}\sigma^2$ for small $\sigma$. The match uses the original words. Constants may depend on the preparation parameters.
+\end{theorem}
+
+\begin{proof}[Proof, initial geometry]\renewcommand{\qedsymbol}{}
+Extending $x$ to complex values in the Gaussian integral gives an entire function by locally uniform domination. Positivity and boundedness of the conformal factor follow by averaging. A translation preserving the smoothed field preserves the original. Indeed the Fourier transform of the translation difference, in tempered distributions, vanishes after multiplication by the Gaussian multiplier. Test against any compactly supported smooth function divided by that nowhere zero multiplier. This gives zero on every such test and hence zero as a distribution. Thus no period has been introduced. Theorem~\ref{thm:rigid} now applies.
+
+For each multi-index $\beta$, Taylor's formula with the vanishing first moment gives
+\[
+ \|\partial^\beta(F^{[\sigma]}-F_\xi)\|_\infty
+ \le \tfrac32\sigma^2\sup_x\|D^2\partial^\beta F_\xi(x)\|_{\rm op}.
+\]
+The bound is uniform in the array. Formula~\eqref{eq:densXV} incurs a loss of two spatial derivatives, harmless for these profiles.
+\end{proof}
+
+\bpage{Why small tails do not spoil the approximation}
+\begin{proof}[Proof of Theorem~\ref{thm:heat}, continuation]\renewcommand{\qedsymbol}{}
+The smoothed profile no longer has a collar. A periodic extension at a word boundary could now introduce jumps. Use instead cubes of half side $B$ about cell midpoints, with $B>h/2+3D+1$. Multiply the actual lifted profile in each cube by the translate of one smooth cutoff which equals one on the cube of half side $B-1$ and vanishes near the boundary. Repeat periodically with period $2B$. Perform this operation on the perturbation $F$, leaving the background untouched.
+
+All resulting profiles, with or without smoothing, have common bounds on every fixed derivative. The estimates used in Theorem~\ref{thm:piece} require smallness in only a fixed finite Sobolev norm on this one torus. Hence the same amplitude works for the entire family by the norm criterion in \cite[Remark~11.2.1]{spXV}, even though the list is no longer finite. The speed and completeness arguments apply unchanged. Paste on cubes of half side $B-1-D$ by the shrinking ball proof. On the unsmoothed side uniqueness identifies these solutions with the ones previously constructed. On the periodic side use the equivariance under translations of the array to descend to its original quotient.
+\end{proof}
+
+\lead{What is actually measured here?}
+Compare the coordinate components and their derivatives after translating the centre of one word to the other. A fixed finite collection of smooth local measurements with uniform Lipschitz bounds on these data inherits the error estimate. A binary test of whether an exact derivative vanishes need not do so. A geodesic arriving just at a prescribed deadline might also respond discontinuously if the only recorded quantity is a yes or no.
+
+\feature{Analytic initial data forbid exact matching in this example. For any fixed number of derivatives and any fixed duration, the same data can be made arbitrarily close on the regions used in the smooth proof. This is an instability of inference under the specified observation norm.}
+
+\bpage{The estimate on a fixed slab}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:heat}]
+Here are details of the dependence on the data, since the time interval in the conclusion matters. On the auxiliary torus write the first-order system of Theorem~\ref{thm:piece} as
+\[
+          A^0(U)\partial_tU+A^i(U)\partial_iU=B(t,U).
+\]
+Smooth prescribed time dependence is understood also in the $A$'s. Use metric components and their first derivatives, logarithmic density and spatial velocity variables. On $[0,T]$ the stability bounds keep the variables in a compact part of the coordinate domain, with $A^0$ uniformly positive and first derivatives bounded, uniformly over all cutoffs. Time derivatives here follow from the equation.
+
+For clarity, differentiate spatially through an integer order $s\ge4$ and use the sum of the $A^0$ energies. Integration by parts on the torus leaves derivatives of the coefficients and commutators. In a term
+\[
+             \partial^\beta A^i(U)\,
+             \partial^{\alpha-\beta}\partial_i U,
+             \qquad 0<|\beta|\le|\alpha|\le s ,
+\]
+the chain rule gives products of differentiated factors of total order at most $s+1$, each at most $s$. Their $L^2$ norms are bounded by $C_{s,T}(1+\|U\|_{H^s})$. Indeed interpolate derivatives of order $j$ between bounded first derivatives and top derivatives in $L^2$, with reciprocal exponent $(j-1)/(2(s-1))$, then use H\"older. There are at least two differentiated factors. For time commutators substitute the equation for $\partial_t U$ before estimating. The resulting energy inequality is linear in one plus the energy. Gronwall gives uniform higher bounds from the uniform initial bounds.
+
+Subtract two such systems. Coefficient differences are smooth matrices times the state difference, using the small common neighbourhood of the background. With the higher bounds just obtained, the commuted energy of the difference obeys $E_s'\le C_{s,T}E_s$. The initial difference is $O(\sigma^2)$ in every fixed Sobolev norm, so $E_s(0)=O(\sigma^4)$. Sobolev embedding for sufficiently large $s$ and repeated use of the evolution equations give the asserted $C^k$ estimate. Apply it separately on either side of a matched unsmoothed cylinder and use the triangle inequality.
+\end{proof}
+\bpage{A much smaller error between the two records}
+The estimate just proved compares each experiment with its unsmoothed counterpart. In the actual comparison the two initial words agree on an open region. The first change visible to the other experiment has to arrive through a Gaussian tail.
+
+\begin{corollary}[A finite resolution bound]\label{cor:tail}
+Let $g_*=jh-3D>0$. For any fixed $T,k$ the matched difference in Theorem~\ref{thm:heat} is in fact at most
+\[
+                      C_{T,k}\exp[-g_*^2/(16\sigma^2)] .
+\]
+\end{corollary}
+\begin{proof}
+In coordinates about the centre of the common word, choose one cutoff equal to one on the closed cube of half side $h/2+3D+g_*/4$ and supported inside the cube of half side $mh/2-g_*/2$. Both cubes fit since $mh/2=h/2+3D+g_*$. Periodise the two smoothed, cut-off perturbations on a torus of side $mh$. Decrease the common amplitude once more, using the same uniform derivative bounds. On the actual cylinders the auxiliary solutions agree with the desired ones by the shrinking ball argument.
+
+Every point of the support of the cutoff is at least $g_*/2$ from a possible disagreement. Move any spatial derivatives in the convolution to the two original profiles. Their difference in that derivative after smoothing is bounded on the support by a constant times
+\[
+ \prob(|Z|\ge g_*/(2\sigma))\le
+ 2^{3/2}\exp[-g_*^2/(16\sigma^2)],\qquad Z\sim{\cal N}(0,I_3).
+\]
+This follows by integrating $\exp(|Z|^2/4)$ against the unit Gaussian. Product differentiation preserves the bound after multiplication by the cutoff. Apply the difference estimate on the common torus directly.
+\end{proof}
+
+Thus even the rate at which each experiment approaches its smooth precursor overstates how quickly the two experiments can be told apart. No uniformity as $T$ or $k$ tends to infinity is claimed. No lower bound of the same size on a detector's response has been derived.
+

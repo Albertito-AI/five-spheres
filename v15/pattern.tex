@@ -1,0 +1,137 @@
+\bpage{An order of two marks}\label{sec:mark}
+Choose any cell size $h>0$, take $0<r<h/6$ and put two centres in the cell at $hn$,
+\[
+          c_n^\pm=hn\pm(h/6)e_1,\qquad n\in\mathbb Z^3 .
+\]
+At the positive centre place the sign $\xi_n$ and at the negative centre its opposite. Here $\xi$ is any array with values $1,-1$. Use the radial bump of section~\ref{sec:signXV} and set
+\[
+ F_\xi(x)=\sum_{n\in\mathbb Z^3}\xi_n
+          \{\phi(x-c_n^+)-\phi(x-c_n^-)\},
+ \qquad\psi_\xi=1+\varepsilon F_\xi .
+\]
+The sum is locally finite and the supports are disjoint. Its derivatives of each fixed order are bounded independently of the array. All cells have identical collars. The constraints hold pointwise with $K=-H_0\gamma$. No elliptic solve with a source at infinity is being assumed. We prescribe geometry first and solve the scalar constraint for density.
+
+\lead{Which quantity has been balanced?}
+Reflection about the central plane of the cell interchanges the two choices. The proper volumes, integrals of initial energy density, and integrals of any fixed continuous scalar function of the initial density against proper volume coincide cell by cell. For example, put $N=\rho^{1/(1+w)}$. Energy conservation along $u$ gives
+\[
+             u(\rho)=-(1+w)\rho\,\nabla_a u^a,\qquad
+             \nabla_a(Nu^a)=0 .
+\]
+Initially $u$ is the future unit normal. Each cell therefore carries the same initial flux of this conserved current. Later the flux may cross a cell face. There is no assertion of conserved energy for a fixed coordinate cell.
+
+The local pressure gradient is nonzero somewhere. The centre has a density different from that of the collar, and the initial fluid is normal. By the spatial Euler equation some fluid worldlines accelerate immediately. The signs change actual fluid data. On the other hand the order of a pair requires a choice of spatial orientation. We never assume that a lone observer knows an absolute positive lattice direction.
+
+\bpage{A development for every infinite array}\label{sec:assembly}
+Put $D=d(\infty)$ as in Theorem~\ref{thm:piece}. Fix an odd integer $m=2j+1$ so large that
+\[
+                         jh>3D .
+\]
+Write $W_n=(\xi_{n+k})_{|k|_\infty\le j}$ for a word about cell $n$. Regard each of the $2^{m^3}$ possible words as periodic data on a cubic torus of side $mh$, with that cell at its centre. Use one $\varepsilon>0$ below all the finitely many thresholds. It can be arbitrarily small. At no point is a stability threshold uniform in $m$ required.
+
+\begin{theorem}[Local construction of the whole future]\label{thm:local}
+Every array has a smooth development on $[0,\infty)\times\R^3$ with positive density and pressure, future causal geodesic completeness and Cauchy sections of constant $t$. The solution on the full cylinder of spatial radius $2D$ about any point of cell $n$ is a translate of the lifted evolution of $W_n$. Periods of the array are periods of the solution.
+\end{theorem}
+
+\begin{proof}
+For each $n$ use the lifted periodic solution on the vertical cylinder whose base is the open cube
+\[
+              |x-hn|_\infty<mh/2-D .
+\]
+At any point of intersection, the closed initial ball of radius $d(t)$ lies strictly inside both original word cubes. The initial data coincide there, including gauge data, with the same data on $\R^3$. The coincidence assertion of Theorem~\ref{thm:piece} gives equality of all fields on the overlap. These open sets cover space. This defines a smooth solution by restriction, with no interface stress. Since $h/2+2D<mh/2-D$, each required cylinder lies in the selected chart. Translating by an array period preserves the entire prescription.
+\renewcommand{\qedsymbol}{}\end{proof}
+
+The condition involves $m$, not a lower bound on $h/D$. Initial bump supports must be disjoint. Future domains of influence may overlap. Each word is evolved as a single nonlinear fluid. Adding the separate evolved perturbations would give no such solution.
+
+\bpage{Completeness cannot be read off a picture}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:local}]
+The assembled metric has the same time function and speed bound as the pieces. Every future causal curve, parametrised by $t$, travels a total coordinate distance at most $D$. A curve ending at finite coordinate time has a limiting point and admits a causal continuation. Applied also to the past as far as the initial slice, this proves the Cauchy assertion. More precisely, on the open interior the levels $t>0$ are Cauchy surfaces. We include the regular initial boundary when comparing prepared records.
+
+For geodesic completeness, take a future causal geodesic and choose the word at its starting point. Its entire future remains at least a positive coordinate distance from the side of that cylinder. It agrees with the geodesic of the lifted periodic solution for as long as both are defined. That solution is future causally geodesically complete. Its lifted geodesic also stays inside the cylinder by the speed bound. Uniqueness and extension therefore give infinite affine length in the assembled spacetime. For a periodic array the corresponding quotient inherits these conclusions by lifting curves.
+\end{proof}
+
+\fig{cone.pdf}{A section through one word. The middle region contains the paths and relays through an anchor. Evolving that region needs a wider initial margin. The lines show travel bounds in the variable $d(t)$, not computed sound fronts.}
+
+\lead{Why the construction is local}
+An infinite array can have infinite global Sobolev norm relative to the background on $\R^3$. The finite list of periodic problems avoids applying the compact stability theorem on that space. For the antecedent of using local data to control an entire future see Ringstr\"om \cite[Theorem~2]{ringXV} for scalar matter.
+
+\bpage{The pressure and lifetime theorem}\label{sec:pair}
+An anchored observer follows a future-directed causal trajectory through a given event, of arbitrary duration. Its record is the union of its causal pasts in the prepared region, carrying the metric, time orientation, density, pressure and fluid velocity. Observers are probes of a fixed solution. They have no power to replace its stress tensor. A local protocol may use earlier replies to choose its later trajectory.
+
+\begin{theorem}[Pressure and lifetime]\label{thm:pair}
+Fix $\Lambda>0$, $0<w<1/3$ and an expanding flat background of positive initial density. There exist a single spatially compact torus solution and uncountably many spatially noncompact solutions of the same Einstein--Euler system with $p=w\rho$. They have the properties of Theorem~\ref{thm:local}, using the periodic quotient on the compact side. Their complete initial metrics on the noncompact side can be taken pairwise nonisometric, none isometric to the periodic lift. They have the following additional properties.
+\begin{enumerate}
+\item Every anchor in either member of a comparison has a counterpart in the other, at the same coordinate time. One identification matches the records of \emph{all} trajectories through that anchor.
+\item On a fixed time slice or a common sufficiently low constant-density slice, the normalised distributions of rooted observations agree. On a noncompact slice the distribution means the limiting spatial frequency specified below. Coordinate volume, induced proper volume and particle flux each work separately.
+\item The observation statements still hold if records begin on a common low constant-density slice. The signs can still be distinguished locally at the centres on the early such slice of Proposition~\ref{prop:accXV}.
+\end{enumerate}
+\end{theorem}
+
+The assertion about inequivalent initial data refers to the original preparation. We do not use a separate rigidity assertion about extensions to the past of a later density slice. Nor do we identify a physical mechanism choosing a uniformly random location on infinite space. The comparison uses limits of normalised averages.
+
+\bpage{Two ways of laying out the words}
+We recall and prove the counting device of XIV, pp.~29--31 \cite{xiv}. The marks and evolution have changed. Only the array argument is inherited.
+
+\lead{Periodic side}
+Choose nonnegative integers $l_i$, $1\le i\le3$, differing by at most one with sum $m^3$. Take $m\ge3$. Give the torus sides $hm\,2^{l_i}$. Label the $m^3$ residues $r'\in\{0,\ldots,m-1\}^3$ bijectively by pairs $(i,k)$ with $0\le k<l_i$. At $mq+r'$ write bit $k$ of $q_i$ in the cyclic group of order $2^{l_i}$. Interpret bits as signs.
+
+A cube of side $m$ starting at $mq+s$ sees each residue once. For residue $r'$ and its label $(i,k)$ it reads bit $k$ of
+\[
+                  q_i+\mathbf1_{\{r'_i<s_i\}}\pmod {2^{l_i}} .
+\]
+For fixed $s$ recover the bits of each $q_i$ from lowest to highest. The carry into the current bit depends only on the known increment and already recovered lower bits. This proves a bijection with all words. Thus each word has the same frequency, also for windows indexed by their centres.
+
+\lead{Noncompact side}
+Assign independent fair signs on $\mathbb Z^3$. For a fixed finite rectangular word, split its starts by residue modulo the side lengths. In each class the indicators are independent. The variance of their mean in cubes $[-N,N]^3$ is $O(N^{-3})$. The probabilities of an error exceeding any fixed tolerance are summable by Chebyshev's inequality. Almost surely only finitely many such errors occur, by the union bound on the tail. Take all rational tolerances and all words at once.
+
+Every resulting array in this full-measure set has all finite rectangular words with their fair frequencies. In particular no nonzero integer translation is a period. A word with different values at that displacement occurs. Each individual array has probability zero, so there are uncountably many choices. From now on the chosen arrays are fixed.
+
+\bpage{How the observers are matched}
+\begin{proof}[Proof of Theorem~\ref{thm:pair}, records and frequencies]\renewcommand{\qedsymbol}{}
+Match anchors by their word, displacement within the central cell and coordinate time. Every portion of a lifted trajectory from or to that anchor travels at most $D$. Any causal signal reaching that trajectory travels at most a further $D$. Concatenated relays are subject to the same integral bound. Thus all relevant paths fit in the common cylinder. A compact period exceeds $4D$, so projection of the cylinder is injective. A proposed shortcut from outside would itself lift from its receiving endpoint to a path obeying the same travel bound. This proves equality of whole records, in both directions and simultaneously for all trajectories through the given anchor.
+
+Let $y$ be the offset in the half-open central cell $C$. For a fixed section and a given word $W$, write $J_W(y)$ for the density with respect to $dy$ of the sampling measure. It is $1$ for coordinate sampling, the induced volume density for proper sampling and that density times $-N g(u,n_\Sigma)$ for current flux, where $n_\Sigma$ is the future unit normal. On a density section use its graph from Corollary~\ref{cor:clock}. That graph, its derivatives and all these weights are local to the word. For a fixed section they are bounded and positive by smoothness and finiteness. For any bounded measurable reading $F$ of the rooted data by a common rule with no absolute cell address, the mean is
+\[
+ \frac{\displaystyle\sum_W 2^{-m^3}\int_C F(W,y)J_W(y)\,dy}
+ {\displaystyle\sum_W 2^{-m^3}\int_C J_W(y)\,dy}.
+\]
+On the compact side this follows by counting, and on the other side by taking increasing centred cubes of cells. Clipping to centred coordinate cubes changes only a vanishing boundary fraction. Independent local randomisation can first be integrated out.
+
+Restricting to the future of a common density slice simply restricts both matched records by the same scalar inequality. There is no requirement that a future traveller retain knowledge of the preparation grid.
+\end{proof}
+
+\bpage{How to rule out a disguised periodic lift}\label{sec:rigid}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:pair}]
+An isometry between two lifted initial metrics is a Euclidean conformal diffeomorphism of $\R^3$, since both metrics are positive multiples of the Euclidean one. By Liouville's theorem \cite[Theorem~100]{liou} it is a similarity. A direct derivation is given below. Its constant dilation must be one. Indeed the supremum of each conformal factor is $1+\varepsilon$ and the map is onto.
+
+The components where the conformal factor differs from one are exactly the open balls. Their centres and signs must correspond under this rigid motion. The two centres within a pair have separation $h/3$. All other centres are at distance at least $2h/3$ from either one. Thus the pairs are intrinsic to the pattern, and their midpoints form the cubic lattice. A rigid motion preserving the lattice has an integer translation in lattice units and a signed permutation of the axes. It must also preserve the line of the pairs. There are only countably many such motions. Each isometry class therefore contains at most countably many arrays. Any translational period would be an integer shift of the array. The selected infinite arrays have none. This proves the inequivalence assertions.
+\end{proof}
+
+\lead{A short proof of the rigidity used here}
+If a smooth conformal map pulls back the Euclidean metric to $e^{2v}\delta$, flatness gives
+\[
+ 0=-v_{ij}+v_i v_j-(\Delta v+|\nabla v|^2)\delta_{ij}
+\]
+by substituting $\Gamma^k_{ij}=\delta_{ki}v_j+\delta_{kj}v_i-\delta_{ij}v_k$ into the three-dimensional Ricci tensor. Tracing gives $\Delta v=-|\nabla v|^2/2$. Hence $b=e^{-v}$ satisfies
+\[
+         b_{ij}=\frac{|\nabla b|^2}{2b}\delta_{ij}.
+\]
+The common coefficient is constant since each of its partial derivatives is zero by differentiating a different diagonal entry and commuting derivatives. Thus $b=A|x|^2+B\cdot x+C$ with $|B|^2=4AC$. Either $b$ is constant, giving a local similarity by preservation of straight geodesics, or $b=A|x-x_*|^2$ with $A>0$, impossible globally for a positive $b$.
+
+\bpage{Why analyticity changes the question}\label{sec:analytic}
+The preceding argument gives a boundary to the construction. We state it on initial data, where it needs no analyticity theorem for the subsequent fluid evolution.
+
+\begin{theorem}[An analytic obstruction]\label{thm:rigid}
+Let $\psi_1,\psi_2$ on $\R^3$ be positive real analytic functions bounded above and away from zero. If the metrics $\psi_i^4\delta$ on two nonempty open patches are isometric, that local identification on a connected patch extends to a global similarity of the Euclidean coordinates carrying one metric to the other. In particular a full lattice of periods on one side implies such a lattice on the other.
+\end{theorem}
+\begin{proof}
+The preceding computation leaves two cases. In the nonconstant case precompose with an inversion taking infinity to $x_*$, whose dilation cancels $1/(A|x-x_*|^2)$. The resulting map is a local similarity, so the original map is the restriction of a translated, rotated or reflected and scaled inversion. Write it as $F$ with dilation $\lambda$. Then
+\[
+              \psi_1(x)^2=\lambda(x)\psi_2(F(x))^2 .
+\]
+Both sides are analytic on $\R^3$ minus the pole. This set is connected, so equality extends throughout it. Approaching the pole makes the right side unbounded while the left stays bounded. This excludes inversion. For a similarity the same identity extends throughout space. Conjugating translations by a similarity proves the last assertion.
+\end{proof}
+
+Consequently even a small open part of the original preparation can carry decisive information under an analytic promise. If a record identification includes a smooth identification of that part of the preparation, the induced metrics must agree there. The conclusion excludes the periodic versus aperiodic contrast in this analytic class. It permits a quotient and its periodic lift. It says nothing about deciding analyticity with a finite-precision instrument, nor about records which omit the original slice.
+
+The distinction is exact. Real analytic approximations of the initial geometry need not make the topological question stable.
+

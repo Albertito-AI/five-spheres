@@ -1,0 +1,32 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Can the edge send a signal?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d42;background:#f5f4f0;font:17px/1.55 Georgia,serif}
+main{margin:0 auto;max-width:940px;padding:clamp(15px,4vw,48px)}header,small,label,strong,button,output,footer{font-family:system-ui,sans-serif}
+header,footer{color:var(--a);font-size:13px;font-weight:660;letter-spacing:.09em}header{border-bottom:1px solid #ccd3d3;padding-bottom:16px}h1{font-size:clamp(32px,5vw,48px);line-height:1.13;margin:24px 0 10px}p{margin:10px 0 18px}section{padding:clamp(14px,3vw,25px);background:white;border-radius:12px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}label,output{font-weight:640;font-size:14px}output{float:right;color:var(--a)}input{display:block;accent-color:var(--a);width:100%;margin:13px 0 8px}
+svg{display:block;margin:12px auto;width:100%;max-width:680px}svg text{font:16px system-ui;fill:#152d42}strong{font-size:24px;color:var(--a);display:block}
+button{background:var(--a);color:white;border:0;font-weight:620;padding:11px 16px;border-radius:5px;cursor:pointer}
+small{display:block;font-size:14px}footer{letter-spacing:0;margin-top:18px}a{color:inherit}button:focus-visible{outline:3px solid #d48c48;outline-offset:2px}
+@media(max-width:580px){.controls,.grid{grid-template-columns:1fr} body{font-size:16px}svg text{font-size:20px}}
+</style>
+<body style="--a:#00675e"><main><header>ATLAS OPEN MATHEMATICS &nbsp; / &nbsp; FIVE SPHERES XV</header><h1>Can the edge send a signal?</h1><p>Two initial arrangements agree over a cube. Start anywhere in its central cell. How much room does the proof need to match every journey and all incoming messages?</p>
+<section><div class="controls"><label>Cells on each side, j<output id="a0v"></output><input type="range" id="a0" min="1" max="14" step="1" value="4"></label><label>Cell width, h<output id="a1v"></output><input type="range" id="a1" min="0.5" max="4" step="0.1" value="2"></label><label>Travel bound, D<output id="a2v"></output><input type="range" id="a2" min="0.1" max="4" step="0.1" value="2"></label><label>Smoothing scale, σ<output id="a3v"></output><input type="range" id="a3" min="0.05" max="1" step="0.05" value="0.2"></label></div><svg id="plot" viewBox="0 0 520 226" role="img" aria-label="Three bars compare the common margin, the reach of the records and the full margin used to evolve them."></svg>
+<div class="grid" aria-live="polite"><div><small>Margin after allowing for evolution</small><strong id="left"></strong></div><div><small>Exponential factor for analytic smoothing</small><strong id="right"></strong></div></div><p id="note"></p>
+<button id="reset">Restore example</button></section><p>Distances use one comoving scale. D is an upper bound on future travel. The argument reserves D for the journey, a further D for incoming signals and D for evolving the comparison region. The required cube has 2j + 1 cells along each side. The factor exp(−g²/(16σ²)) from Corollary 8 multiplies an unspecified constant at fixed duration and derivative order. It is neither an observed error nor a probability.</p>
+<footer>Albert Tan Sin Hon · 28 December 2026 · <a href="https://github.com/Albertito-AI/five-spheres/tree/main/v15">Source and paper</a> · CC BY 4.0 / MIT</footer></main>
+<script>
+const el=id=>document.getElementById(id), txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>', rect=(x,y,w,h,col)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+col+'"/>'
+const controls=[...document.querySelectorAll('input')];
+const run=()=>{let args=controls.map(a=>{el(a.id+'v').textContent=a.value;return Number(a.value)});update(...args)}
+controls.forEach(c=>c.oninput=run);el('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);run()}
+function update(j,h,D,s){
+ const w=j*h,g=Number((w-3*D).toFixed(8)),scale=450/Math.max(w,3*D),bar=(i,x,name,c)=>txt(17,i,name+'  ·  '+x.toFixed(2))+rect(17,i+10,x*scale,20,c)
+ el('plot').innerHTML=bar(24,w,'Common margin   jh','#274f88')+bar(97,2*D,'Records   2D','#007366')+bar(170,3*D,'Records and evolution   3D','#b9472b')
+ el('left').textContent='g = '+g.toFixed(2)
+ const power=-(g*g)/(16*s*s)/Math.LN10, b=Math.floor(power)
+ el('right').textContent=g>0?(power< -3?'10^('+power.toFixed(2)+')':Math.pow(10,power).toPrecision(4)):'No estimate'
+ el('note').textContent=(g>0?'The strict margin holds. Try reducing σ while keeping this cube fixed.':'The proof needs jh strictly greater than 3D. Failure here does not imply a signal arrives.')+' The smallest admissible j is '+(Math.floor(3*D/h+1e-9)+1)+'.'
+}
+run()
+</script></body></html>
