@@ -4,6 +4,8 @@
 
 ## The Least Energy of a Hidden Universe. Cubic support and the logarithmic cost in stress fluctuations
 
+[Zenodo · 10.5281/zenodo.25706844](https://doi.org/10.5281/zenodo.25706844)
+
 **Version 12.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
 [35-page paper](v12/Five_Spheres_XII.pdf) · [Offline experiment](v12/Five_Spheres_XII_Lab.html) · [Mathematical source](v12/Five_Spheres_XII.tex) · [Numerical checks](v12/checks.txt)
