@@ -4,6 +4,8 @@
 
 ## Can a Hidden Universe Obey Einstein’s Equations? Total momentum, compact correlations and an exact dust construction
 
+[Zenodo · 10.5281/zenodo.25708599](https://doi.org/10.5281/zenodo.25708599)
+
 **Version 14.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
 [36-page paper](v14/Five_Spheres_XIV.pdf) · [Offline experiment](v14/Five_Spheres_XIV_Lab.html) · [Mathematical source](v14/Five_Spheres_XIV.tex) · [Numerical checks](v14/checks.txt)

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: Use the preferred citation for the paper. This file accompanies its verification software.
-title: Can a Hidden Universe Obey Einstein’s Equations? Total momentum, compact correlations and an exact dust construction
+title: "Can a Hidden Universe Obey Einstein\u2019s Equations? Total momentum, compact correlations and an exact dust construction"
 type: software
 authors:
 - family-names: Tan
@@ -11,7 +11,7 @@ date-released: '2026-12-28'
 url: https://github.com/Albertito-AI/five-spheres
 preferred-citation:
   type: report
-  title: Can a Hidden Universe Obey Einstein’s Equations? Total momentum, compact correlations and an exact dust construction
+  title: "Can a Hidden Universe Obey Einstein\u2019s Equations? Total momentum, compact correlations and an exact dust construction"
   authors:
   - family-names: Tan
     given-names: Sin Hon Albert
@@ -19,3 +19,4 @@ preferred-citation:
   version: '14.0'
   year: 2026
   url: https://github.com/Albertito-AI/five-spheres/blob/main/v14/Five_Spheres_XIV.pdf
+  doi: 10.5281/zenodo.25708599
