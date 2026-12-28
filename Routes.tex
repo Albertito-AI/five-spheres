@@ -1,0 +1,231 @@
+\bpage{How far may the answer travel?}\label{route:model}
+Fix a starting epoch and put its conformal time equal to zero. Use units in which light travels one comoving unit per unit of conformal time. For a discrete translation group $\Lambda\subset\R^3$, allow any rank from zero to three. The spacetime and its metric are
+\[
+ [0,T)\times(\R^3/\Lambda),\qquad
+ g=a(t)^2(-\dd t^2+|\dd x|^2),\qquad 0<T<\infty .
+\]
+The positive smooth scale factor, the clock $t$ and the comoving frame are given. The origin of our experiment is $p=(0,[0])$. A lift of a path chooses continuous representatives in ordinary space. From a fixed representative the lift is unique. In these coordinates causal motion has speed at most one.
+
+Let one receiver leave $p$ along a timelike path with lift $y(0)=0$ and $|y'|\le\beta<1$ almost everywhere. All paths are locally absolutely continuous. Permit any number of light signals and slower couriers. A report must reach this receiver at a time $t<T$. A first guess is that a period longer than $T$ can never be measured. It forgets that the receiver can go out to meet the message.
+
+\lead{The active experiment}
+Every intervention descends causally from $p$. At a proposed reception event $q=(t,[y(t)])$ grant even the full geometry of the diamond
+\[
+ D(p,q)=J^+(p)\cap J^-(q),
+\]
+including its clock, frames, coincidences and all causal routes. This is an upper bound on the geometric information available there. An actual signal experiment below needs much less.
+
+Only effects of the interventions on a common homogeneous background are included. Assume causal local propagation on the given metric, the same apparatus and initial settings, and identical responses on isometric marked diamonds. In particular there is no external registry of positions, prearranged distant network or incoming record of the topology. The experiment uses test signals. It makes no allowance for a change in the metric caused by their energy.
+
+\lead{Which beginning?}
+If $u$ denotes cosmic proper time and $a_{\rm c}(u)$ the scale factor in that time, then $T=\int_{u_0}^\infty\dd u/a_{\rm c}(u)$ for an ever expanding future of finite conformal duration. A laboratory founded at $u_0$ may inherit records made before $u_0$. To include them the lower limit must be moved back to their actual beginning, or their contents supplied as extra initial data.
+
+\bpage{The gluing of all possible routes}\label{route:gluing}
+Write $B_R=\{x:|x|<R\}$, $S_R(\Lambda)=\Lambda\cap B_R$, including zero. Fix the endpoint lift $d=y(t)$. The possible displacements from the origin have the form $d+\lambda$, where
+\[
+ A=\{\lambda\in\Lambda:|d+\lambda|\le t\}.
+\]
+Indeed each such displacement is realised by a straight causal route. All these offsets satisfy $|\lambda|\le t+|d|\le(1+\beta)t$. We must still account for the meetings of different routes along the way.
+
+\begin{lemma}[The entire diamond]\label{route:lemma}
+For fixed $a,t,y$, the finite set $A$ determines the marked diamond, including the identifications between its lifted routes.
+\end{lemma}
+\begin{proof}
+In the covering space take the union $U$ over $\lambda\in A$ of
+\[
+ 0\le s\le t,\qquad |x|\le s,\qquad |x-d-\lambda|\le t-s .
+\]
+Its projection is the diamond. To see surjectivity, lift any complete route through the desired event starting from $0$. Conversely each point of $U$ lies on a broken straight route of the required kind.
+
+For $(s,x),(s,x')\in U$ the identification rule is precisely
+\[
+                  x'-x\in A-A .
+\]
+Sufficiency follows since $A-A\subset\Lambda$. For necessity suppose $x'-x\in\Lambda$. Translate a suffix from $x$ ending at $d+\lambda$ by $x'-x$. Prepend a route from zero to $x'$. Its endpoint shows that $\lambda+x'-x\in A$, as required.
+
+The resulting quotient is homeomorphic to the diamond by compactness and the Hausdorff property. The local line element and frame agree under all the translations. Every causal segment between two events in the diamond can be extended at both ends to a route from $p$ to $q$. Its lift therefore occurs in $U$. This also determines the causal relations inherited from the whole spacetime.
+\end{proof}
+
+A difference of two offsets may exceed either offset in length. Imposing only a cutoff on the identifications themselves would require a separate justification. Translating the suffix avoids that difficulty.
+
+For example, if $\Lambda$ has no nonzero vector shorter than $(1+\beta)T$, then $A=\{0\}$ throughout. The entire diamond is an embedded copy of its counterpart in the cover. Relays which meet somewhere outside the diamond cannot alter this conclusion. A message from that meeting reaching $q$ would place the meeting in the diamond by definition.
+
+\bpage{What an active observer can distinguish}\label{route:active}
+An experiment may select its next route after reading an earlier report. Require its choices and stopping rule to be causal and well posed. In particular they must give the same history up to any time on identical observations with the same random seed. One precise model permits a locally finite sequence of decisions before $T$, with continuous recording along each intervening path.
+
+\begin{theorem}[Active records in a common frame]\label{route:theorem}
+Put $R=(1+\beta)T$. Two translation groups $\Lambda,\Gamma$ give the same family of marked active records, indexed by the same controls, if and only if
+\[
+                       S_R(\Lambda)=S_R(\Gamma).
+\]
+The necessity holds already for ideal directed light pulses and coincidence tests. For the class of all timelike receivers the radius is $2T$.
+\end{theorem}
+\begin{proof}
+Equality gives the same $A$ at every possible endpoint by the strict inequality $t<T$. Lemma~\ref{route:lemma} applies. These identifications respect earlier reports. A route to an earlier reception event extends along the receiver, and its representatives in the two models still correspond by the same lifts. Thus the same controls produce the same observations. Induction over successive decisions deals with feedback, seed by seed. Internal relay choices are covered by the assumed local response on the diamond.
+
+Conversely let $\lambda$ occur only on one side of the displayed equality. Put $n=\lambda/|\lambda|$ and send light from $p$ in direction $n$. The receiver travels with $y(s)=-\beta s n$. At
+\[
+               t_* = \frac{|\lambda|}{1+\beta}<T
+\]
+the signal and receiver coincide exactly when $t_* n-y(t_*)=\lambda$ is a period. An earlier crossing need not absorb the test ray.
+
+For unrestricted timelike paths, $|y(t)|<t$ for $t>0$, giving the upper bound $2T$. Each shorter vector admits the preceding test at some constant $\beta<1$.
+\end{proof}
+
+The test compares specified candidates in a calibrated frame. It need not work in a single voyage for every orientation of an unknown space.
+
+\lead{Finite resolution for a fixed pair}
+At the proposed coincidence in the rival space, the comoving separation is $\delta=\operatorname{dist}(\lambda,\Gamma)>0$ if $\lambda\notin\Gamma$. During a timing error $h$ the separation changes by at most $(1+\beta)|h|$. Thus in the geometrical test there is room for a nonzero tolerance on both timing and position for this pair. There is no uniform tolerance as a rival period tends to $\lambda$.
+
+\bpage{When the sources precede the observer}\label{route:past}
+Suppose instead that the entire causal past since time zero is given at each reception. It may contain sources which owe their existence to no action of the observer. To keep the mathematical claim precise, we compare these pasts as geometries with their cosmic clocks and comoving frames. A homogeneous universe allows the reception point to be centred at the origin whatever the path taken.
+
+\begin{proposition}[Complete pasts]\label{route:cone}
+All such pasts agree in fixed frames exactly when $S_{2T}(\Lambda)=S_{2T}(\Gamma)$. If the axes are unmarked but the clock and apex are retained, the criterion is equality up to a single orthogonal map.
+\end{proposition}
+\begin{proof}
+A past at time $t$ is the image of the solid cone $0\le s\le t$, $|x|\le t-s$. Representatives at the same epoch are identified precisely when their difference is a period. Every such difference has length at most $2t$. A causal segment in the past extends to the apex and so is represented by a lift in this cone.
+
+Conversely a clock-preserving isometry on the interior, composed with projection from the open cone, lifts to the other covering space since the open cone is simply connected. It has the form $(s,x)\mapsto(s,Qx+c)$ with $Q$ orthogonal. Indeed the spatial differential is orthogonal, the vanishing mixed metric terms force the spatial map to be independent of $s$, and a Euclidean local isometry is affine on each ball since it preserves straight geodesics. The affine maps agree on overlaps. The marked frames fix $Q$ to be the identity when prescribed.
+
+For any $|\lambda|<2t$, at some positive $s$ the representatives $\pm\lambda/2$ lie inside the cone. They coincide in the first space exactly when their images coincide in the other. This tests $Q\lambda$. Finally there are only finitely many periods shorter than $2T$ in either group. A single $t<T$ sufficiently close to $T$ tests all of them.
+\end{proof}
+
+This conclusion concerns an ideal geometric record. It does not presume that a pair of images in an actual catalogue carries proof of a common origin.
+
+\lead{Do the pasts fit together?}
+For a single moving observer, the past at an earlier event lies in the past at every later event. Choose the same lifted path in both spaces after fixing the common axes. A lifted route ending at the earlier event extends along the path to the later one. The two cone constructions then agree on that route. Hence their identifications are consistent through the observer's whole history. Demanding consistency under a simultaneous comparison of all observers at widely separated locations would be a stronger requirement. Such a comparison could supply the very coincidences under investigation.
+
+\bpage{When a finite list settles the whole space}\label{route:rank}
+Let $S=S_R(\Lambda)$ be known for a finite $R>0$, and write
+\[
+ H=\operatorname{span}_{\mathbb Z}S,\qquad
+ W=\operatorname{span}_{\R}S,\qquad k=\dim W .
+\]
+The passages from a finite list to the subgroup it generates and from that subgroup to the full translation group are different. The following low-dimensional fact from the geometry of numbers makes the first passage particularly effective.
+
+\begin{lemma}[Generation inside the visible span]\label{route:generation}
+In Euclidean dimension at most four, $H=\Lambda\cap W$.
+\end{lemma}
+\begin{proof}
+For $k=0$ the claim is immediate. Choose independent $v_1,\ldots,v_k$ in $S$, and denote by $v_i^*$ their orthogonal components after Gram--Schmidt. Start with $w\in\Lambda\cap W$. For $i=k,\ldots,1$ subtract an integer multiple of $v_i$ so that the current coefficient along $v_i^*$ lies in $[-1/2,1/2]$. This preserves the coefficients already reduced. The residue $r\in\Lambda$ satisfies
+\[
+ |r|^2\le\tfrac14\sum_i |v_i^*|^2< kR^2/4\le R^2 .
+\]
+Thus $r\in S$, proving that $w\in H$. The opposite inclusion is immediate.
+\end{proof}
+
+In three dimensions, $k=3$ therefore determines the entire group. If $k<3$, $H$ itself is possible. So too is $H\oplus L\mathbb Z^{3-k}$ in orthonormal complementary directions for every $L\ge R$. Both give precisely $S$. The former space is noncompact. The latter spaces are compact with unbounded possible volume at any fixed epoch.
+
+\lead{Why dimension enters}
+Use the classical example $D_5^*$, as in \href{https://arxiv.org/pdf/2106.03183}{S.~Regavim (2021), p.~2}, where the preceding low-dimensional bound also follows from the estimate attributed to van der Waerden. In dimension five take $h<R<\sqrt5\,h/2$ with $h>0$. Adjoin $(h/2)(1,1,1,1,1)$ to $h\mathbb Z^5$. The new coset has no member shorter than $R$. The two lists agree and span five dimensions, yet the fundamental volumes differ by a factor of two. Full rank alone loses its force.
+
+\lead{The status of the list}
+For a comoving observer one ideal flash with direction and time recorded gives every nonzero period shorter than $T$ over the entire future. Each period specifies its own time of return. No missing entry near $T$ can in general be ruled out by this experiment at an earlier deadline. With motion allowed, even the list of possible responses is indexed by alternative voyages.
+
+\bpage{A freely falling receiver}\label{route:free}
+The constant peculiar speed in the directed test may require propulsion. Give the receiver instead a maximum comoving momentum per unit rest mass $P\ge0$ at launch, and thereafter require free fall. With proper time $\tau$, the spatial geodesic equations conserve the components of $a^2\dd y/\dd\tau$ by translation symmetry. If their Euclidean norm is $p_*$, the normalisation of the timelike tangent gives
+\[
+ a^2\frac{\dd t}{\dd\tau}=\sqrt{a^2+p_*^2},
+ \qquad |y'(t)|=\frac{p_*}{\sqrt{a(t)^2+p_*^2}} .
+\]
+The trajectory is straight in comoving space. Put
+\[
+ D(t)=\int_0^t\frac{P\,\dd s}{\sqrt{a(s)^2+P^2}},
+ \qquad D(T)=\lim_{t\uparrow T}D(t).
+\]
+\begin{corollary}[Redshifting momentum]\label{route:geodesic}
+The radius in Theorem~\ref{route:theorem} for this family is $T+D(T)$.
+\end{corollary}
+\begin{proof}
+Every endpoint satisfies $|d|\le D(t)$. Conversely the function $t+D(t)$ increases continuously from zero to the stated supremum. To test a shorter nonzero vector, launch a receiver with momentum magnitude $P$ along the opposite direction and use the unique time when $t+D(t)$ equals its length.
+\end{proof}
+
+\lead{An expansion lasting for ever}
+Take $a(t)=(1-t/T)^{-1}$. Then the elapsed comoving proper time is $-T\log(1-t/T)$, which diverges. Nevertheless direct integration gives
+\[
+             D(T)=T\,\frac{P}{\sqrt{1+P^2}+1}.
+\]
+At $P=4/3$ the initial speed is $4/5$ and the receiver adds just $T/2$ to the reach of the light signal. Maintaining that initial speed would add $4T/5$. Both budgets concern the given comoving slicing. In this example the reference congruence is specified separately, since the local de Sitter metric does not single it out.
+
+\lead{The end of the budget}
+A period of length exactly $T+D(T)$ never gives this meeting. Even an unlimited sequence of later decisions sees only offsets in the open ball. Taking the limit of a record already identical at each finite time cannot restore the missing coincidence.
+
+\bpage{The voyage with an unknown axis}\label{route:axis}
+Now compare the cover $\R^3$ with the quotient by $\ell\mathbb Z u$, where $\ell>0$ is known and the unit vector $u$ is hidden. The axes $u$ and $-u$ represent the same hypothesis. The same comparisons hold if each candidate has additional orthogonal periods exceeding $2T$, with no other short offsets.
+
+One receiver of speed bounded by $0\le\beta<1$ makes a single voyage and must give a binary answer at a time $t<T$. Grant an ideal flash from the origin in all directions at once and continuous reception of returning light. Allow only the active strategies of \S\ref{route:active}, with no passive past, inherited marks or prior record. A fixed deadline can itself be the decision event. There is no external pooling of reports from different endpoints.
+
+\begin{proposition}[The cost of an unknown axis]\label{route:hidden}
+A deterministic strategy can be correct for all candidates precisely when $\ell<T$.
+\end{proposition}
+\begin{proof}
+If $\ell<T$, stay at the origin. The flash returns at time $\ell$ in the periodic model and never returns on the cover.
+
+Otherwise run the strategy on the cover. Let its terminal lift be $d=y(t)$, and take $u$ perpendicular to $d$. For every nonzero integer $j$,
+\[
+                     |d+j\ell u|^2=|d|^2+j^2\ell^2>t^2 .
+\]
+Hence $A=\{0\}$. The entire diamond agrees with the cover, including every earlier report. In particular a different decision en route cannot have been forced by a difference in the data. The two answers agree, so one must be wrong.
+\end{proof}
+
+The hidden direction was chosen against a specified rule. It is fixed throughout the resulting experiment. A collector who moves towards one candidate identification may thereby learn nothing of another. For $T\le\ell<(1+\beta)T$ each specified alternative can be separated from the cover by a directed voyage, although every deterministic voyage misses some alternative.
+
+\lead{Two compact alternatives}
+Replace the cover by a cubic torus with side $3T$. Replace the single periodic direction by the same direction supplemented by two perpendicular periods of length $3T$ in its orthogonal plane, themselves mutually perpendicular. The experiment is unchanged, but its target can now be a question of total volume when $T\le\ell<2T$. The two compact cases have the same available offsets as the corresponding original hypotheses.
+
+\bpage{How much of the sky can one voyage test?}\label{route:sky}
+Take $T\le\ell$ and a fixed cover endpoint $(t,d)$ with $0<t<T$. Set $r=|d|\le\beta t$. Since $2\ell>t+r$, only the two offsets $\pm\ell u$ can matter besides zero. At least one can occur if and only if
+\[
+ \min_{\pm}|d\pm\ell u|\le t
+ \quad\Longleftrightarrow\quad
+ |\widehat d\cdot u|\ge\frac{\ell^2+r^2-t^2}{2\ell r}
+ \quad(r>0).
+\]
+Under uniform surface measure of total mass one on the unit sphere, $|\widehat d\cdot u|$ is uniform on $[0,1]$, as follows by integrating the area of a spherical zone. The available fraction is
+\[
+ p(t,r)=\left[1-\frac{\ell^2+r^2-t^2}{2\ell r}\right]_+,
+ \qquad p(t,0)=0,\qquad [x]_+=\max(x,0).
+\]
+
+This bound is achieved for each fixed deadline and radius. Travel straight to $d$ at speed $r/t$. For each sign the continuous function $|y(s)\pm\ell u|-s$ starts positive and decreases strictly by the speed bound. A crossing by the deadline occurs precisely when its terminal value is nonpositive. The initial flash therefore detects every available axis.
+
+\lead{The optimal terminal displacement}
+For $\beta>0$, minimise $r+(\ell^2-t^2)/r$ at
+\[
+     r_t=\min\{\beta t,\sqrt{\ell^2-t^2}\}.
+\]
+Let $P_*$ be the supremum available fraction over all deadlines. The feasible intervals expand with $t$, and the fraction for fixed positive $r$ increases wherever positive. Consequently
+\[
+ P_*=\lim_{t\uparrow T}p(t,r_t).
+\]
+For $\beta=0$ put $P_*=0$. For $\beta>0$ the limit is one at $\ell=T$, where $r_t\to0$, and zero at $\ell\ge(1+\beta)T$. In between substitute $T$ for $t$ in the two formulas. No positive supremum is attained at a legal deadline.
+
+\lead{A numerical case}
+Let $\ell=5T/4$ and $\beta=4/5$. The optimal radii approach $3T/4$. Substitution gives a limiting angular threshold of $3/5$, leaving $P_*=2/5$. Travelling as far as possible is slightly worse. More displacement need not place more images within the past of the receiver.
+
+\bpage{A sharp price for ignorance of orientation}\label{route:risk}
+Allow a random seed independent of the space. Require measurable decisions and joint measurability in the axis and seed. Termination before $T$ is required almost surely under each hypothesis. The risk is the larger of the false positive probability on the cover and the supremum of the missed detection probabilities over fixed axes.
+
+\begin{theorem}[Single voyage minimax error]\label{route:minimax}
+For $\ell\ge T$ the infimum of this risk is
+\[
+                     \frac{1-P_*}{2-P_*}.
+\]
+For $\ell<T$ the risk zero is attained. Whenever $P_*>0$ the infimum is unattainable.
+\end{theorem}
+\begin{proof}
+Condition on a seed for which the cover voyage terminates. If it declares the cover, it makes the same declaration on every axis outside the available fraction for its endpoint. Average over a uniform axis independent of the seed. Writing $\alpha$ for the cover false positive rate, the mean miss probability is at least $(1-\alpha)(1-P_*)$. Thus the risk is bounded below by
+\[
+          \max\{\alpha,(1-\alpha)(1-P_*)\}.
+\]
+Balancing these terms gives the claimed bound.
+
+Conversely choose a uniform direction of travel and a fixed feasible $t,r$. For every fixed axis, rotational symmetry gives detection probability $p=p(t,r)$. Declare periodicity whenever a return is seen. Otherwise declare periodicity with independent probability $(1-p)/(2-p)$. Both errors equal that probability. Take a sequence of experiments with $p\to P_*$. For $\ell<T$ use Proposition~\ref{route:hidden}.
+
+Suppose $P_*>0$. Attainment requires the balancing value of $\alpha$, strictly less than one. Each cover seed declaring the cover misses strictly more than $1-P_*$ of the axes at its legal deadline. Integrating over this set of positive probability makes the lower bound strict, a contradiction. At $P_*=0$ a fair coin suffices.
+\end{proof}
+
+The uniform axis in the lower bound is only an averaging device. The guarantee in the upper bound holds separately for every orientation. A sequence of better voyages does not confer a second voyage on any one observer.
+
+\feature{At the preceding numerical values the error infimum is $3/8$. Knowing the axis in advance permits a certain answer by time $25T/36$. Thus the cost is incurred even when the detector resolves every incoming ray and the dynamical law is exact.}

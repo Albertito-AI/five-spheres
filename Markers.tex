@@ -1,0 +1,154 @@
+\bpage{A field left in place}\label{markerfield}
+A messenger may discover a fact about a region which the messenger has never visited. The fact may already be written into the correlations of material at hand. To measure the force of this objection I shall give each comoving point a random mark $X$ which it keeps for all time. A visitor can read it. Left alone, the mark sends no message. It carries no stress in the model.
+
+\lead{A common prescription}
+Choose a length $r>0$ and put $h_0=\mathbf 1_{B_{r/2}}$. On the spatial quotient use real Gaussian white noise $W$ with control measure the ordinary comoving volume. Thus $W(f)$ is centred, linear in $f$ and jointly Gaussian with covariance $\int fg$ for real square integrable $f,g$. Assign
+\[
+ X(x)= W\left(u\longmapsto\sum_{\lambda\in\Lambda}
+             h_0(u-x+\lambda)\right).
+\]
+Here $x,u$ are lifts. In overlaps we count every copy. Each test function has bounded support on the quotient and is square integrable, also for translation groups of rank less than three. On expanding the covariance integral over a fundamental region and unfolding one of the sums we find
+\[
+ C_\Lambda(z)=\mathbb E[X(x)X(x+z)]
+      =\sum_{\lambda\in\Lambda}K(z+\lambda),\qquad
+ K(w)=\int_{\R^3}h_0(v)h_0(v-w)\dd v.
+\]
+For $d=|w|<r$ the intersection comprises two spherical caps of height $(r-d)/2$. Integrating their circular sections gives the classical spherical covariance, here in volume units,
+\[
+ K(w)=\frac{\pi}{12}(2r+d)(r-d)_+^2,
+ \qquad b_+=\max(b,0).
+\]
+The sum is locally finite. In particular $C_\Lambda$ is locally Lipschitz. Gaussian moments give $\mathbb E|X(x)-X(y)|^p=O(|x-y|^{p/2})$ locally. The continuity criterion of Kolmogorov with $p>6$ gives a continuous version, periodic by continuity and equality on countably many dense points for each translation. I use that version throughout.
+
+Even the variance can count nearby translates. Renormalising each world's variance separately would change the experiment.
+
+\bpage{Which translations does a covariance reveal?}\label{markerlemma}
+Knowing a covariance on a ball seems to give little purchase on centres outside the ball. The polynomial describing the caps changes the question. Its value on a small open set carries the positions of all the centres contributing there.
+
+\begin{lemma}[Recovery from an open set of separations]\label{caps}
+For $D>0$ and a common $r$ in the preceding model,
+\[
+ C_\Lambda|_{B_D}=C_\Gamma|_{B_D}
+ \quad\Longleftrightarrow\quad
+ S_{D+r}(\Lambda)=S_{D+r}(\Gamma).
+\]
+\end{lemma}
+\begin{proof}
+A term at $z$ requires $|z+\lambda|<r$. For $|z|<D$ this implies $|\lambda|<D+r$, proving sufficiency. Conversely, fix any such $\lambda$ in $\Lambda$. The open intersection $B_D\cap(-\lambda+B_r)$ is nonempty. Choose a point of it away from all centres and all spheres of radius $r$ about the centres of either group. Only finitely many of these sets meet the bounded region. On a small open neighbourhood the two lists of contributing translations, say $A$ and $B$, are fixed. Our hypothesis gives
+\[
+ \sum_{a\in A}P(|z+a|)=\sum_{b\in B}P(|z+b|),
+ \qquad P(d)=\frac{\pi}{12}(2r^3-3r^2d+d^3).
+\]
+Continue these two finite expressions, with $P$ now used at every distance. They are real analytic on the connected complement in $\R^3$ of the finitely many listed centres. Hence they agree there. If $\lambda$ is absent from $B$, every term except $P(|z+\lambda|)$ is smooth near $-\lambda$. This last term would have to extend differentiably there, impossible since $P'(0)=-\pi r^2/4$. Thus $\lambda\in\Gamma$. Exchange the groups.
+\end{proof}
+
+It was essential to continue a single formula between changes of contributing centres. The covariance itself fails to be analytic across the spheres. The radius $D+r$ is open even with exact data. At equality the caps merely touch in the limiting configuration, contributing zero volume.
+
+\bpage{The two distances in an active experiment}\label{markeridentity}
+Retain the common initial frame and the single origin. The receiver has conformal speed at most $0\le\beta<1$. Permit arbitrarily many, but finitely many per test, labelled probes which can pass through one another, read marks locally and report. Their speeds may approach light speed. No mark is available by passive broadcast. All apparatus randomness is independent of $X$ and common in law. We require measurable causal evolution, local in the sense that the experiment stopped on leaving a rooted diamond can be run from the data inside it.
+
+\begin{theorem}[Geometry together with a frozen field]\label{marked}
+For the spherical prescription, equality of receiver record laws for every such active protocol in the two worlds is equivalent to
+\[
+ S_R(\Lambda)=S_R(\Gamma),\qquad
+ R=\max\{(1+\beta)T,\ T+r\}.
+\]
+\end{theorem}
+\begin{proof}[Necessity and the fixed endpoint argument]
+Ignore the marks and apply the geometric test for $(1+\beta)T$. For any $z\in B_T$, two tagged probes can visit $\pm z/2$ and return their readings to a stationary receiver before $T$. The law of this pair gives $C_\Lambda(z)$. Lemma~\ref{caps} forces agreement to $T+r$.
+
+For sufficiency first fix a receiver event with lift $y$ at $t<T$, $|y|\le\beta t$. The geometric gluing argument identifies the rooted diamonds, including their offsets. Take two lifted events $(s,x),(s',x')$ in the union of diamonds from zero to $y+\lambda,y+\lambda'$ respectively. Both offsets belong to both groups. Thus
+\[
+ z=x-x',\qquad z'=z-\lambda+\lambda'
+\]
+give the same separation modulo either group. But $|z|\le s+s'$ and $|z'|\le 2t-s-s'$. One representative has length at most $t$. Lemma~\ref{caps} at $D=T$ now gives equality of every covariance on the common diamond. Centred Gaussianity gives the joint laws, and continuity gives the law of the whole restriction by evaluation on a countable dense set.
+\end{proof}
+
+The shorter representative may change with the pair of readings. A single unwrapped chart of small diameter is unnecessary.
+
+\bpage{A receiver who changes course}\label{markeradaptive}
+The receiver may decide where to go after seeing a mark. Conditioning on the position eventually reached could then give a very different field law from the original one. This possible bias deserves a separate argument.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{marked}]
+Fix $t<T$ and take $\epsilon>0$ with $t+\epsilon<T$. Cover the closed ball of radius $\beta t$ by finitely many open balls of radius $\epsilon/2$ centred at points $c_i$ of the closed ball. Assign overlaps to the first centre in a fixed ordering, obtaining Borel cells $A_i$. In particular the case $\beta=0$ needs just one cell.
+
+For each $i$ consider the rooted diamond ending at $(t+\epsilon,c_i)$ in lifted notation. This later event is admissible. Keep a receiver at rest after an early decision. Run to $t$, stopping at first contact with the boundary of the lifted backward cone
+\[
+ |y(s)-c_i|\le t+\epsilon-s .
+\]
+The lift starts at zero and follows the receiver continuously. A run inside this cone uses only the corresponding rooted diamond. Indeed every causal chain from the origin contributing to the run can be continued to the later endpoint. The field law and geometric identifications just proved therefore give the same stopped experiment in both worlds.
+
+Keep a run only if it survives and $y(t)\in A_i$. In the original experiment every path ending in $A_i$ necessarily survived, since
+\[
+ |y(s)-c_i|\le\beta(t-s)+|y(t)-c_i|<t+\epsilon-s
+ \qquad(0\le s\le t).
+\]
+Conversely every retained path agrees up to $t$ with the original run on the same data by causal uniqueness. For any event in the record up to $t$, sum its retained probabilities over $i$. This is the original probability, equal in the two worlds. Taking a sequence $t\uparrow T$ gives equality on the sigma field generated by all these prefixes.
+\end{proof}
+
+The later endpoints are aids to the proof. No receiver must visit them. Nor have we supposed a joint probability law for the records of laboratories that cannot communicate.
+
+\bpage{Reading one realisation at increasingly fine scales}\label{markergrid}
+Can a difference between two covariance laws be seen in one frozen field? The next test uses the change in curvature of a cap where it disappears. Its cost grows as its mesh shrinks. All lengths in the estimates are expressed in fixed units.
+
+\begin{theorem}[A visible sphere]\label{infill}
+Compare two specified groups. Suppose a translation $\lambda$ of precisely one group has a sphere $|z+\lambda|=r$ meeting $B_D$, $D>0$. The laws of the two lifted continuous fields on $B_{D/2}$ are mutually singular. There are finite tests on one field using $O(h^{-3})$ exact point readings with error probability $O(h)$ under each hypothesis as $h\downarrow0$.
+\end{theorem}
+\begin{proof}[Construction of the test]
+Take $z$ on the indicated open patch avoiding all other distinct spheres and all centres of both groups. Their intersections with the patch have empty relative interior and are locally finite. Set $e=(z+\lambda)/r$. Choose a closed cube $Q$ of positive volume about $-z/2$ so small that $Q$ and $Q+z$ are interior to $B_{D/2}$. Write
+\[
+ \delta_h f(x)=f(x+he)-2f(x)+f(x-he),\qquad
+ G_h=Q\cap h\mathbb Z^3,\quad N=|G_h|.
+\]
+For all sufficiently small $h$ the following statistic uses only points of the stipulated ball,
+\[
+ A_h=\frac{1}{Nh^2}\sum_{x\in G_h}
+             \delta_h X(x)\,\delta_h X(x+z+he).
+\]
+If $C$ is the covariance, stationarity gives $\mathbb E A_h=h^{-2}\delta_h^2 C(z+he)$. The five weights of $\delta_h^2$ are $1,-4,6,-4,1$. Smooth terms give $O(h^2)$ after division. For the chosen sphere only the first point, $z-he$, contributes. Its contribution after division is $\pi(3r-h)/12$. Thus the limiting means are $\pi r/4$ and zero.
+\end{proof}
+
+The displacement by $he$ in the second factor matters. A symmetric fourth difference centred on the sphere would cancel the leading quadratic contribution.
+
+\bpage{The variance and the single field}\label{markervariance}
+\begin{proof}[Completion of the proof of Theorem~\ref{infill}]
+Put $F_h=\delta_h^2 C$ and $w=z+he$. The covariance of the two products in the sum at grid sites $x,x'$ is, by the centred Gaussian fourth moment formula, with $u=x-x'$,
+\[
+ F_h(u)^2+F_h(u+w)F_h(u-w).
+\]
+For every fixed bounded region $V$ and uniformly in a grid translate $b$,
+\[
+ \sum_{v\in V\cap(b+h\mathbb Z^3)} |F_h(v)|^2=O(h^2).
+\]
+To see this, work with one cap term at a time. Only finitely many terms arise, uniformly for $h<1$. Within $4h$ of its centre there are $O(1)$ points, with fourth differences $O(h)$ by Lipschitz continuity. Within $4h$ of its sphere there are $O(h^{-2})$ points, with differences $O(h^2)$ by quadratic vanishing. These counts follow by surrounding each grid point by its disjoint half-open cube of side $h$.
+
+Elsewhere outside the sphere the term vanishes. Inside, at distance $d\ge4h$ from the centre, four integrations of the directional derivative bound give $O(h^4d^{-3})$ for the difference, since the stencil stays at distance at least $d/2$ and the radial polynomial has fourth derivatives bounded there by a constant times $d^{-3}$. Each annulus $jh\le d<(j+1)h$, $j\ge4$, has $O(j^2)$ points. Their squared contributions sum to $O(h^2\sum_{j\ge4}j^{-4})$.
+
+Each difference $u$ occurs at most $N$ times. Bounding twice the absolute cross product by the sum of squares gives
+\[
+ \operatorname{Var}(A_h)=O\big(h^2/(Nh^4)\big)=O(h),
+ \qquad N\asymp h^{-3}.
+\]
+Use threshold $\pi r/8$ and Chebyshev's inequality. Along $h=2^{-n}$ the error probabilities are summable, so the eventual verdict is almost surely correct. The disjoint events of eventual agreement establish singularity.
+\end{proof}
+
+\bpage{What a finite observer pays}\label{markerprice}
+\begin{corollary}[One field on a ball]\label{onefield}
+If $0<r\le 2D$, two specified lifted field laws on $B_{D/2}$ are equal when the groups agree inside $B_{D+r}$ and mutually singular otherwise.
+\end{corollary}
+\begin{proof}
+Use Lemma~\ref{caps} for equality. Take any unmatched period $\lambda$ with length $d<D+r$. If $d>D$ then $|d-r|<D$ since $r\le 2D$. Theorem~\ref{infill} applies.
+
+For $d\le D$ compare the readings at $\pm\lambda/2$, using their limits from the interior if needed. They agree almost surely in the periodic model. In the rival their difference is a nondegenerate Gaussian. Otherwise stationarity forces $C(z+\lambda)=C(z)$ by pairing each zero-variance increment with any other reading. Yet $C$ has a cusp at zero and is differentiable at $\lambda$, since every cap is continuously differentiable away from its centre. This is impossible. Continuity makes the boundary limits measurable from a sequence of interior readings.
+\end{proof}
+For $r>2D$ the argument leaves open the case of unmatched centres beyond $D$ whose caps contain the entire difference ball.
+
+\lead{Independent errors}
+Suppose each occurrence of a point reading is corrupted by fresh centred Gaussian noise of variance $\tau_h^2$, independent of the field. Use fresh errors also for duplicated sites. The mean of the statistic is unchanged. Each filtered error has variance $6\tau_h^2$. Conditional on the field the extra errors in the products are independent between summands. Since $\mathbb E(\delta_h X)^2=O(h)$ by the local Lipschitz bound, the extra variance after averaging is
+\[
+ O\!\left(\frac{h\tau_h^2+\tau_h^4}{Nh^4}\right).
+\]
+Thus $\tau_h^2=O(h)$ retains the $O(h)$ error guarantee. Averaging $\lceil h^{-1}\rceil$ independent readings of fixed finite variance at each occurrence achieves this at total cost $O(h^{-4})$. These are sufficient costs. Optimality has not been assumed.
+
+\lead{Returning the data}
+Take $D=T$. Any finite grid above, with its stencil, lies strictly inside $B_{T/2}$. Tagged visitors can read it and return before $T$, given the stipulated freedom to deploy sufficiently many sufficiently fast probes. A countable limit of such designs need not be one admissible mission. The grid and its direction depend on the rival pair. Neither a universal reconstruction algorithm nor a physical apparatus of unlimited resolution follows from the singularity of the laws.

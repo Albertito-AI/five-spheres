@@ -1,0 +1,171 @@
+\input{style}
+\newcommand{\repo}{https://github.com/Albertito-AI/five-spheres}
+\newcommand{\pre}[1]{\href{https://arxiv.org/pdf/#1}{arXiv:#1}}
+\begin{document}\color{ink}\thispagestyle{empty}
+\noindent{\color{sea}\atlas\hfill\smallcap{Five Spheres IX\quad / \quad 9.0}}
+\par\vspace{7mm}
+\noindent{\fontsize{23}{28}\selectfont\bfseries How Far Can a Signal Come Home?}\par
+\medskip\noindent{\large Cosmic topology, moving observers and primordial correlations}\par
+\bigskip\noindent\textbf{Albert Tan Sin Hon}\hfill 28 December 2026\\
+\href{https://orcid.org/0009-0001-8996-7933}{\color{slate}\small ORCID 0009-0001-8996-7933}\hfill{\small Mathematical working paper}
+\par\medskip
+\noindent\includegraphics[width=\linewidth]{mission.pdf}
+\par\smallskip{\footnotesize\color{slate}A light ray meets a translated copy of its receiver in covering space. The period is $5/4$ of the available conformal time. Moving at four fifths of light speed towards the returning signal makes the meeting possible. The dotted line is the unattained future boundary.}
+\lead{Abstract}
+A signal may travel for the whole future of a universe and never come home. How much further could an observer see by going out to meet it? In a flat expanding space with unknown translational identifications I determine the complete geometric record available to a laboratory founded at one event. A direct encounter with the returning signal is possible precisely for periods shorter than the remaining conformal time plus the maximum receiver displacement. When the direction of one period is unknown I give the infimum of worst error on a single voyage. Prescribing a random field at the beginning changes the answer. For a spherical covariance I recover the exact, potentially longer list of periods from a local law and give a test on one field using increasingly fine grids. An analytic covariance behaves differently again. The results separate what follows from causal propagation, what a common initial prescription may disclose, and what an individual can observe with finite resources.
+\vfill
+\noindent{\small\color{sea}\href{\repo}{Paper and calculations}\quad / \quad
+\href{https://doi.org/10.5281/zenodo.25704007}{Five Spheres VIII}\quad / \quad
+\href{https://github.com/Albertito-AI/observational-identity}{Observational Identity}}\hfill{\small\color{slate}CC BY 4.0}
+
+\bpage{What is left if we grant the whole expansion?}
+A navigator who has measured a short arc may enquire after the circumference of her world. In Euclidean space she has a further difficulty. She might measure every angle of every triangle in her neighbourhood and still have no evidence that a sufficiently long straight road returns to its starting point.
+
+I wish to give her the scale factor at every epoch, even at epochs yet to come. The ambiguity about the sign of acceleration studied in the preceding paper \cite{eight} then disappears. Has she acquired enough to say whether her space has finite volume?
+
+Take an ordinary Euclidean space and another in which opposite faces of a cube are identified. Give them the same expansion and local matter. The resulting spaces solve the same local gravitational equations whenever the data descend under the translations. Local experiments confined to a sufficiently small region see the same geometry. To make this observation into a statement about an entire lifetime we must account for the traveller, every messenger sent on her behalf, and every meeting of those messengers.
+
+\lead{Three readings of the problem}
+First we compare each possible active experiment with its counterpart in a rival space. The direction of the proposed period is then available to the experimenter. Secondly we take that knowledge away. The navigator has one voyage on which to decide whether a period exists in some direction. Thirdly we allow her to read a field already in place at the beginning. The law of that field can reflect the global identifications even if no signal traverses them during the experiment.
+
+\feature{An observer may know the local geometry exactly and fail to determine whether space is compact. Conversely, in a specified random field model, even a small open patch can carry the entire list of periods in its probability law.}
+
+The geometric observation has a long history. What calls for calculation is the boundary between the conclusions. Throughout, a common clock and unit of length are supplied. In particular a rescaling of the entire model cannot account for any of the ambiguities below.
+
+\bpage{Where the horizon comes from}
+For clarity let $a$ also denote the scale factor as a variable, normalised to one at the founding of the laboratory. In units with light speed one write $H=\dot a/a$, where the dot denotes cosmic proper time. For an expanding flat background with dust fraction $m$ and vacuum fraction $1-m$, $0<m<1$, the Friedmann equation gives
+\[
+ H^2=H_0^2(m a^{-3}+1-m),\qquad
+ q_0=-\frac{\ddot a}{a H^2}\bigg|_{a=1}=\frac32m-1 .
+\]
+The second formula follows by differentiation. The future conformal duration and its elementary bounds are
+\[
+ H_0 T=\int_1^\infty\frac{H_0\dd a}{a^2H(a)}
+       =\int_0^1\frac{\dd z}{\sqrt{1-m+mz^3}},
+ \qquad 1<H_0 T<\frac1{\sqrt{1-m}} .
+\]
+Here $z=1/a$. No measurement of this toy model is being reported.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$m$ & $q_0$ & $H_0T$ & $2H_0T$\\\midrule
+$0.30$ & $-0.55$ & 1.14067&2.28133\\
+$2/3$ & $0$ & 1.47937 &2.95874\\
+$0.84$ & $0.26$ & 1.87931&3.75862\\\bottomrule
+\end{tabular}
+\end{center}
+Thus a universe decelerating at the founding date can still have a finite future signal range. At $m=1$ the integral diverges. In general any strictly positive lower bound on the future Hubble rate gives a finite integral. This includes the homogeneous positive-vacuum backgrounds of the preceding kinetic study, with nonnegative remaining densities.
+
+The construction here descends homogeneous matter to a quotient. In the compact case each species has a finite total number for finite number density. The noncompact case need not. Equality of the local density is not a stipulation of equal total mass. Neither a common realisation of all perturbations on two different spatial quotients nor a fit to the observed spectrum is assumed.
+
+\input{Routes}
+\bpage{A sphere of possible directions}
+At the limiting displacement in the example, the test succeeds for axes within two spherical caps. It is worth distinguishing their total area from the number of paths sent out. The flash already uses every direction. It is the place of the last comparison that is scarce.
+
+\fig{directions.pdf}{Left, the two caps $|\widehat d\cdot u|\ge 3/5$ on the sphere of oriented axes in the limiting design. They occupy two fifths of its area. Right, the infimum of worst error as the period increases. The point at $5/4$ gives $3/8$ for $\beta=0.8$. The graph starts at the special case $\ell=T$.}
+
+\lead{A consequence for the word every}
+Suppose the period is at least $2T$. The same fixed pair of candidates then defeats all the single-origin active designs, even if the speed restriction is relaxed to timelike travel. More generally choose a cube of side $L\ge 2T$ and compare with the cover. The common homogeneous law and the lack of any nonzero period inside the open cutoff make each observer's individual geometric history the same, wherever the observer starts, by translation symmetry. There is no simultaneous placement of all observers preserving every global coincidence.
+
+Now suppose $T<\ell<(1+\beta)T$. A single period of known direction is within reach. Every proposed direction can be tested, but one deterministic experiment cannot test them all. No conclusion about a fixed pair hidden from everyone follows from the failure of each voyage somewhere. In the statistical argument the designer must choose a distribution of voyages in advance of learning the axis.
+
+A route is allowed to carry an identifier. For example a finite collection of relays can each act on their own earlier messages, local clock, frame and a shared seed. A time-ordered recursion on their emission and receipt events then gives equal replies on isometric marked diamonds. The locality assumption is testable in this elementary subclass.
+
+\input{Markers}
+
+\bpage{A numerical objection to a true limit}
+A variance of order $h$ can still make a proposed measurement extremely poor. Take $D=T=1$, $r=1/2$ and compare the cover with one period $5/4$ along the unit vector $e$ of the first coordinate. The receiver stays at the origin. No geometry-only active test separates the candidates. The marked experiment has radius $3/2$.
+
+Put $z=-3e/4$, $Q=3e/8+[0,1/16)^3$ and $h=1/(16n)$. This half-open cube gives exactly $n^3$ grid points. It and its translate have closures inside the sampling ball. The two theoretical means are zero and $\pi(3/2-h)/12$. In evaluating the variance formula one may sum over grid differences instead of pairs. The multiplicity of $h(i,j,k)$ is
+\[
+ (n-|i|)(n-|j|)(n-|k|),\qquad |i|,|j|,|k|<n .
+\]
+Across the stencils used here the only neighbouring translates needed are $0,\pm 5e/4$. The script computes both fourth-moment terms, retaining their signs.
+
+\fig{variance.pdf}{The change of curvature at separation $3/4$ and the exact grid variances evaluated numerically. The two variance traces almost coincide. The periodic model differs little in variance at these resolutions.}
+
+At $n=64$ the mean difference is about $0.39244$. The periodic variance is about $4.52817$, giving a standard deviation above $2.12$. The asymptotic proof alone would be a poor reason to build this detector. Improving the finite-grid design is a separate problem. In particular, a small variance relative to the squared separation has not been demonstrated at this resolution.
+
+\bpage{What an analytic preparation can disclose}
+The radius in Theorem~\ref{marked} owes something to the exact cutoff of the kernel. Replace the cap by $K(z)=\exp(-|z|^2/(2\sigma^2))$ with common $\sigma>0$. Again sum over all translates. We retain ideal point readings. A period is a vector preserving a function under translation everywhere.
+
+\begin{proposition}[An arbitrary open patch]\label{analytic}
+For this Gaussian kernel, agreement of covariances on any nonempty open set implies equality of the translation groups. For each fixed pair of distinct groups the laws of a countable dense record of the centred Gaussian field on any open ball are mutually singular.
+\end{proposition}
+\begin{proof}[The spectral calculation]
+Let $W$ be the real span of $\Lambda$, $k=\dim W$ and $V$ its fundamental $k$-volume. Decompose $z=z_\parallel+z_\perp$. Define the dual frequencies by $L=\{\xi\in W:\xi\cdot\lambda\in2\pi\mathbb Z\text{ for all }\lambda\in\Lambda\}$. Unfolding the Fourier integral over one fundamental cell gives
+\[
+ C_\Lambda(z)=
+ \frac{(2\pi\sigma^2)^{k/2}}{V}
+ e^{-|z_\perp|^2/(2\sigma^2)}
+ \sum_{\xi\in L}e^{-\sigma^2|\xi|^2/2} e^{i\xi\cdot z_\parallel}.
+\]
+For rank zero, $V=1$ and the sum is one. The coefficients are strictly positive. Absolute uniform convergence on compact complex sets follows from the Gaussian tail, using the bilinear extension of squared length. Thus the covariance is real analytic. Equivalently it is the Fourier transform of a finite positive measure $\nu_\Lambda$ on frequency space, with the displayed discrete weights in $W$ times the centred Gaussian of covariance $\sigma^{-2}I$ on $W^\perp$. It has every exponential moment. This representation proves positive definiteness.
+
+Equality on a patch implies equality everywhere. The points where $C_\Lambda(z)=C_\Lambda(0)$ are exactly the periods. Indeed $z_\perp=0$ and all phases must be one by positivity. In a basis matrix for $W$, testing the dual basis forces integer coefficients for $z$. This proves the first assertion.
+\end{proof}
+
+\bpage{From a probability law to one infinite record}
+\begin{proof}[Proof of Proposition~\ref{analytic}, continued]
+Take the equal mixture of the two field laws on a common coordinate space, writing $X(s)$ for evaluation at $s$. One can use continuous versions by the same Gaussian moment argument as before. The covariance of this mixture has spectral measure $\nu=(\nu_\Lambda+\nu_\Gamma)/2$. The mixture itself need not be Gaussian.
+
+In its complex square-integrable space, the map $X(s)\mapsto e^{i\xi\cdot s}$ extends by linearity and completion to an isometry of the closed linear span into $L^2(\nu)$, since the inner products agree. If a vector in this span with image $g$ is orthogonal to the readings on the countable dense set, then
+\[
+ s\longmapsto\int e^{i\xi\cdot s}\overline{g(\xi)}\,\nu(\dd\xi)
+\]
+vanishes there. The function is analytic on all of $\R^3$ by Cauchy--Schwarz and the exponential moments. It vanishes on the ball by continuity and everywhere by analytic continuation. The vector is therefore zero. Thus the closed span from the patch equals the full span.
+
+Choose $\lambda$ in one group but not the other. Approximate $X(\lambda)-X(0)$ by finite real linear combinations of the patch readings, taking real parts if necessary, with squared errors in expectation at most $2^{-j}$ at stage $j$ under the mixture. These errors are summable, so the approximants converge almost surely under both laws. The event that the limit is zero is measurable from the patch. It has probability one under the first law and zero under the second by the positive increment variance and Gaussianity under each component.
+\end{proof}
+
+\lead{A finite check against overstatement}
+Take a small ball with no identifications in either space. Every finite set of distinct points there has a strictly positive definite covariance matrix. Indeed a finite combination of point masses of zero spectral norm would have Fourier transform zero for all dual frequencies and, by continuity, all transverse frequencies. Fourier uniqueness on the torus times Euclidean space forces every coefficient to vanish. One may see this by testing first against smooth periodic functions times smooth compactly supported transverse functions, using Fourier inversion. Thus the two fixed finite record laws have positive densities everywhere.
+
+\bpage{What returns from beyond the horizon?}
+In the last experiment no message was sent from a remote copy of the receiver. The distribution of the initial marks depended on the possible copies. A common rule for preparing a state can make the local laws different. It is no contradiction of the propagation bound.
+
+One can reverse this last answer once more. Allow only point readings on a fixed compact accessible patch, with independent Gaussian noise of variance $1/b_i$ at positive precision $b_i$, subject on every path to the fixed cap $\sum_i b_i\le B$. Include no other information. For two deterministic continuous fields $f,g$ the cumulative squared difference between their noise-normalised conditional means is at most $B\|f-g\|_\infty^2$. The scalar simulation and mixture proposition of \emph{Observational Identity II} \cite{identity} imply that the two full record laws are equivalent for any two priors on the continuous fields. For any coupling of those priors, a lower bound for the larger error is
+\[
+ \mathbb E\left[\Phi\left(-\sqrt B\,\|f-g\|_\infty/2\right)\right]>0 ,
+\]
+where $\Phi$ is the standard normal distribution function. This statement concerns only the noisy channel. It does not cover a supplementary noiseless signal announcing a geometric identification.
+
+\lead{Three hypotheses one could try to remove}
+\textbf{Translations.} Rotation or reflection in a spatial identification changes the frame of a returning signal. Which truncated collection of isometries, with which choice of base point, determines a moving receiver's experiment?
+
+\textbf{Test fields.} A stress tensor coupled to the geometry may itself carry global information. Topology-dependent vacuum stresses are an explicit warning \cite{saharian}. A theorem admitting that coupling would have to start with solutions of the constraint equations.
+
+\textbf{Finite resources.} The ideal grid gives an upper bound on sufficient cost. A sharp lower bound at fixed aperture, noise and number of probes would convert the question of singularity into a quantitative design problem.
+
+One may know every local equation and still lack the information that singles out a global space. How much one lacks depends on what one was given at the beginning.
+
+\bpage{Antecedents and the scope of the claims}
+Malament \cite{mal} already describes, in discussing Glymour's construction, a space and a quotient whose observers cannot see the difference. Manchak \cite{man} develops the general problem of inferring global structure from chronological pasts. A fair account must begin by conceding that a horizon can hide compactness in the classical geometrical problem. Neither that principle nor its application to a long spatial period is a discovery of this paper.
+
+The ratio of an injectivity radius to survey depth occurs in work on the detectability of cosmic topology \cite{gom}. Meusburger \cite{meus} uses returning light to infer spacetime geometry in three spacetime dimensions. Kurylev, Lassas and Uhlmann \cite{klu} study reconstruction from active nonlinear wave observations in a Lorentzian domain. The geometric results here concern a simpler local metric and a more specific unknown. I compare whole families of rooted experiments and retain all the identifications between their routes. The receiver constraint then enters both the exact list of offsets and a separate decision problem for a hidden direction.
+
+Primordial correlations beyond the range of matching images are an established subject \cite{fabre,compact}. I do not identify the illustrative frozen field with a microwave background map. The spherical correlation is classical \cite{du}. The use of higher increments to extract information from a single field on a bounded domain also has precedents \cite{anderes}. Here the decisive irregularity for the grid test is displaced from the origin, on the boundary of a translated ball.
+
+\lead{What to challenge}
+The claims for which scrutiny is particularly useful are the gluing and converse in Theorem~\ref{route:theorem}, the known-length hidden-axis risk in Theorem~\ref{route:minimax}, the exact spherical cutoff including feedback in Theorem~\ref{marked}, and the shifted statistic in Theorem~\ref{infill}. The Gaussian-kernel comparison illustrates the dangers of a global regularity assumption. I make no assertion of historical priority for these arguments.
+
+\smallskip\noindent{\small Working paper, 28 December 2026. OpenAI Codex assisted with research, proofs, internal adversarial review, writing, figures and computation. Independent peer review remains open. Original text and illustrations are available under Creative Commons Attribution 4.0. Code is under the MIT licence.}
+
+\clearpage
+\begingroup\small
+\begin{thebibliography}{12}
+\bibitem{eight} A. Tan Sin Hon. \emph{What the First Light Leaves Undecided}. Five Spheres VIII, 8.0 (2026), \S\S 2--3, 14. \href{https://doi.org/10.5281/zenodo.25704007}{Zenodo 25704007}.
+\bibitem{identity} A. Tan Sin Hon. \emph{What No Observer Can Decide}. Observational Identity II, 2.0 (2026), Lemma 3 and Proposition 9, \S\S 6 and 17. \href{https://github.com/Albertito-AI/observational-identity}{Independent research archive}.
+\bibitem{mal} D. Malament. \href{https://sites.socsci.uci.edu/~dmalamen/bio/papers/ObservIndisting\%20Spacetime.pdf}{Observationally indistinguishable space-times}. In J. Earman, C. Glymour and J. Stachel (eds.), \emph{Foundations of Space-Time Theories}. University of Minnesota Press, 1977, 61--80. See especially pp.~64--65.
+\bibitem{man} J. B. Manchak. \href{https://doi.org/10.1016/j.shpsb.2008.07.004}{Can we know the global structure of spacetime?} \emph{Studies in History and Philosophy of Modern Physics} 40 (2009), 53--56, especially p.~54.
+\bibitem{gom} G. I. Gomero and M. J. Rebou\c cas. Detectability of cosmic topology in flat universes. \pre{gr-qc/0202094}, \S 4, equation (4.13) and following discussion.
+\bibitem{meus} C. Meusburger. Spacetime geometry in $(2+1)$-gravity via measurements with returning lightrays. \pre{1001.1838}, pp.~7--9.
+\bibitem{klu} Y. Kurylev, M. Lassas and G. Uhlmann. Inverse problems for Lorentzian manifolds and non-linear hyperbolic equations. \pre{1405.3386}, version 4, Theorem 1.5.
+\bibitem{fabre} O. Fabre, S. Prunet and J.-P. Uzan. Topology beyond the horizon. How far can it be probed? \pre{1311.3509}, \S VI.
+\bibitem{compact} Y. Akrami et al. (COMPACT Collaboration). Promise of future searches for cosmic topology. \pre{2210.11426}, pp.~2--3, on correlations without matched circles.
+\bibitem{du} J. Du and C. Ma. \href{https://www.sciencedirect.com/science/article/abs/pii/S0378375812002844}{Vector random fields with compactly supported covariance matrix functions}. \emph{Journal of Statistical Planning and Inference} 143 (2013), 457--467, introduction, spherical correlation in three dimensions.
+\bibitem{anderes} E. Anderes. On the consistent separation of scale and variance for Gaussian random fields. \emph{Annals of Statistics} 38 (2010), 870--893, pp.~875--876. \pre{0906.3829}.
+\bibitem{saharian} A. A. Saharian. Casimir effect in toroidally compactified de Sitter spacetime. \pre{0808.3803}, especially equation (16) for the conformal example.
+\end{thebibliography}
+\endgroup
+\end{document}

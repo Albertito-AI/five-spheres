@@ -1,0 +1,33 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Can a signal come home?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d42;background:#f5f4f0;font:17px/1.55 Georgia,serif}
+main{margin:0 auto;max-width:940px;padding:clamp(15px,4vw,48px)}header,small,label,strong,button,output,footer{font-family:system-ui,sans-serif}
+header,footer{color:var(--a);font-size:13px;font-weight:660;letter-spacing:.09em}header{border-bottom:1px solid #ccd3d3;padding-bottom:16px}h1{font-size:clamp(32px,5vw,48px);line-height:1.13;margin:24px 0 10px}p{margin:10px 0 18px}section{padding:clamp(14px,3vw,25px);background:white;border-radius:12px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}label,output{font-weight:640;font-size:14px}output{float:right;color:var(--a)}input{display:block;accent-color:var(--a);width:100%;margin:13px 0 8px}
+svg{display:block;margin:12px auto;width:100%;max-width:680px}svg text{font:16px system-ui;fill:#152d42}strong{font-size:24px;color:var(--a);display:block}
+button{background:var(--a);color:white;border:0;font-weight:620;padding:11px 16px;border-radius:5px;cursor:pointer}
+small{display:block;font-size:14px}footer{letter-spacing:0;margin-top:18px}a{color:inherit}button:focus-visible{outline:3px solid #d48c48;outline-offset:2px}
+@media(max-width:580px){.controls,.grid{grid-template-columns:1fr} body{font-size:16px}svg text{font-size:20px}}
+</style>
+<body style="--a:#006b69"><main><header>ATLAS OPEN MATHEMATICS &nbsp; / &nbsp; FIVE SPHERES IX</header><h1>Can a signal come home?</h1><p>A single trip, one possible loop in space and no advance knowledge of its direction. Change the length of the loop or the maximum speed of the observer.</p>
+<section><div class="controls"><label>Period in units of T<output id="a0v"></output><input type="range" id="a0" min="0.5" max="2.1" step="0.01" value="1.25"></label><label>Receiver speed ÷ light speed<output id="a1v"></output><input type="range" id="a1" min="0" max="0.99" step="0.01" value="0.8"></label></div><svg id="plot" viewBox="0 0 520 220" role="img" aria-label="Optimal fraction of orientations that can be tested in a single voyage"></svg>
+<div class="grid" aria-live="polite"><div><small>Known axis · time of contact</small><strong id="left"></strong></div><div><small>Hidden axis · lowest limiting worst error</small><strong id="right"></strong></div></div><p id="note"></p>
+<button id="reset">Restore example</button></section><p>This is an ideal signal experiment on a flat expanding space. The future boundary T is never reached. For a positive limiting return fraction and period at least T, the optimal error is an infimum. No allowed deadline attains it. See the single-voyage theorem on page 12.</p>
+<footer>Albert Tan Sin Hon · 28 December 2026 · <a href="https://github.com/Albertito-AI/five-spheres">Source and paper</a> · CC BY 4.0 / MIT</footer></main>
+<script>
+const el=id=>document.getElementById(id), txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>', rect=(x,y,w,h,col)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+col+'"/>'
+const controls=[...document.querySelectorAll('input')];
+const run=()=>{let args=controls.map(a=>{el(a.id+'v').textContent=a.value;return Number(a.value)});update(...args)}
+controls.forEach(c=>c.oninput=run);el('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);run()}
+
+function update(l,v){
+const r=Math.min(v,Math.sqrt(Math.max(0,l*l-1))),p=l<1?1:l>=1+v-1e-12?0:l===1?1:Math.max(0,1-(l*l+r*r-1)/(2*l*r)),t=l/(1+v)
+el('left').textContent=l<1+v-1e-12?t.toFixed(4)+' T':'No return before T'
+el('right').textContent=((1-p)/(2-p)*100).toFixed(2)+'%'
+const pc=(p*100).toFixed(1)
+el('plot').innerHTML='<circle cx="112" cy="110" r="95" fill="#e3ebed"/><clipPath id="orb"><circle cx="112" cy="110" r="95"/></clipPath><g clip-path="url(#orb)">'+rect(17,15,190,95*p,'#006b69')+rect(17,205-95*p,190,95*p,'#006b69')+'</g>'+txt(243,60,'Testable directions')+txt(243,91,pc+'% of the sphere')+rect(243,113,246,14,'#e3ebed')+rect(243,113,246*p,14,'#006b69')+txt(243,166,'Direct reach below')+txt(243,193,(1+v).toFixed(2)+' T')
+el('note').textContent=l<1?'Even a stationary observer can detect this period in time.':p===0?'Every permitted voyage has the same geometric record as the unwrapped space. A fair coin attains the error bound.':'The green caps show the limiting set of detectable axes in side view. A uniformly random direction of travel treats every fixed axis equally. The optimum need not use the full speed allowance.'
+}
+run()
+</script></body></html>
