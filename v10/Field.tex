@@ -1,0 +1,186 @@
+\bpage{A quantum field with a prescribed reach}
+\label{sec:field}
+For the rest of this construction take a spatially flat homogeneous background,
+\[
+ g=a(\eta)^2(-\dd\eta^2+\dd\mathbf x^2),\quad 0\le\eta<T .
+\]
+The initial surface is regular with $a(0)=1$. Unless explicitly stated, gravity enters through this metric. The real massless conformally coupled field, after multiplication by $a$, satisfies the flat wave equation. Denote the rescaled field by $\varphi$ and its conformal derivative by $\pi$. All energies below are in units $c=\hbar=1$.
+
+\lead{Conventions}
+For equal-time symmetrised covariances of the centred field and momentum use spatial Fourier densities $Q,P$ and cross density $B$. The Fourier transform uses $e^{-i\mathbf k\cdot\mathbf x}$ and inverse measure $\dd^3\mathbf k/(2\pi)^3$. Write $k=|\mathbf k|$. We shall construct real radial densities with $B=0$, $Q,P>0$ and $QP\ge1/4$. Indeed positivity of
+\[
+ \begin{pmatrix}Q&i/2\\-i/2&P\end{pmatrix}
+\]
+at each momentum is the canonical uncertainty condition. Integrating it against test functions gives positivity of the two-point form with the prescribed commutator. The usual Gaussian characteristic functional then defines a quasifree state \cite[Theorem 2]{KM}. On a spatial torus replace the integral by the reciprocal-lattice sum divided by cell volume, including the zero mode.
+
+A Hadamard state has the prescribed local vacuum singularity. For the cover we ensure this by making the large-$k$ differences from $(1/(2k),k/2,0)$ decrease faster than any power. The differences at small momentum are integrable with the volume element. The wave multipliers grow at most polynomially under any finite number of differentiations on bounded time intervals, so the two-point difference is smooth. On the quotient the local check will follow from the image construction.
+
+\feature{The length $R$ below bounds the initial range of correlations. It is neither a particle horizon nor an apparatus size. An exact cutoff has a substantial cost.}
+
+\bpage{An auxiliary ball in seven dimensions}
+Fix $R>0$. Choose a smooth radial function $\psi$ supported on the closed ball of radius $R/2$ in $\R^7$, strictly positive inside. Define $W(s)=|\widehat\psi(s)|^2$ in radial notation and put
+\[
+ w(s)=c_0\int_{|s|}^{\infty}tW(t)\dd t,\quad
+ \int_{\R}w(s)\dd s=1,\qquad V(k)=\int_k^\infty t w(t)\dd t .
+\]
+The constant $c_0$ is positive. Define $F(k)=2\int_0^k w(s)\dd s$ for $k\ge0$ and set
+\begin{equation}\label{eq:bump}
+ Q(k)=\frac{F(k)}{2k},\qquad P(k)=k^2 Q(k)+4V(k),\qquad B=0 .
+\end{equation}
+Take $Q(0)=w(0)$. The auxiliary dimension implements two integrations over planes. Physical space is three-dimensional throughout.
+
+\begin{lemma}[Positivity]\label{lem:positive}
+These are regular at zero, approach the vacuum to every inverse power at infinity and satisfy the uncertainty inequality.
+\end{lemma}
+\begin{proof}
+Evenness and rapid decay give the first assertions. The tail integrals are positive since the nonzero Fourier transform cannot vanish on an open set. The condition becomes
+\[
+                 F^2+8FV/k\ge1 .
+\]
+Choose $m$ with $F(m)=1/2$. For $k\ge m$ we have $V\ge k(1-F)/2$ and $4F\ge1+F$. For $0<k\le m$ monotonicity of $w$ gives $F/k\ge1/(2m)$, and $V\ge m/4$. Take the limit at zero.
+\end{proof}
+
+Simply cutting off the vacuum two-point function in position space can destroy positivity. The added term $4V$ pays for a simultaneous restriction on field and momentum. It also has a second use. The signal of a previously invisible image will have a fixed sign.
+
+\bpage{Where the correlations end}
+Write $q,v$ for the three-dimensional inverse transforms of $Q,V$, and $\widehat w_1$ for the one-dimensional transform of the even function $w$.
+
+\begin{lemma}[Range and sign]\label{lem:range}
+The initial field kernel at distance $r>0$ is
+\[
+             q(r)=\frac{\widehat w_1(r)}{4\pi^2 r^2}.
+\]
+It is locally integrable. Both $q$ and $v$ are strictly positive for $0<r<R$, vanish for $r\ge R$ and are smooth away from zero. The momentum kernel is $-\Delta q+4v$ and has the same upper bound on its support.
+\end{lemma}
+\begin{proof}
+Integrating a radial spectrum in two of its coordinates gives $2\pi\int_k^\infty tW(t)\dd t$. Thus, as a five-dimensional spectrum, $w$ has inverse transform a positive constant times the restriction of $\psi*\psi$ to the five-plane. A second such integration yields $v$ in three dimensions. Integrating $w$ in just one of its five coordinates is unnecessary. Its restriction to the frequency axis has one-dimensional inverse transform proportional to the integral of that five-dimensional kernel over the other four spatial coordinates. These operations preserve strict positivity in the interior and the asserted support.
+
+For the constant in $q$, Fourier transform the proposed integrable radial function in three dimensions. The result is
+\[
+ \frac1{\pi k}\int_0^\infty\widehat w_1(r)\frac{\sin kr}{r}\dd r
+ =\frac1k\int_0^k w(s)\dd s .
+\]
+Differentiate the integral in $k$ and use one-dimensional inversion. This argument also rules out a missed distribution supported at the origin.
+\end{proof}
+
+The prescription is identical on every lattice. Periodising these distributions gives the discrete Fourier coefficients in \eqref{eq:bump} by integration over one cell. At the initial diagonal all nonidentity images are smooth. For pairs close to a common event at later times, the only possible image singularities would arise from null separation in the cover. Equivalently propagate the initial smooth local difference by the Hadamard propagation theorem \cite[Theorem 9]{KM}.
+
+\bpage{A clock that reads the periods of space}
+Let $\Gamma$ be a discrete translation lattice with shortest nonzero length $L>R$. Compare its quotient with the cover using the preceding prescription. A complete past means the part since $\eta=0$ of the causal past of one event. As in the dust model we compare individual records, wherever the endpoint lies.
+
+\begin{theorem}[Reading the short lengths]\label{thm:read}
+The rescaled Wick square difference at one comoving position, known as a function of $0<\eta<T$, determines precisely the multiset
+\[
+           \{|\ell|:\ell\in\Gamma\setminus\{0\},\ |\ell|<R+2T\}
+\]
+with multiplicities. The field laws on every lifted complete past agree with those of the cover if and only if $L\ge R+2T$.
+\end{theorem}
+\begin{proof}
+Write $S_\eta$ for the positive sphere measure of radius $\eta$ and total mass $\eta$, with transform $\sin(k\eta)/k$. Wave evolution yields at equal times
+\[
+ Q_\eta=Q\cos^2(k\eta)+P\,\sin^2(k\eta)/k^2
+       =Q+4V\,\sin^2(k\eta)/k^2 .
+\]
+Thus the position kernel is $q+4v*S_\eta*S_\eta$. At $r>0$ the double sphere has density $\mathbf1_{r<2\eta}/(8\pi r)$, by the uniform cosine of the angle between two independent directions. Its integral is $\eta^2$. Consequently
+\[
+       K(\eta,r)=4(v*S_\eta*S_\eta)(r)
+\]
+is zero for $r\ge R+2\eta$ and strictly positive for $0\le r<R+2\eta$, $\eta>0$. The nonidentity contribution at coincidence is smooth. The common local subtraction cancels and the rescaled difference is exactly
+\[
+              M(\eta)=\sum_{\ell\ne0} K(\eta,|\ell|).
+\]
+The operation is a comparison of expectations. It does not assume a noiseless pointwise measurement of a quantum field.
+\end{proof}
+
+\bpage{Recovery without stability}
+\begin{proof}[Conclusion of the proof]
+If $M$ is nonzero the infimum of its positive times is $(L-R)/2$. Divide by the now known $K(\eta,L)$ just to the right of this onset. Until the next distinct length appears, the quotient equals the multiplicity. Subtract these terms and repeat. Local finiteness ensures termination. Conversely no other length contributes.
+
+For $L\ge R+2T$ the past of a point at time $s<T$ lifts injectively. Every field test there propagates back to the same initial ball of radius $s$ about its apex. All nonidentity separations between two such initial supports exceed $R$. Thus the initial real covariances and the commutators agree there. Propagation gives the same Weyl characteristic functions and all products, hence equality of the restricted states. This includes outcome laws of protocols represented by the same local instruments on that algebra, also upon conditioning on earlier outputs. Conversely a nonzero smooth difference at coincidence persists upon smearing with sufficiently narrow real test functions in a slightly later past. Even a single Gaussian quadrature then has a different variance.
+\end{proof}
+
+\begin{corollary}[Flat onset]\label{cor:flat}
+There is no uniform H\"older inverse for the first length from $M$ in the uniform norm, even among cubic lattices with a detectable first shell.
+\end{corollary}
+\begin{proof}
+Take periods $R+2T-h$ and $R+2T-2h$ for small $h>0$. Only the first six images can contribute. The function $K$ is smooth jointly up to $\eta=T$ by its sphere integral against smooth $v$. Every radial derivative vanishes at the moving edge, uniformly on this compact time interval. Taylor's formula bounds both traces by $C_n h^n$ for every integer $n$. Their periods differ by $h$. Any fixed positive H\"older exponent is contradicted by taking $n$ sufficiently large.
+\end{proof}
+
+A length list gives no individual directions. Further, a sample of a Wick square, even if operationally supplied, would not give its expectation curve. The algebraic recovery is deliberately more generous than a survey.
+
+\bpage{The energy left after subtraction}
+\label{sec:price}
+On the cover define the symmetrised energy kernel by taking half the sum of the momentum covariance and the contracted mixed spatial derivatives of the field covariance. In homogeneous states its Fourier density and the excess over vacuum are
+\[
+ e(k)=\tfrac12(P(k)+k^2Q(k)),\qquad n(k)=e(k)-k/2 .
+\]
+Here and in the range bound one may take a spherical average if spectra depend on direction. Assume homogeneous, parity invariant regular spectra satisfying the uncertainty inequality, with finite moments of every order of $n$ at high frequency and locally integrable energy. The inequality between arithmetic and geometric means gives $n\ge0$, including with real nonzero cross covariance. Let
+\[
+ D(r)=\frac1{2\pi^2}\int_0^\infty k^2 n(k)\frac{\sin kr}{kr}\dd k,
+ \quad \rho_*=D(0),\quad c_*=\frac1{2\pi^2}.
+\]
+The improved flat conformal stress differs in the energy by a spatial divergence whose homogeneous expectation vanishes. Thus $\rho_*$ is precisely the vacuum-subtracted conformal energy density. For \eqref{eq:bump} integration of the two tails gives
+\[
+ \rho_*=\frac{1}{2\pi^2}\int_0^\infty k^2
+   \left[-k\int_k^\infty w(s)\dd s+2V(k)\right]\dd k
+     =\frac5{24\pi^2}\int_0^\infty s^4w(s)\dd s .
+\]
+Scaling the radius multiplies this answer by the inverse fourth power. The sharp constant calls for more than dimensional analysis.
+
+\lead{A positive function on a line}
+The vacuum energy kernel away from zero is $-c_*/r^4$, obtained by applying $-\Delta$ to $1/(4\pi^2 r^2)$. Write the full radial kernel there as $A(r)=D(r)-c_*/r^4$. Differentiating under the integral gives
+\[
+ h(r)=(rD(r))'=\frac1{2\pi^2}\int_0^\infty k^2 n(k)\cos(kr)\dd k.
+\]
+It is a smooth, even, positive definite function on the line. In particular $h(0)=\rho_*$.
+
+\bpage{A strict price for finite range}
+\begin{theorem}[Range cost]\label{thm:strict}
+If the energy kernel is supported in the closed ball of radius $R$, then
+\[
+                       \rho_* R^4>\pi^2/30 .
+\]
+The infimum is $\pi^2/30$ even if both Cauchy kernels must have range at most $R$ and the cross covariance must vanish.
+\end{theorem}
+\begin{proof}[Lower bound and strictness]
+For $|r|\ge R$ we have $h(r)=-3c_*/r^4$. Apply positive definiteness to $N$ equally spaced unit coefficients at spacing $R$, divide by $N$ and let $N$ increase. Absolute summability gives
+\[
+        0\le \rho_*-6c_* R^{-4}\sum_{j=1}^\infty j^{-4}
+           =\rho_*-\pi^2/(30 R^4).
+\]
+Suppose equality held. Set $g(x)=R^4 h(Rx)/(3c_*)$. Its Fourier transform is nonnegative, continuously differentiable and rapidly decreasing at infinity by integration by parts. The continuous periodisation $\sum_j g(x+j)$ has Fourier coefficients $\widehat g(2\pi m)\ge0$. Their sum is zero by equality at $x=0$. All vanish, as do their transform derivatives by minimality. Hence both the periodisations of $g$ and of $xg(x)$ vanish identically by Fourier uniqueness. The sums converge locally uniformly by the exact tails.
+
+Subtract $x-1$ times the former from the latter. For $0<x<1$ we obtain
+\[
+             g(x)=\sum_{j\ne0,-1}\frac{j+1}{(x+j)^4}.
+\]
+The right derivative at zero is $-8\zeta(4)$ by termwise differentiation. This contradicts smooth evenness. The construction approaching equality follows below.
+\end{proof}
+The non-strict constant also follows from the classical extremal majorant of $|x|^3$ \cite[Corollary 21(ii)]{CLV}. Positivity of a spectral energy alone does not provide a quantum state. One must divide it between two compatible canonical variances.
+
+\bpage{A shell forced by the identification}
+\label{sec:shell}
+A compact range is a preparation assumption. How much of the bound survives if this assumption is withdrawn? Put $L=2T+\delta$ with $0<\delta<2T$. Assume an isotropic homogeneous cover state as above, and agreement with a quotient state on every lifted complete past, including initial Cauchy data in their interiors. No homogeneity of the quotient is needed.
+
+\begin{theorem}[Finite shell test]\label{thm:shell}
+For any integer $N\ge2$ with $(N-1)\delta\le 2T$ we have
+\[
+ \rho_* \delta^4\ge b_N:=6c_*\sum_{j=1}^{N-1}
+ \frac{1-j/N}{j^4}\left[\frac1N+\left(1-\frac1N\right)
+       \cos(2\pi j/N)\right].
+\]
+Thus $\liminf\rho_*\delta^4\ge\pi^2/30$ as $\delta/T\to0$.
+\end{theorem}
+\begin{proof}
+Any two initial points at distance less than $2T$ lie inside one such past. Fix a shortest lattice vector $\ell$. The quotient identifies the offsets $\mathbf x$ and $\mathbf x-\ell$ with the same parallel frames. Taking local derivatives at each point of the pair gives $A(r)=A(s)$ whenever $r,s<2T$ and $|r-s|<L<r+s$. The triangle with sides $r,s,L$ supplies the two representatives. Any two radii in $(\delta,2T)$ can share the same $s$ sufficiently close to $2T$. Thus $A$ is a constant $a_*$ on the whole shell, including endpoints by smoothness.
+
+Consequently $h(r)=a_*-3c_*/r^4$ there. Test the matrix $h((i-j)\delta)$ on the complex vector $e^{2\pi i j/N}$, $0\le j<N$. The constant kernel has zero quadratic form, leaving
+\[
+  \rho_*\ge a_*+\frac{6c_*}{\delta^4}
+        \sum_{j=1}^{N-1}(1-j/N)j^{-4}\cos(2\pi j/N).
+\]
+For the all-ones vector the corresponding bound replaces $a_*$ by $-(N-1)a_*$ and the cosine by one. Weight the latter bound by $1/N$ and the former by $1-1/N$. The unknown constant disappears. Let $N$ tend to infinity through permitted integers and apply dominated convergence.
+\end{proof}
+
+\lead{The two experiments differ}
+This argument assumes access to the initial data of the entire past in law. A single active survey founded at one point cannot demand arbitrary pairs on that slice. Also, isotropy is needed for the constant shell. An individual translation does not make an anisotropic kernel constant on a ball.

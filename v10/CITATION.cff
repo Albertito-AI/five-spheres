@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: Use the preferred citation for the paper. This file accompanies its verification software.
+title: What Does It Cost to Hide a Universe? Finite correlations, gravitating matter and the shape of space
+type: software
+authors:
+- family-names: Tan
+  given-names: Sin Hon Albert
+  orcid: https://orcid.org/0009-0001-8996-7933
+version: '10.0'
+date-released: '2026-12-28'
+url: https://github.com/Albertito-AI/five-spheres
+preferred-citation:
+  type: report
+  title: What Does It Cost to Hide a Universe? Finite correlations, gravitating matter and the shape of space
+  authors:
+  - family-names: Tan
+    given-names: Sin Hon Albert
+    orcid: https://orcid.org/0009-0001-8996-7933
+  version: '10.0'
+  year: 2026
+  url: https://github.com/Albertito-AI/five-spheres/blob/main/v10/Five_Spheres_X.pdf

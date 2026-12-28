@@ -1,0 +1,57 @@
+\bpage{The sharp cost of agreement on entire pasts}
+\label{sec:asymptotic}
+The estimates answer different questions, but in a narrow gap their answers coincide. For fixed $T$ and cubic period $2T+\delta$, let $\mathcal I(T,\delta)$ be the infimum of cover excess energy densities among matching pairs in the class of Theorem~\ref{thm:shell}. The cover is homogeneous and isotropic, with regular spectral densities. The quotient need have neither property.
+
+\begin{corollary}[A coefficient without a range assumption]\label{cor:asym}
+With the common scale factor supplied,
+\[
+  \max_{2\le N\le 1+2T/\delta} b_N
+     \ \le\ \delta^4\mathcal I(T,\delta)\ \le\ \frac{\pi^2}{30},
+ \qquad
+ \lim_{\delta/T\to0}\delta^4\mathcal I(T,\delta)=\frac{\pi^2}{30}.
+\]
+The maximum is over integers, for $0<\delta<2T$.
+\end{corollary}
+\begin{proof}
+The shell test gives the lower estimate. For the upper estimate take range $R=\delta$ in Theorem~\ref{sharp:thm}. Every contributing ball has radius strictly less than $T$ so periodisation gives the matching state, even at equality of the two length scales. The limit follows by squeezing.
+\end{proof}
+
+\fig{shell.pdf}{Each point on the right is a proved lower bound whenever the corresponding number of sample sites fits. The left panel shows two representatives of a separation lying in overlapping balls. Rotating the pair in the cover supplies the constant shell.}
+
+\bpage{When the expansion must pay the bill}
+\label{sec:gravity}
+We now give the field a voice in the expansion. Use the anomaly convention in \cite[eqs.~(9)--(10)]{V}, with the finite curvature counterterm chosen to remove the wave operator on scalar curvature from the trace. See also \cite[Sec.~II.C and (6)]{DFP}. For a single real conformal scalar, cosmic time $t$ and $H=\dot a/a$, take
+\[
+ \Theta=-\rho+3p=-\frac{H^2\dot H+H^4}{240\pi^2},
+ \qquad \dot\rho+4H\rho=-H\Theta .
+\]
+Then $\rho=H^4/(960\pi^2)+\rho_*/a^4$ by substitution. The integration constant is fixed by conformal transport of the state difference. For the reference vacuum one can smoothly turn $a$ to one earlier on an auxiliary extension, keeping the flat rescaled state. The local expectation on the target interval is unchanged, and on the auxiliary flat part its vacuum value vanishes. This fixes the geometric term. The initial slice here is regular and chosen for the experiment, irrespective of a past extension.
+
+For $\Lambda>0$, $G>0$, set $\lambda=\Lambda/3$, $\sigma=G/(360\pi)$ and $K=8\pi G\rho_*/3$. The lower branch of the energy equation is
+\[
+ X-\sigma X^2=\lambda+Ka^{-4},\quad
+ X=H^2=\frac{2(\lambda+Ka^{-4})}{1+\sqrt{1-4\sigma(\lambda+Ka^{-4})}} .
+\]
+Assume $4\sigma(\lambda+K)<1$. From $a(0)=1$ this defines an expanding solution throughout the future. The spatial equation follows by differentiation and conservation since $H>0$. Expansion is bounded above in rate $H$ and below by $\sqrt\lambda$, so proper time is infinite and
+\[
+ T(\rho_*)=\int_0^1\frac{\dd z}{\sqrt{X(1/z)}}<\infty .
+\]
+Cubic symmetry forces equal pressures. Whenever the local states match, the same local stress and geometry thus solve the quotient equation as well. We impose a mean source, with no stochastic gravitational equation.
+
+\bpage{A decision at a fixed gravitational budget}
+\begin{theorem}[A design criterion]\label{thm:budget}
+Fix the preceding constants and $\rho_*>0$ in the regular branch. There exists a homogeneous isotropic regular Gaussian cover preparation with zero mixed covariance and some range $R\le L-2T(\rho_*)$, matching its cubic periodisation throughout every past, if and only if
+\[
+             L>2T(\rho_*)+\left(\frac{\pi^2}{30\rho_*}\right)^{1/4}.
+\]
+Here range bounds both initial covariance kernels. This is a criterion for that design class.
+\end{theorem}
+\begin{proof}
+Necessity follows from the strict cost. For sufficiency choose $R$ strictly between the fourth root and the available gap. Approach the infimum at $R$ until the energy is below the prescribed amount. To the momentum density add $t|\widehat b(k)|^2$ for a nonzero smooth real radial bump supported in the ball of radius $R/2$. This preserves the uncertainty inequality, smooth high-frequency difference and support bound. The increase in energy is linear in $t\ge0$ with a strictly positive finite slope, so choose $t$ to fill the deficit. Periodise and use agreement on the initial balls and the field equation above.
+\end{proof}
+
+\lead{A consequence of allowing the horizon to move}
+For a fixed upper budget within this branch the most favourable design uses the entire budget. Indeed $X$ is strictly increasing in $\rho_*$ at each finite $a$, hence $T$ is strictly decreasing. The required length is continuous and strictly decreasing too. Given a feasible length, the critical energy in this family is an infimum if it lies inside the regular branch. Equality at that critical value would require a state excluded by Theorem~\ref{thm:strict}.
+
+The narrow-gap limit in Corollary~\ref{cor:asym} held geometry fixed. It cannot justify sending $\rho_*$ to infinity at fixed $G,\Lambda$ in this branch. Nor does the theorem require every matching cosmology to have compact correlation support. The finite shell estimate remains the necessary test for more general isotropic preparations.
+

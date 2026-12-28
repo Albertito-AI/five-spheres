@@ -1,0 +1,92 @@
+\bpage{When the average source says nothing}\label{twist:setup}
+Could the gravitational source agree while the quantum fields reveal a period? Let the laboratory gain access to one further observable at a time. The distinction between the mean source and its fluctuations can then be made exact.
+
+In this example only, take two noncompact spatial directions $x,y$ and a circle in $z$. Keep the common scale factor $a(\eta)$, with $\eta$ conformal time. Use fifteen independent pairs of real, free, massless, conformally coupled scalars. Call each pair a doublet. In model $A$ the circle has length $L$ in comoving coordinates. Going once round it acts on a doublet by a constant orthogonal matrix $H$. In model $B$ the length is $2L$ and the matrix is $H^2$. The list for $A$ is
+\[
+ 7\text{ copies of } S=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+ \qquad
+ 8\text{ copies of } J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Thus $H^2=\varepsilon I$, where $\varepsilon$ is $+1$ for $S$ and $-1$ for $J$. Each field is defined in local parallel frames. These models vary a boundary condition along with the circumference. Neither manifold has finite spatial volume.
+
+\lead{The preparation}
+For the rescaled fields $\chi=a\phi$ take the conformal vacuum induced by the flat positive frequency modes. Put
+\[
+ W_n=\frac{1}{4\pi^2\{(\Delta x)^2+(\Delta y)^2+(\Delta z-nL)^2
+                  -(\Delta\eta-i0)^2\}} .
+\]
+The matrix two-point function is $\sum_{n\in\mathbb Z}H^n W_n$ in $A$. Diagonalising $H$ over the complex numbers reduces the formula to the Fourier comb with momenta $(2\pi j+\theta)/L$ for eigenvalue $e^{i\theta}$. Indeed summing $e^{in(\theta-k_zL)}$ in the plane-wave representation selects precisely those momenta with spacing $2\pi/L$. The mode measure is positive, and the conjugate sectors give real fields. Even the periodic sector has locally integrable low momentum measure $\dd^2 k_\perp/|k_\perp|$. Near the diagonal the nonzero images converge smoothly, by the summable $O(n^{-2})$ bound, also valid for every fixed derivative on compact local patches avoiding image poles.
+
+\bpage{Fifteen channels and one mean}\label{twist:mean}
+Take a common small lifted patch with spatial diameter plus conformal time width less than $L$. Write
+\[
+ W=\sum_{m\in\mathbb Z}\varepsilon^m W_{2m},\qquad
+ D_H=\sum_{m\in\mathbb Z}\varepsilon^m W_{2m+1}.
+\]
+The two kernels of a doublet, in its chosen local frame, are
+\[
+              W_A=WI+D_H H,\qquad W_B=WI .
+\]
+\begin{proposition}[Agreement under restricted access]\label{twist:prop}
+Choose the first component in each of the fifteen doublets. On the common patch the joint quasifree states on those channels agree. The full mean stress tensors in the two models agree with that of thirty scalar conformal vacua on the unwrapped space. The mean of the sum of the thirty Wick squares also agrees between $A$ and $B$.
+\end{proposition}
+\begin{proof}
+The diagonal entries of $H$ vanish. Thus even the imaginary parts of the selected two-point functions agree. They fix the commutators and, with the symmetric parts, the entire centred Gaussian state. Local point splitting with the same subtraction sees equal diagonal kernels for all thirty components. In particular the stress and Wick-square means agree term by term between $A$ and $B$.
+
+For a single component in $B$ the energy density relative to its cover is
+\[
+ \rho_\varepsilon=-\frac{1}{\pi^2(2aL)^4}
+             \sum_{m=1}^{\infty}\frac{\varepsilon^m}{m^4}.
+\]
+In flat space, applying $\partial_\eta\partial_{\eta'}$ to each nonzero image gives $-1/[2\pi^2(2mL)^4]$ at coincidence. The wave equation makes the summed spatial derivative contribution equal to the temporal one, and the improvement of the homogeneous mean density vanishes. Lorentz invariance in the noncompact directions and tracelessness give physical pressures $(-\rho_\varepsilon,-\rho_\varepsilon,3\rho_\varepsilon)$. Conformal rescaling supplies $a^{-4}$, with the same local curvature terms on both sides. This is the one-circle case of Saharian and Mkhitaryan, arXiv:0908.3291, (54). Since $\rho_-=-7\rho_+/8$, the full image contribution vanishes.
+\end{proof}
+
+\bpage{A measurement on both components}\label{twist:detect}
+The mean Wick square deserves a check. For period $2L$ the single-component difference from the cover is
+\[
+ \frac{1}{2\pi^2(2aL)^2}\sum_{m=1}^\infty\frac{\varepsilon^m}{m^2}.
+\]
+This follows directly from the image sum, in agreement with Saharian and Mkhitaryan, (36) and (66). Summing all components gives $1/(8a^2L^2)$ in both models. Thus a comparison with the cover would have exposed a difference already. A comparison of the two circles requires another test.
+
+\lead{A bounded test in one laboratory}
+For one swap doublet, smear $(\chi_1+\chi_2)/\sqrt2$ against a smooth, nonnegative test function $f$ of compact support in the patch, using coordinate volume and $\int f=1$. Denote this observable by $X$. Let $b$ be the spatial diameter of its support. The variance is $V=W(f,f)$ in $B$ and $V+D$ in $A$ with $D=D_S(f,f)$. The periodic zero longitudinal mode and the continuity of $\widehat f$ near zero give $V>0$. Every odd image is spacelike throughout the patch. Keeping only $n=\pm1$ gives
+\[
+         D\ \ge\ \frac{1}{2\pi^2(L+b)^2}>0 .
+\]
+Consequently an ideal two-outcome measurement with effect $(I+\cos(sX))/2$ has an absolute probability gap
+\[
+ \tfrac12 e^{-s^2V/2}\big(1-e^{-s^2D/2}\big).
+\]
+At $s^2=2\log(1+r)/D$ with $r=D/V$, this is maximised over $s$ and equals
+\[
+                 \frac{r}{2}(1+r)^{-1-1/r}.
+\]
+This gives a lower bound on distinguishability by local effects. It makes no promise of an error-free decision, nor of arbitrarily many independent samples. The preparation was imposed on the entire circle. No message sent during the experiment need traverse it.
+
+\bpage{A difference in the fluctuations of stress}\label{twist:noise}
+Can one avoid the choice of field labels altogether? Take the connected correlation of the total stress contracted at each end with $a^{-1}k$, where $k=\partial_\eta+\partial_x$. Choose equal times and equal $y,z$ with $\Delta x=d>0$ in the patch.
+
+\begin{proposition}[Strict separation by stress]\label{twist:strict}
+At these spacelike pairs the correlation in $A$ strictly exceeds that in $B$.
+\end{proposition}
+\begin{proof}
+In the flat variables the improved null stress of one scalar is the Wick ordered expression
+$\tfrac23(\partial_k\chi)^2-\tfrac13\chi\partial_k^2\chi$.
+Each ordered component pair with cross kernel $D$ contributes, by Wick contraction,
+\[
+ F(D)=\tfrac19\{9(D'')^2-8D'D'''+D D''''\},
+\]
+where primes differentiate the separation along $k$. A derivative at the second point reverses sign. The squared first derivatives give $8(D'')^2/9$, the two mixed terms give $-8D'D'''/9$ and the last product supplies the rest. The physical factor is $a^{-8}$, from two covariant stresses and four frame vectors. Local scalar counterterms drop out of connected correlations. Compare Cho and Hu, arXiv:1407.3907, (30).
+
+All diagonal terms cancel in the difference. Odd images paired by $m\mapsto-m-1$ cancel for $J$ even after differentiation along $k$. Fourteen ordered off-diagonal entries remain, each with kernel $D_S$. Put
+\[
+ M_j=\sum_{n\text{ odd}}\frac{1}{4\pi^2(d^2+n^2 L^2)^j}.
+\]
+Moving the separation by $u k$ changes $d^2$ to $d^2+2du$. Thus $D_S^{(j)}=(-1)^j j!(2d)^j M_{j+1}$, and the difference is
+\[
+ \frac{14(2d)^4}{9a^8}
+        \left(36M_3^2-48M_2M_4+24M_1M_5\right).
+\]
+Cauchy--Schwarz twice gives $M_2M_4\le M_3\sqrt{M_1M_5}$. The bracket is at least $12M_3^2+24(M_3-\sqrt{M_1M_5})^2>0$.
+\end{proof}
+Continuity preserves the gap under nonnegative normalised smearing in sufficiently small disjoint spacelike neighbourhoods. Inferring a change in metric fluctuations would require an additional dynamical argument.

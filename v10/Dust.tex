@@ -1,0 +1,151 @@
+\bpage{When a mark gravitates}\label{dust:metric}
+A density fluctuation changes the route of the very signal sent to find it. I shall use a plane-symmetric example in which the disturbance can delay that signal. The probability of encountering no disturbance will help us find the limit of the experiment.
+
+Here $t$ is dust proper time, $a(0)=1$, $C,\Lambda>0$ and the expanding branch is understood. Put
+\[
+ H=\dot a/a,\quad H^2=\Lambda/3+C/a^3,\quad
+ I(t)=\int_0^t a(u)^{-3}\dd u=\frac{2[H(0)-H(t)]}{3C}.
+\]
+Use a line in $z$, or a circle of coordinate length $\ell$. For $t\ge0$ take a smooth bounded $b(z)\ge b_0\ge0$ and set
+\[
+ g=-\dd t^2+a^2(\dd x^2+\dd y^2+J^2\dd z^2),
+ \qquad J=1+b(z)I(t).
+\]
+Each spatial slice is flat by longitudinal reparametrisation. The dust need not be homogeneous. This is a special case of the class II solutions in \cite[eqs.~(10)--(16)]{MB}, with $A=1+2bH(0)/(3C)$ and $F=-2bH/(3C)$.
+
+\lead{A check of the field equations}
+For general positive $J(t,z)$ the mixed spatial Einstein components obey
+\[
+ G^z{}_z=-2\dot H-3H^2,\qquad
+ G^x{}_x=G^y{}_y=G^z{}_z-\frac{\ddot J+3H\dot J}{J}.
+\]
+Indeed the directional expansion rates are $H,H,H+\dot J/J$. On the flat slices each spatial Ricci component of spacetime in mixed form is the derivative of its rate plus that rate times their sum. The momentum constraint vanishes since only the longitudinal rate varies in space and it cancels against the trace. The half difference of squared trace and sum of squares gives $G_{tt}=3H^2+2H\dot J/J$.
+
+Since $\dot H=-3C/(2a^3)$ and $\ddot J+3H\dot J=0$, the material stress is pressureless, with velocity $\partial_t$ and
+\[
+ 8\pi G\rho=a^{-3}(3C+2Hb/J),\qquad
+ 8\pi G\rho a^3J=3C+2H(0)b .
+\]
+Density increases strictly with $b$ at each finite future time. The second identity checks mass conservation. No zero of $J$ occurs in this future.
+
+\bpage{A finite preparation before the clock starts}\label{dust:prep}
+Choose an earlier regular interval $t_i<t_f<0$ of the same scale factor. Let $P=\int_{t_i}^{t_f}\dd t/a(t)$ and $r=2cP$, where $0<c\le1$. On the initial longitudinal line or circle place Poisson points $Z_j$ of intensity $\nu>0$ per coordinate length. Each point represents a plane. Independence here is longitudinal only. Use an even smooth bump $\kappa$ positive on $(-r/2,r/2)$ and zero elsewhere. Set
+\[
+ B(z)=\sum_j\kappa(z-Z_j),\qquad
+ b(z)=b_0+\epsilon\,U(B(z)),\quad\epsilon>0.
+\]
+Use a smooth nondecreasing response $U$ with $U(0)=0$, $0<U(h)<1$ for $0<h<1$ and $U(h)=1$ for $h\ge1$. One choice integrates a smooth probability bump positive precisely on $(0,1)$. On the circle include all images of each point. Local finiteness makes the sum smooth. In either case the probability of no points in a set of length $m$ is $e^{-\nu m}$.
+
+\lead{How a local memory acquires the sum}
+During this interval set $J=1$. In elapsed conformal time $v$ transport the initial point measure $N$ both ways, $N_\pm(v,z)=N(z\mp cv)$. These solve $\partial_v N_\pm\pm c\partial_z N_\pm=0$. A comoving memory accumulates
+\[
+  \int_0^P c\kappa(cv)(N_++N_-)\dd v=B .
+\]
+Substitution against a smooth test function gives the identity, including at the original centres by smooth continuation. Preparation requires no messages faster than light.
+
+Choose smooth $\chi$ zero until $t_f$ and one near and after zero. Continue the metric by $J=1+b(z)\chi(t)I(t)$. During the switch the preceding Einstein components give
+\[
+ 8\pi G\rho=3C/a^3+2H\dot J/J,\quad
+ 8\pi G p_x=8\pi G p_y=-(\ddot J+3H\dot J)/J,\quad p_z=0 .
+\]
+For sufficiently small $b_0+\epsilon$, $J>0$ and $\rho>|p_x|$ uniformly by continuity on the compact switching interval at $b=0$. The stress is conserved by the Bianchi identity. This prescribes an anisotropic stress history. The marks are ideal control inputs. No microscopic dynamics of the material switch or energy cost of the transport is inferred.
+
+\bpage{A pair of sharp horizons}\label{dust:horizon}
+Compare $\R^3$ with a rectangular three-torus of longitudinal period $\ell$ and both transverse periods greater than $2T$. Set
+\[
+ T=\int_0^\infty\frac{\dd t}{a(t)},\qquad
+ s(t)=\int_0^t\frac{\dd u}{a(u)[1+b_0I(u)]},\qquad D=s(\infty).
+\]
+Here $D\le T<\infty$ since $H\ge\sqrt{\Lambda/3}$. Write $b_{\max}=b_0+\epsilon$. Every causal path satisfies $|\dd z|\le\dd s$ towards the future, with equality on axial light rays where $b=b_0$. For a speed limit $\beta\in[0,1)$ relative to dust, $|\dd z|\le\beta\dd s$.
+
+One receiver starts at the origin at $t=0$, with speed limit $\beta$. An active experiment may send light and labelled timelike couriers of any subluminal speed, read local density and record coincidences. Grant exact clocks, local axes and the dust frame. Every active report must proceed from the founding event and reach the receiver. In a stronger experiment also grant the whole marked causal past since zero, including geometry and dust. There is no direct access to preparation records or surviving seed labels. Use independent apparatus randomness and measurable, causally unique protocols determined by data in their contributing regions, with locally finite decisions. These probes have negligible gravitational effect.
+
+\begin{theorem}[Two experiments with gravitating dust]\label{dust:theorem}
+Equality of record laws for every allowed protocol in the respective experiment holds precisely under the corresponding condition
+\[
+ \begin{array}{ll}
+ \text{active} &\ell\ge\max\{(1+\beta)D,\,D+r\},\\[2pt]
+ \text{full past} &\ell\ge 2D+r .
+ \end{array}
+\]
+\end{theorem}
+
+\lead{Why the past gives the second boundary}
+Take a stationary apex at clock $s<D$. Its past is at baseline density everywhere exactly when $b=b_0$ throughout $[-s,s]$ in the lift. Indeed, if the past is at baseline, both backward axial null paths must run at unit speed in $s$ throughout. Conversely the speed bound contains the past in the stated slab. Its baseline probability is therefore
+\[
+ e^{-\nu(2s+r)}\quad\text{on the line},\qquad
+ e^{-\nu\min\{\ell,2s+r\}}\quad\text{on the circle}.
+\]
+A long enough wait distinguishes the laws whenever $\ell<2D+r$.
+
+\bpage{The cost of bringing the evidence home}\label{dust:active}
+\begin{proof}[Necessity in the active experiment]
+Choose $s<D$ and $0<v<1$. Keep the receiver at the origin. Send two couriers with speeds $v$ in opposite axial directions, reversing at clock $s/2$ and seeking the origin at $s$. Ask for both returns at $s$ and zero integrated density excess on each journey. Density excess over the known baseline is nonnegative and continuous, so zero integral implies equality everywhere on that route.
+
+On success the lifted paths have longitudinal speeds of magnitude $v$ in the clock $s$, hence together cover exactly $[-vs/2,vs/2]$. Conversely if this interval has baseline density, uniqueness of the paths gives success. The couriers ignore earlier crossings. The excess can be integrated in the couriers' proper times. Both are strictly timelike. The probabilities are
+\[
+ p_{\rm line}=e^{-\nu(vs+r)},\qquad
+ p_{\rm circle}=e^{-\nu\min\{\ell,vs+r\}} .
+\]
+For $\ell<D+r$, suitable $v,s$ give different probabilities. Selecting only journeys which came back, and discarding failed ones before computing the probabilities, would invalidate the argument.
+
+If $\ell<(1+\beta)D$, send a positive axial light ray and move the receiver in the opposite direction at speed $\beta$. The circle contains no seeds at all with probability $e^{-\nu\ell}>0$. Then reception occurs at clock $\ell/(1+\beta)<D$. On the line their paths separate strictly after launch. The return event alone distinguishes these laws.
+\end{proof}
+
+\lead{A bound for a single trial}
+With equal prior weights, the successful baseline return test gives an error of $(1-|p_{\rm circle}-p_{\rm line}|)/2$ by choosing the more likely hypothesis on success and the other on failure. If $A$ is this event and $p_{\rm circle}>p_{\rm line}$, choosing the circle with conditional probability
+\[
+ \tfrac12+\tfrac12\big[\mathbf 1_A-(p_{\rm circle}+p_{\rm line})/2\big]
+\]
+instead gives error $1/2-(p_{\rm circle}-p_{\rm line})/4$ under either hypothesis. This randomisation works for any event with that strict ordering, including the direct return.
+
+\feature{The probabilities use the same longitudinal preparation in both spaces. Requiring at least one seed on the circle, fixing its total mass or subtracting its sample mean would introduce a different, global prescription.}
+
+\bpage{When the receiver uses earlier readings}\label{dust:control}
+\begin{proof}[Sufficiency in both experiments]
+Fix a deadline $s<D$ and choose $s<s'<D$. Partition $[-\beta s,\beta s]$ into finitely many Borel cells with centres $d$ in that interval and radii less than $s'-s$. Use the receiver's longitudinal lift $y(w)$ starting at zero. For each cell separately stop the run at first contact with
+\[
+                     |y(w)-d|=s'-w,\qquad 0\le w\le s .
+\]
+Until stopping, every causal contribution to the receiver at $w$ has a lift ending at $y(w)$. Its points $(u,z)$ satisfy $|z-d|\le s'-u$ by the speed bound. In the active case the lift must start at zero, since any other initial lift would require $\ell\le w+|y(w)|\le(1+\beta)s$, contrary to hypothesis. Thus $|z|\le u$ also. Transverse winding is excluded by the two large periods.
+
+The required longitudinal slabs are consequently
+\[
+ \left[(d-s')/2,(d+s')/2\right] \quad\text{and}\quad
+ [d-s',d+s']
+\]
+for the active and passive cases respectively. In the first case use $|z|+|z-d|\le s'$. In either case the slab enlarged by $r/2$ at each end has length strictly less than $\ell$. Couple the Poisson points there identically on the line and circle, possible by injectivity and equal intensity. This fixes the whole local geometry and matter in the slab. No two of its lifted points at a given time are identified longitudinally. The background has no transverse variation and the transverse causal extent admits no identifications. Thus the stopped records agree under common apparatus randomness.
+
+Retain only surviving histories ending in the chosen cell. Every original history ending there survives since
+\[
+ |y(w)-d|\le\beta(s-w)+|y(s)-d|<s'-w.
+\]
+Causal uniqueness gives the converse correspondence. Summing retained probabilities over cells proves equality through $s$. Deadlines increasing to $D$ give equality on the record sigma field generated by all finite prefixes.
+\end{proof}
+
+\lead{A common part even when the laws differ}
+Suppose only $\ell\ge(1+\beta)D$ in the active experiment. Freeze the apparatus seed and run on the baseline geometry. Continue any halted receiver at rest. Its lift tends to some $d$ by the speed bound. Every active contribution lies in $[(d-D)/2,(d+D)/2]$ by extending along the receiver. If no Poisson point lies within $r/2$ of that interval, causal uniqueness forces exactly this history. Conditional on the apparatus seed, this has probability at least $\exp[-\nu(D+r)]$ in both spaces. Integrating over the seed, each record law dominates the baseline law times this factor. Even an infinite record therefore leaves worst error at least $\exp[-\nu(D+r)]/2$, by averaging the two errors.
+
+\bpage{Two limits to a single voyage}\label{dust:three}
+The fastest geometry tells us when a distinction is possible. The slowest tells us when it is certain. Define
+\[
+ s_-(t)=\int_0^t\frac{\dd u}{a(u)[1+b_{\max}I(u)]},\qquad D_-=s_-(\infty)<D .
+\]
+\begin{theorem}[Three regimes]\label{dust:regimes}
+Let $R$ be the infimum of worst error for deciding between the two spaces, allowing a decision on the whole history. Use the corresponding pair of thresholds
+\[
+\begin{array}{c|cc}
+ & L_- & L_+\\\hline
+\text{active} &(1+\beta)D_- &\max\{(1+\beta)D,D+r\}\\
+\text{full past} &2D_- &2D+r .
+\end{array}
+\]
+For $\ell<L_-$ a finite deadline suffices for zero error. For $L_-\le\ell<L_+$ one has $0<R<1/2$. For $\ell\ge L_+$ one has $R=1/2$.
+\end{theorem}
+\begin{proof}
+In the slow clock $s_-$ the two opposed paths of the direct test separate in the lift at rate at least $1+\beta$. Thus for $\ell<(1+\beta)D_-$ they must meet on the circle by a fixed finite deadline, and never do so on the line. For $\ell<2D_-$ a comoving apex with $s_->\ell/2$ sees both initial axial segments from the origin of length $\ell/2$ in its full past. Their ends coincide only on the circle. Length here uses $J(0,z)=1$.
+
+For $\ell\ge L_-$ consider saturation throughout $[-2D,2D]$. This has positive probability on the line and also on the circle. Partition the interval, or the whole circle, into finitely many cells shorter than $r/4$. Require at least $n$ seeds per cell, with $n\min_{|z|\le r/4}\kappa(z)\ge1$. Independent Poisson counts give positive probability. All accessible points lie in this slab by the fast bound, lifting passive paths backwards from the receiver. The geometry there is the common slow one. In that geometry active paths cannot wind relative to the receiver for $\ell\ge(1+\beta)D_-$, and full pasts embed for $\ell\ge2D_-$.
+
+Conditional on saturation the record laws thus agree for every protocol. The worst error is at least half the smaller saturation probability, uniformly in the protocol. The rest follows from Theorem~\ref{dust:theorem}, the binary tests above and a fair coin.
+\end{proof}

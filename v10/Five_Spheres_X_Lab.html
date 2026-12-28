@@ -1,0 +1,34 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>When can a field reveal a loop?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d42;background:#f5f4f0;font:17px/1.55 Georgia,serif}
+main{margin:0 auto;max-width:940px;padding:clamp(15px,4vw,48px)}header,small,label,strong,button,output,footer{font-family:system-ui,sans-serif}
+header,footer{color:var(--a);font-size:13px;font-weight:660;letter-spacing:.09em}header{border-bottom:1px solid #ccd3d3;padding-bottom:16px}h1{font-size:clamp(32px,5vw,48px);line-height:1.13;margin:24px 0 10px}p{margin:10px 0 18px}section{padding:clamp(14px,3vw,25px);background:white;border-radius:12px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}label,output{font-weight:640;font-size:14px}output{float:right;color:var(--a)}input{display:block;accent-color:var(--a);width:100%;margin:13px 0 8px}
+svg{display:block;margin:12px auto;width:100%;max-width:680px}svg text{font:16px system-ui;fill:#152d42}strong{font-size:24px;color:var(--a);display:block}
+button{background:var(--a);color:white;border:0;font-weight:620;padding:11px 16px;border-radius:5px;cursor:pointer}
+small{display:block;font-size:14px}footer{letter-spacing:0;margin-top:18px}a{color:inherit}button:focus-visible{outline:3px solid #d48c48;outline-offset:2px}
+@media(max-width:580px){.controls,.grid{grid-template-columns:1fr} body{font-size:16px}svg text{font-size:20px}}
+</style>
+<body style="--a:#006b69"><main><header>ATLAS OPEN MATHEMATICS &nbsp; / &nbsp; FIVE SPHERES X</header><h1>When can a field reveal a loop?</h1><p>Opposite faces are identified. Both past cones have limiting radius one. Can the initial correlations cross the gap? Move the ranges to see when the field law changes.</p>
+<section><div class="controls"><label>Cubic period L<output id="a0v"></output><input type="range" id="a0" min="2.01" max="3.6" step="0.01" value="2.5"></label><label>Initial range R<output id="a1v"></output><input type="range" id="a1" min="0.05" max="1.5" step="0.01" value="0.65"></label></div><svg id="plot" viewBox="0 0 520 220" role="img" aria-label="The two initial footprints and a correlation strip between them. Lengths in units of conformal duration."></svg>
+<div class="grid" aria-live="polite"><div><small>Earliest onset · limiting time 1</small><strong id="left"></strong></div><div><small>Energy density infimum at R</small><strong id="right"></strong></div></div><p id="note"></p>
+<button id="reset">Restore example</button></section><p>For the positive kernel in the paper, the first shell contributes strictly after (L − R)/2. The energy infimum π²/(30R⁴) is approached by a sequence of smooth states and never reached in that class. The clock uses an expectation. Time and energy are given in conformal units, with light speed and reduced Planck constant set to one.</p>
+<footer>Albert Tan Sin Hon · 28 December 2026 · <a href="https://github.com/Albertito-AI/five-spheres">Source and paper</a> · CC BY 4.0 / MIT</footer></main>
+<script>
+const el=id=>document.getElementById(id), txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>', rect=(x,y,w,h,col)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+col+'"/>'
+const controls=[...document.querySelectorAll('input')];
+const run=()=>{let args=controls.map(a=>{el(a.id+'v').textContent=a.value;return Number(a.value)});update(...args)}
+controls.forEach(c=>c.oninput=run);el('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);run()}
+
+function update(l,r){
+const gap=l-2,hide=gap+1e-12>=r,on=(l-r)/2;
+el('left').textContent=hide?'No onset':on.toFixed(3)
+el('right').textContent=(Math.PI**2/30/r**4).toPrecision(5)
+el('note').textContent=(hide?'The complete pasts agree in law.':'The variance curves differ before the endpoint.')+' Gap '+gap.toFixed(2)+'. At this period, hiding all images by fitting the range into the gap requires density strictly above '+(Math.PI**2/30/gap**4).toPrecision(5)+'.'
+let w=120,d=w*l,x=(520-d)/2,y=x+d;
+el('plot').innerHTML='<g fill="#d2e9e7" stroke="#006b69" stroke-width="2"><path d="M'+x+' 27 V153 h120 Z"/><path d="M'+y+' 27 V153 h-120 Z"/></g>'+rect(x+w,143,r*w,10,hide?'#006b69':'#b44b2f')+txt(193,22,'Period '+l.toFixed(2))+txt(186,103,'Gap '+gap.toFixed(2))+txt(175,187,'Range '+r.toFixed(2))
+}
+
+run()
+</script></body></html>

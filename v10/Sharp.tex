@@ -1,0 +1,123 @@
+\bpage{Can the lower bound be approached?}\label{sharp:plan}
+The energy spectrum has so far been treated as a single function. A state must divide it between a field and its momentum. Paying too little to either of them violates the uncertainty relation. Even a successful division may leave the short distances wrong.
+
+\begin{theorem}[Sharpness in the finite range class]\label{sharp:thm}
+For every $R>0$, homogeneous isotropic massless data on the three-dimensional cover with zero symmetric mixed covariance, initial covariance range at most $R$ and Hadamard short distances can approach the excess energy density $\pi^2/(30R^4)$ arbitrarily closely. Here the energy is for one real field in the flat conformal variables.
+\end{theorem}
+
+\lead{The scalar approximation problem}
+First fix $R=2\pi$. Use local notation with $x$ the radial wave number. For $x\ge0$ set
+\[
+ \sigma(x)=\left(\frac{\sin\pi x}{\pi x}\right)^2,\qquad
+ \mathcal A(x)=2\pi\int_0^\infty
+ \frac{t^4\,\dd t}{(x^2+t^2)\sinh^2(\pi t)},\qquad
+ U(x)=x+\sigma(x)\mathcal A(x).
+\]
+Values at zero are limits. For integers $j\ge2$ the identity
+$\sinh^{-2}(\pi t)=4\sum_{n\ge1}n e^{-2\pi nt}$ gives
+\[
+ B_j=2\pi\int_0^\infty\frac{t^j\,\dd t}{\sinh^2(\pi t)}
+ =\frac{4 j!\,\zeta(j)}{(2\pi)^j},\qquad
+ (B_2,B_4,B_6)=\left(\tfrac13,\tfrac1{15},\tfrac1{21}\right).
+\]
+Thus $\mathcal A(0)=1/3$. Extend $U$ evenly. Then $x^2 U(x)$ majorises $|x|^3$ and agrees at the integers. Precisely this scalar extremal problem occurs in Carneiro, Littmann and Vaaler, arXiv:1008.4969, Corollary 21(ii), equation (12.12). Their normalising factor at $-3$ is $4\pi^2/3$, giving minimum integrated excess $1/60$ for $|x|^3$ at exponential type $2\pi$.
+
+The argument below verifies the integral directly. The remaining question is whether one can approach this scalar optimum with two admissible covariances. Put $H=\sigma/3$ and try
+\[
+   Q_* = \frac{U-H}{2x^2},\qquad P_* = \frac{U+H}{2}.
+\]
+
+\bpage{Why both kernels have finite range}\label{sharp:entire}
+For complex $z$ the continuation of $U$ is
+\[
+ U(z)=\frac{2}{\pi}\int_0^\infty
+ \frac{z^2+\pi^2t^4 \sigma(z)/\sinh^2(\pi t)}{z^2+t^2}\,\dd t.
+\]
+Indeed the first term integrates to $x$ on the positive axis. The numerator vanishes at $z=\pm it$. As a function of $z^2$ the integrand is a divided difference of an entire function, so it stays uniformly bounded on compact $z$ sets for bounded $t$, including as $t\downarrow0$. On the tail it is locally $O(t^{-2})$. This proves even entireness, with $U(0)=H(0)$. The apparent singularity of $Q_*$ is removable.
+
+\lead{A growth check}
+Both $\sigma$ and its first derivative are bounded by a constant times $e^{2\pi|\operatorname{Im} z|}$, using $\sin(\pi z)/(\pi z)=\int_0^1\cos(\pi s z)\,\dd s$. For $|z|\ge2$, the tail $t>2|z|$ has denominator of modulus at least $3t^2/4$. In the remaining integral the denominator has modulus at least one outside the unit discs about $\pm it$. Within either disc subtract the zero numerator at its centre and integrate its derivative along the segment to $z$. This cancels the small factor, the other having modulus at least $2|z|-1$. Consequently $U,Q_*,P_*$ have bounds
+\[
+               C(1+|z|)^3 e^{2\pi|\operatorname{Im}z|}.
+\]
+
+For $\xi\in\mathbb C^3$ substitute $z^2=\xi\cdot\xi$ by the even power series. Then $|z|\le|\xi|$ and $|\operatorname{Im} z|\le|\operatorname{Im}\xi|$. The polynomial growth on real space gives tempered distributions. Their inverse transforms vanish outside the closed ball of radius $2\pi$ by the Paley--Wiener support argument. Indeed for a test function supported in $u\cdot y>2\pi+\delta$, with $u$ a unit vector and $\delta>0$, shift the inverse Fourier pairing to $\xi+i s u$. Integration by parts bounds its test factor by
+$C_N(1+s)^N(1+|\xi|)^{-N}e^{-(2\pi+\delta)s}$.
+For $N>6$ this justifies the shift by contour integration and gives zero in the limit. Such half-spaces cover the exterior.
+
+\bpage{The uncertainty test}\label{sharp:uncertainty}
+We need $4Q_*P_*\ge1$, or $U^2-H^2\ge x^2$. A sufficient inequality after expansion is
+\[
+             2x \mathcal A(x)\ \ge\ \sigma(x)\big(1/9-\mathcal A(x)^2\big).
+\]
+It is important to check the origin as well as the tail.
+
+\lead{Below the first half-integer}
+For $0<x\le1/2$, take $c=9/5$ and $p=3-c$. Since $\sinh^2(\pi t)\ge\pi^2t^2(1+c^2t^2)$ by its series,
+\[
+ \tfrac13-\mathcal A(x)=\frac{2x^2}{\pi}\int_0^\infty
+ \left(\frac{\pi t}{\sinh\pi t}\right)^2\frac{\dd t}{t^2+x^2}
+ \le \frac{2x^2}{\pi}\int_0^\infty\frac{\dd t}{(1+c^2t^2)(t^2+x^2)}
+ =\frac{x}{1+cx}.
+\]
+In particular $\mathcal A(x)\ge (1-px)/(3(1+cx))>0$. Substituting this lower bound reduces the test to
+\[
+             2(1-px)(1+cx)\ge \sigma(x)\big(2+(c-p)x\big).
+\]
+For $0\le y\le\pi/2$, the alternating series gives
+$\sin y/y\le1-y^2/6+y^4/120\le1-y^2/7$. Squaring at $y=\pi x$ gives $\sigma(x)\le1-2x^2$. The last displayed inequality therefore has slack at least
+$3x/5-8x^2/25+6x^3/5>0$.
+
+\lead{Above the first half-integer}
+For $x\ge1/2$, average $1/(x^2+t^2)$ with probability density $2\pi t^4/(B_4\sinh^2(\pi t))$. Jensen's inequality gives
+\[
+ \mathcal A(x)\ge\frac{B_4}{x^2+B_6/B_4}
+ =\frac{1}{15(x^2+5/7)}.
+\]
+Use $\sigma(x)\le1/(\pi^2x^2)$ and $18\pi^2x^3\ge15(x^2+5/7)$, the latter immediate at $1/2$ and thereafter by division by $x^3$. This proves the test. As $P_*>0$, $Q_*$ is positive too, including at zero by continuity of the product. Both covariances are therefore admissible at every frequency. This matters when sampling the origin on a torus.
+
+\bpage{Approach through regular states}\label{sharp:regular}
+The trial spectrum $e_*=(P_*+x^2Q_*)/2=U/2$ has finite integrated excess since $\mathcal A(x)\le B_4/x^2$. Nonnegative integration gives
+\begin{align*}
+ \frac1{2\pi^2}\int_0^\infty x^2(e_*-x/2)\,\dd x
+ &=\frac1{4\pi^4}\int_0^\infty \sin^2(\pi x)\mathcal A(x)\,\dd x\\
+ &=\frac1{8\pi^2}\int_0^\infty
+ \frac{t^3(1-e^{-2\pi t})}{\sinh^2(\pi t)}\,\dd t
+ =\frac1{480\pi^2}.
+\end{align*}
+Here $\int_0^\infty \sin^2(\pi x)/(x^2+t^2)\,\dd x=\pi(1-e^{-2\pi t})/(4t)$ by Fourier inversion of $e^{-t|u|}$. The last integral uses $4/(e^{2\pi t}-1)$ for the hyperbolic quotient, followed by a geometric series. This is the required value at $R=2\pi$. The trial tail is only algebraic.
+
+\lead{Spending a small part of the range}
+Take also a regular reference pair from the finite range construction at $2\pi$. For either pair write
+\[
+ Q_s(x)=sQ(sx),\qquad P_s(x)=s^{-1}P(sx),\qquad
+ s=(R-\delta)/(2\pi),\quad 0<\delta<R.
+\]
+The range is at most $R-\delta$, the determinant unchanged at the corresponding mode and the integrated excess multiplied by $s^{-4}$.
+
+Choose a smooth radial unit-integral bump $b$ supported on the closed three-dimensional ball of radius $1/2$, positive inside. Form a convex combination of the two scaled matrices, giving the trial pair weight $\alpha=|\widehat b(\delta k)|^2\in[0,1]$ and the reference pair weight $1-\alpha$. Positivity including the same canonical commutator survives. Multiplication by $\alpha$ adds at most $\delta$ to the range by convolution with the scaled autocorrelation. At high frequency both differences from the vacuum now decrease faster than any power. Thus the difference of spacetime two-point functions from the vacuum is smooth by differentiation under the wave evolution integral.
+
+After the change $y=sx$, the trial weight tends pointwise to one as $\delta\downarrow0$. The sum of the two unscaled excess integrands dominates. Dominated convergence gives the limit $(2\pi/R)^4/(480\pi^2)=\pi^2/(30R^4)$, proving Theorem~\ref{sharp:thm}.\hfill$\square$
+
+\bpage{Does a nearly optimal state still tell the time?}\label{sharp:clock}
+There is a possible objection. The approximations nearest the infimum might destroy the positive signal used to read a length. In fact the same sequence works for both purposes.
+
+\begin{corollary}[Persistence of the clock]\label{sharp:persist}
+For all sufficiently small $\delta$ the regular approximants above retain the conclusions of Theorem~\ref{thm:read}, with the corresponding kernels known to the observer.
+\end{corollary}
+\begin{proof}
+Put $D=R-\delta$, and use the same $s=D/(2\pi)$ as before. The inverse transform of the trial difference $P_*-x^2 Q_*=H$ is
+\[
+ \frac{S_\pi*S_\pi}{3\pi^2}
+     =\frac{\mathbf1_{0<r<2\pi}}{24\pi^3 r}.
+\]
+After scaling it becomes $u_s(r)=\mathbf1_{0<r<D}/(24\pi^3s^3r)$. It has a uniform positive lower bound $m$ almost everywhere inside the ball as $\delta\downarrow0$. The corresponding scaled reference kernel $v_s$ is smooth, supported on the closed ball of radius $D$ and uniformly Lipschitz with some constant $C$, by \eqref{eq:bump} and the fixed reference scale.
+
+Write $g_\delta$ for the inverse transform of $\alpha$. It has unit mass and is positive inside radius $\delta$, zero outside. The mixed difference kernel is
+\[
+              g_\delta*u_s+v_s-g_\delta*v_s .
+\]
+For $|y|\le D$ the last two terms combined have modulus at most $C\delta$. The first is bounded below independently of $\delta$. Indeed for $e$ in the direction of $y$ (arbitrary at zero), the ball of radius $\delta/4$ centred at $\delta e/2$ carries a fixed positive $g_\delta$ mass by scaling. Every $z$ in that ball satisfies $|y-z|<D$ for $D>\delta$.
+
+For $D<|y|<R$ the expression reduces to $g_\delta*(u_s-v_s)$. Anywhere the convolution sees the interior it sees only $D-\delta<r<D$, where the difference is at least $m-C\delta$ almost everywhere. The overlap has positive volume. The result is thus smooth, positive throughout $|y|<R$ and zero from $R$ onwards. It replaces $4v$ in the clock proof. The initial field kernel requires only the support bound since $L>R$.
+\end{proof}
