@@ -4,6 +4,8 @@
 
 ## Can the Universe Afford to Hide Itself? Self-consistent horizons, spectral rigidity and cubic symmetry
 
+[Zenodo · 10.5281/zenodo.25706214](https://doi.org/10.5281/zenodo.25706214)
+
 **Version 11.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
 [36-page paper](v11/Five_Spheres_XI.pdf) · [Offline experiment](v11/Five_Spheres_XI_Lab.html) · [Mathematical source](v11/Five_Spheres_XI.tex) · [Numerical checks](v11/checks.txt)
