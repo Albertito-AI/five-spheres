@@ -1,0 +1,45 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Where does this window belong?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d42;background:#f5f4f0;font:17px/1.55 Georgia,serif}
+main{margin:0 auto;max-width:940px;padding:clamp(15px,4vw,48px)}header,small,label,strong,button,output,footer{font-family:system-ui,sans-serif}
+header,footer{color:var(--a);font-size:13px;font-weight:660;letter-spacing:.09em}header{border-bottom:1px solid #ccd3d3;padding-bottom:16px}h1{font-size:clamp(32px,5vw,48px);line-height:1.13;margin:24px 0 10px}p{margin:10px 0 18px}section{padding:clamp(14px,3vw,25px);background:white;border-radius:12px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}label,output{font-weight:640;font-size:14px}output{float:right;color:var(--a)}input{display:block;accent-color:var(--a);width:100%;margin:13px 0 8px}
+svg{display:block;margin:12px auto;width:100%;max-width:680px}svg text{font:16px system-ui;fill:#152d42}strong{font-size:24px;color:var(--a);display:block}
+button{background:var(--a);color:white;border:0;font-weight:620;padding:11px 16px;border-radius:5px;cursor:pointer}
+small{display:block;font-size:14px}footer{letter-spacing:0;margin-top:18px}a{color:inherit}button:focus-visible{outline:3px solid #d48c48;outline-offset:2px}
+@media(max-width:580px){.controls,.grid{grid-template-columns:1fr} body{font-size:16px}svg text{font-size:20px}}
+</style>
+<body style="--a:#00635c"><main><header>ATLAS OPEN MATHEMATICS &nbsp; / &nbsp; FIVE SPHERES XIV</header><h1>Where does this window belong?</h1><p>Move a two-by-two-by-two window across a periodic array. Its eight marks describe eight dust centres of equal mass. Can their density signs reveal the coarse address if you know the three starting parities?</p>
+<section><div class="controls"><label>Start along x<output id="a0v"></output><input type="range" id="a0" min="0" max="15" step="1" value="3"></label><label>Start along y<output id="a1v"></output><input type="range" id="a1" min="0" max="15" step="1" value="9"></label><label>Start along z<output id="a2v"></output><input type="range" id="a2" min="0" max="7" step="1" value="3"></label><label>Fields in each group<output id="a3v"></output><input type="range" id="a3" min="1" max="16" step="1" value="4"></label></div><svg id="plot" viewBox="0 0 520 226" role="img" aria-label="Eight dust centres viewed as a cube and two planar slices."></svg>
+<div class="grid" aria-live="polite"><div><small>Bits in order of residue</small><strong id="left"></strong></div><div><small>Recovered coarse address</small><strong id="right"></strong></div></div><p id="note"></p>
+<button id="reset">Restore example</button></section><p>This is a counting experiment. A single observer need not reach every site in the window. Teal and rust mark opposite signs of the amplitude. The last slider tests a separate quantum statement about preserving two groups of independent marginals. It does not change the dust geometry.</p>
+<footer>Albert Tan Sin Hon · 28 December 2026 · <a href="https://github.com/Albertito-AI/five-spheres/tree/main/v14">Source and paper</a> · CC BY 4.0 / MIT</footer></main>
+<script>
+const el=id=>document.getElementById(id), txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>', rect=(x,y,w,h,col)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+col+'"/>'
+const controls=[...document.querySelectorAll('input')];
+const run=()=>{let args=controls.map(a=>{el(a.id+'v').textContent=a.value;return Number(a.value)});update(...args)}
+controls.forEach(c=>c.oninput=run);el('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);run()}
+
+function update(x,y,z,m){
+ const addr=[x,y,z],col=i=>i?'#00635c':'#c25332';
+ let a=[],h='',decode=[0,0,0],R=[],bits=[];
+ const coord=(i,j,k)=>[111+(i-j)*55,111+(i+j)*23-58*k];
+ for(let k of [0,1])for(let j of [1,0])for(let i of [0,1]){
+   let c=[(x+i)%16,(y+j)%16,(z+k)%8],r=c.map(q=>q%2),key=r[0]+2*r[1]+4*r[2],v=key%3,b=Math.floor(key/3);
+   let sign=(c[v]>>(b+1))&1;bits[key]=sign;R[key]=r;
+   let [u,w]=coord(i,j,k);for(let e of [[1,0,0],[0,1,0],[0,0,1]])if(i+e[0]<=1&&j+e[1]<=1&&k+e[2]<=1){let [p,q]=coord(i+e[0],j+e[1],k+e[2]);h+='<path d="M'+u+' '+w+'L'+p+' '+q+'" stroke="#9caeac" stroke-width="1.6"/>'}
+   a.push('<circle cx="'+u+'" cy="'+w+'" r="10" fill="'+col(sign)+'"><title>'+c.join(', ')+'</title></circle>');
+   let X=263+127*k+44*i,Y=55+44*j;h+=rect(X,Y,40,40,col(sign))+'<text x="'+(X+14)+'" y="'+(Y+27)+'" style="fill:white">'+sign+'</text>';
+ }
+ for(let n=0;n<8;n++){
+   const v=n%3,b=Math.floor(n/3),carry=+(R[n][v]<addr[v]%2 && decode[v]===(1<<b)-1);
+   decode[v]+=(bits[n]^carry)<<b;
+ }
+ h+=a.join('')+txt(70,200,'8 centres')+txt(277,39,'z = '+z)+txt(404,39,'z = '+((z+1)%8))+txt(245,184,'Start parity  '+addr.map(q=>q%2).join(' · '));
+ el('plot').innerHTML=h;el('left').textContent=bits.join(' ');el('right').textContent=decode.join(' · ');
+ el('note').textContent='Each of the 256 words occurs once for these starting parities. The decoded address identifies the block containing the starting site. Separate field test for m = '+m+'. '+(m%4===0?'Every eligible radial marginal can be preserved using '+(2*m)+' fields in two groups.':'Some eligible marginals defeat groups of this size. A particular marginal may still work.');
+}
+
+run()
+</script></body></html>

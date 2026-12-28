@@ -1,0 +1,54 @@
+\bpage{How much of the charge must remain?}
+The topological obstruction survives an error in the integrated constraint. Fix any of the preceding marginals with $P(i\tau)=0$, $q=|Q(i\tau)|>0$. Write $\mathrm d\sigma=\mathrm d^3\mathbf k/(2\pi)^3$ and take a smooth compact cutoff $b$ equal to one on a neighbourhood of $[-2,2]^3$. Put
+\[
+ C_p=\sup_{|\eta|=\tau}\left\|\,|\widehat b(i\eta-\mathbf k)|\,
+                    \|M(\mathbf k)\|\,\right\|_{L^p(\mathrm d\sigma)}
+ \quad(p=1,\infty),
+\]
+using the operator norm on matrices. Both constants are finite by integration by parts, uniformly on the indicated imaginary sphere.
+
+\begin{theorem}[A positive residual]\label{ch:floor}
+If $4$ does not divide $m$, every joint preparation in the two-group problem for this marginal satisfies
+\[
+ \mathcal D:=\ell^{-3}\sum_{j=1}^3\operatorname{Var}\mathcal P_j
+  \ \ge\ \frac{1}{256 C_\infty(1+2C_1/q)} .
+\]
+\end{theorem}
+\begin{proof}\renewcommand{\qedsymbol}{}
+By the charge formula $\mathcal D=\int r^2 d(\mathbf k)\,\mathrm d\sigma$. The inverse transform of $d$ has modulus at most $\int d\,\mathrm d\sigma$, and support of volume at most $64$. Thus $\|d\|_\infty\le64\int d\,\mathrm d\sigma$. Since $64\int_{r<1/2}\mathrm d\sigma=64/(48\pi^2)<1/2$, we get $\int d\,\mathrm d\sigma\le8\mathcal D$.
+
+Write $\Delta=V\Omega V-\Omega/4$ in group order. At real frequencies,
+\[
+ -\Delta\Omega=V^{1/2}(H^2-I/4)V^{-1/2}.
+\]
+Uncertainty gives $\|V^{-1}\|\le4\|V\|$ since $\|V^{-1/2}i\Omega V^{-1/2}\|\le2$ gives $\Omega^* V^{-1}\Omega\le4V$. The positive matrix $H^2-I/4$ has trace $2d$. Hence $\|\Delta\|\le4\|V\|d\le8\|M\|d$, since positivity of the group matrix gives $\|L\|\le\|M\|$.
+\end{proof}
+
+\bpage{A stable obstruction on the imaginary sphere}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{ch:floor}]
+Multiplying the inverse transforms of $L$ and $\Delta$ by $b$ leaves them unchanged. Thus for either multiplier $A$ we have
+\[
+        A(i\eta)=\int\widehat b(i\eta-\mathbf k) A(\mathbf k)\,\mathrm d\sigma.
+\]
+The identity holds first at real frequencies by convolution and then at complex ones by analytic continuation. On the sphere in question we obtain
+\[
+           \|L(i\eta)\|\le C_1,\qquad
+           \|\Delta(i\eta)\|\le64 C_\infty\mathcal D=:e .
+\]
+Return to the blocks $U,Y,Z',W$ of $L$. The upper right group block of $\Delta$ is $MSL+LSM$. Its first row of blocks at $i\eta$ gives
+$\|Z'-Y\|,\|W\|\le e/q$.
+The upper right subblock of its first diagonal group block gives
+\[
+ \left\|-Y(i\eta)Z'(-i\eta)^t+U(i\eta)W(-i\eta)^t-I_m/4\right\|\le e .
+\]
+Consequently
+\[
+ \left\| Y(i\eta)Y(-i\eta)^t+I_m/4\right\|
+                 \le e(1+2C_1/q).
+\]
+If the right side is strictly less than $1/4$, then $Y(i\eta)-Y(-i\eta)$ is invertible at every point. A unit real left null vector would give equal row vectors on multiplication into the two matrices, hence a nonnegative quadratic form for their product with transpose. The displayed strict estimate forces a negative value.
+
+This difference is itself an odd matrix. Its continuous orthogonal polar factor is odd, contradicting the projective-plane argument of Corollary~\ref{ch:class}. Rearranging proves the bound.
+\end{proof}
+
+This estimate is uniform in the period within the stated range and in the allowed group sizes excluded by divisibility. It depends on the marginal, the imaginary radius and the cutoff. There is no assertion that it stays large along a sequence approaching the energy infimum.

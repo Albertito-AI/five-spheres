@@ -1,0 +1,245 @@
+\clearpage\section{A ball whose exterior is unchanged}\label{sec:dust}
+If there is to be a hidden distribution of matter, the gravitational equations
+must first permit it. A change confined to a ball on one time slice is too
+little. We shall arrange that its entire evolution leaves an open collar
+untouched.
+
+Take $c=G=1$, $\Lambda=3H^2>0$ and $m>0$. The exterior is a spatially
+flat dust solution. In a comoving ball of coordinate radius $b$ use proper
+time $t$, comoving radius $r$ and areal radius $R(t,r)$. With a dot for
+$\partial_t$ and a prime for $\partial_r$, the Lema\^{\i}tre--Tolman--Bondi
+equations in the conventions of \cite[eqs.~(4), (6), (7), spherical case]{ltb}
+read
+\begin{align*}
+ g&=-\mathrm dt^2+\frac{(R')^2}{1+2E}\,\mathrm dr^2+R^2\,\mathrm d\Omega^2,
+ &u_{\rm d}&=\partial_t,\\
+ \dot R^2&=2M/R+2E+H^2R^2,
+ &4\pi\rho&=\frac{M'}{R^2R'}.
+\end{align*}
+Here $M$ and $E$ are time independent. The stress is $\rho\,u_{\rm d}\otimes
+u_{\rm d}$ with both indices raised. To check the reduction put
+$F=R(\dot R^2-2E-H^2R^2)$. Direct substitution gives $G_{tr}=0$,
+$G_{tt}-\Lambda=F'/(R^2R')$ and
+$G^r{}_r+\Lambda=-\dot F/(R^2\dot R)$. The radial Bianchi identity gives
+$G^\theta{}_\theta=G^r{}_r+R\partial_r G^r{}_r/(2R')$. Thus $F=2M$
+supplies all the equations on the expanding regular region.
+
+Choose the mass coordinate and curvature profile by
+\[
+ A_*=(m/H^2)^{1/3},\quad K=H^2 A_*^2,\qquad
+ M=m r^3,\quad 2E=K r^2 s(r).
+\]
+Take $1+2E>0$, $s>-3$. Set $R=rA$, $A=A_* x$ and
+$v_s(y)=2/y+y^2+s$. The age of the shell from its bang time $T(r)$ is given by
+\[
+ H(t-T(r))=\int_0^x \frac{\mathrm dy}{\sqrt{v_s(y)}}.
+\]
+Indeed $2/y+y^2$ has minimum three. The integral increases from zero
+to infinity, so there is one expanding branch for every positive age.
+The exterior takes $T=s=0$, with
+$a(t)=2^{1/3} A_*\sinh^{2/3}(3Ht/2)$.
+
+\clearpage\section{Can two shells meet in the remote future?}
+It is possible to answer this question without integrating a single pair of
+neighbouring trajectories. Write
+\[
+ J_s(x)=\int_0^x v_s(y)^{-3/2}\,\mathrm dy,\qquad
+ q_\infty(s)=\tfrac12 J_s(\infty).
+\]
+Both ends of the improper integral converge. The assertion below concerns
+the shell trajectories up to any loss of regularity. It assumes the mass
+coordinate, expanding branch and strict inequalities of the preceding section.
+
+\begin{theorem}[An endpoint test for shell crossing]\label{thm:shell}
+For smooth profiles at $r>0$, $R'$ is positive at every finite positive
+shell age if and only if
+\[
+ T'(r)\le 0,\qquad
+ 1+r s'(r)q_\infty(s(r))-rH T'(r)\ge 0.
+\]
+In the simultaneous case $T=0$ equality in the second test is compatible
+with $R'>0$ at every finite time, but then $R'/A$ tends to zero.
+\end{theorem}
+\begin{proof}
+Differentiate the age at fixed $t$, as in \cite[eqs.~(39)--(41)]{val}.
+The sign of $R'$ is the sign of
+\[
+ B_r(x)=\frac{x}{\sqrt{v_s(x)}}\frac{R'}{A}
+       =\frac{x}{\sqrt{v_s(x)}}+\frac{rs'}{2}J_s(x)-rHT'.
+\]
+Here $r$ is fixed and $s=s(r)$. In particular
+\[
+ \frac{\mathrm d B_r}{\mathrm dx}
+  =\frac{3/x+s+rs'/2}{v_s(x)^{3/2}}.
+\]
+The numerator decreases strictly from positive infinity. Hence $B_r$
+either increases strictly or increases and then decreases strictly. Its
+two limiting values are $-rHT'$ and $1+rs'q_\infty-rHT'$.
+A negative limit is fatal. Two nonnegative limits give strict positivity
+in the interior, even if both vanish. Finally $x/\sqrt{v_s(x)}\to1$ at
+infinity.
+\end{proof}
+The changing bang time here serves to test the hypothesis. All balls
+used in the comparison below have the same bang as the exterior.
+
+\clearpage\section{A uniform margin for every shell}\label{sec:margin}
+Henceforth $T=0$. Write $A(t,s)$ for the shell scale at fixed profile value.
+The logarithmic response of this scale to a change of curvature is
+\[
+ q_s(x)=\partial_s\log A(t,s)=\frac{\sqrt{v_s(x)}}{2x}J_s(x),
+ \qquad \frac{R'}A=1+rs'q_s(x).
+\]
+There is a useful monotonicity. The identity
+\[
+ \frac{x}{\sqrt{v_s(x)}}=\int_0^x (3/y+s)v_s(y)^{-3/2}\,\mathrm dy
+                        >(3/x+s)J_s(x)
+\]
+gives $2xv_s(x)\partial_x q_s(x)=1-2(3/x+s)q_s(x)>0$.
+Thus $0<q_s(x)<q_\infty(s)$. For $|s|\le1/2$ use
+$v_s\ge(5/6)v_0$ and split the integral at one. Bounding $v_0$ below
+by $2/y$ on the left and $y^2$ on the right gives
+\[
+ q_\infty(s)\le \tfrac12(6/5)^{3/2}
+      \left(\frac{1}{5\sqrt2}+\frac12\right)<\frac12.
+\]
+We allow the more generous bound $q_s<1$ in what follows. Require $s$
+to be smooth, even at the centre, zero on a collar of the boundary and
+subject to
+\[
+ |s|\le\sigma=\min\left(\tfrac12,\frac{1}{2Kb^2}\right),\qquad
+ |rs'|\le\tfrac12.
+\]
+Integrating the logarithmic response from $0$ to $s$ now yields
+\[
+ e^{-\sigma}a\le A\le e^\sigma a,\qquad
+ A/2\le R'\le 3A/2,\qquad 1/2\le 1+2E\le 3/2 .
+\]
+The dust has positive density $3m/[4\pi A^2R']$ and satisfies the dominant
+energy condition. At the centre the radial metric coefficient and $A^2$
+are smooth even functions with difference $O(r^2)$. In Cartesian
+coordinates this difference multiplies $x_i x_j/r^2$, giving a smooth
+metric. On the collar all derivatives agree with the exterior. No surface
+stress is needed. As $t\downarrow0$, $q_s(x)=O(x)$ uniformly, so
+$\rho/[3m/(4\pi a^3)]\to1$. The common bang itself is singular.
+
+\clearpage\section{Equal gravitational mass and equal rest mass}\label{sec:mass}
+The mass function at the boundary is already $mb^3$. Including vacuum
+energy in the spherical mass would add the same $H^2R^3/2$ there on either
+side. But the integral of the dust density against proper volume is
+\[
+ M_{\rm rest}=\int_0^b \frac{3m r^2}{\sqrt{1+K r^2s(r)}}\,\mathrm dr.
+\]
+Every nontrivial profile of just one sign misses the homogeneous value.
+To make both masses agree, prescribe the factor in the denominator by
+its reciprocal.
+
+Let $u=r/b$. For $0\le u<1/2$ put $z=4u^2/(1-4u^2)$ and
+$\chi(u)=e^{-z}$. Extend $\chi$ by zero for $u\ge1/2$. Set
+\[
+ g_0(u)=5\chi(u)+u\chi'(u),\quad w=\alpha u^2g_0(u),\qquad
+ s_\alpha(r)=-\frac{\alpha}{Kb^2}g_0(u)\frac{2+w}{(1+w)^2}.
+\]
+Choose $0<|\alpha|\le\min(Kb^2,1)/200$. Then
+$(1+K r^2s_\alpha)^{-1/2}=1+w$ and
+\[
+ M_{\rm rest}-mb^3
+   =3m b^3\alpha\int_0^1 u^4g_0(u)\,\mathrm du
+   =3m b^3\alpha[ u^5\chi(u)]_0^1=0.
+\]
+The same identity holds upon truncation anywhere in the collar.
+
+Here are bounds checking the choice of amplitude. Inside the support,
+$g_0=(5-2z-2z^2)e^{-z}$ and $u g_0'=(4z^4-18z^2-14z)e^{-z}$.
+The maxima of $z^j e^{-z}$ give $|g_0|<7$ and $|u g_0'|<34$. Thus
+$|w|<1/10$ and $|u\,\mathrm dw/\mathrm du|\le 12|\alpha|$.
+For $f(w)=(2+w)/(1+w)^2$ one has $|f|<2.4$, $|f'|<4$ on this interval.
+In particular, using $|\alpha|/(Kb^2)\le\sigma/100$,
+\[
+ |s_\alpha|\le 16.8\,\sigma/100,\qquad
+ |rs_\alpha'|\le (34\cdot 2.4+7\cdot 4\cdot 12/200)\sigma/100 < 1/2.
+\]
+This is exact mass compensation. It does not fix the proper volume at
+every age.
+
+\clearpage\section{How to read a sign without a coordinate label}\label{sec:sign}
+Do the two signs of $\alpha$ merely name two descriptions of the same
+ball? Since $\rho>0$, the future unit dust velocity is the unique future
+unit timelike eigenvector of the Ricci endomorphism. Its proper age from
+the past endpoint of the dust trajectory is $t$. Both the slicing and
+the expansion $\Theta=\nabla_\mu u_{\rm d}^\mu$ are therefore intrinsic
+in the complete history $0<t<\infty$.
+
+At a regular centre $\Theta=3\dot A/A$ and $\rho=3m/(4\pi A^3)$.
+The measured scalar there satisfies
+\[
+ (\Theta/3)^2-\frac{8\pi\rho}{3}-\frac{\Lambda}{3}
+ =\frac{K s_\alpha(0)}{A^2}
+ =-\frac{10\alpha}{b^2 A^2}.
+\]
+Thus the signs are distinguished at every finite age. In fact at fixed
+age the density alone is larger than the exterior value for $\alpha>0$
+and smaller for $\alpha<0$, since $\partial_s\log A>0$.
+
+Even the position of a centre can be recognised geometrically. For the
+angular orthonormal two-plane the sectional curvature is
+$(1-g^{-1}(\mathrm dR,\mathrm dR))/R^2=2M/R^3+H^2$.
+Subtracting its Ricci part gives the Weyl component
+\[
+ C_{\widehat\theta\widehat\varphi\widehat\theta\widehat\varphi}
+ =2\left(\frac M{R^3}-\frac{4\pi\rho}{3}\right)
+ =\frac{2m}{A^3}\frac{rs' q_s}{1+rs'q_s}.
+\]
+Spherical symmetry leaves only this independent Weyl component.
+Indeed the electric part has two equal angular eigenvalues and zero
+trace, and reflection in a radial plane kills the magnetic part.
+For each nonzero amplitude $s_\alpha$ is nonconstant and real analytic
+on $0\le r<b/2$. Its derivative has isolated zeros there.
+On each age slice the closure of the nonzero Weyl locus is precisely the
+closed ball $r\le b/2$. The centre is the only isolated Weyl zero in its
+interior, since every other zero there belongs to a two-sphere.
+The label can thus be recovered from the geometry. Locating every centre
+in a whole universe would of course require global access.
+
+\clearpage\section{A finite distance in an infinite future}\label{sec:speed}
+Insert any locally finite collection of disjoint balls of radius $b$ in
+the flat comoving coordinates of the exterior, or make a periodic
+arrangement and pass to its torus. Each profile may be chosen separately.
+The collar gives a smooth solution. In the common coordinates write
+$g=-\mathrm dt^2+h_t$ and let $I$ denote the Euclidean metric. The radial
+and tangential bounds give
+\[
+ h_t\ge\frac{e^{-2\sigma}a(t)^2}{4(1+Kb^2\sigma)}\,I .
+\]
+Consequently the comoving length of any future causal path, lifted if
+necessary, is at most
+\[
+ D=2e^\sigma\sqrt{1+Kb^2\sigma}\int_0^\infty\frac{\mathrm dt}{a(t)},
+ \qquad
+ \int_0^\infty\frac{\mathrm dt}{a(t)}
+ =\frac{\mathrm B(1/6,1/3)}{3\cdot 2^{1/3}H A_*}.
+\]
+Here $\mathrm B$ is Euler's beta function. Substituting $x=a/A_*$ gives
+the integral of $(2x+x^4)^{-1/2}/(HA_*)$, followed by $x^3/2$ as the
+integration variable. This bound allows any number of passages through
+balls. It is an upper bound, with no assertion of optimality.
+
+Every inextendible causal curve meets each slice once. Indeed $t$ is a
+time function and a curve ending at finite positive $t$ would have a
+spatial limit by the speed estimate, hence an extension. The slices
+are therefore Cauchy surfaces.
+
+Future null and timelike geodesics are also complete. On compact positive
+time intervals their coordinate speed in $t$ is bounded. For affine
+parameter $\lambda$ and $p=\mathrm dt/\mathrm d\lambda>0$ the time equation is
+\[
+ \frac{\mathrm d\log p}{\mathrm dt}
+   =-\tfrac12(\partial_t h_t)
+      \left(\frac{\mathrm d\mathbf x}{\mathrm dt},
+            \frac{\mathrm d\mathbf x}{\mathrm dt}\right).
+\]
+It bounds $p$ above and away from zero on each such interval, so the
+geodesic equation continues there. Uniformly as $t\to\infty$,
+$\dot A/A=H\sqrt{v_s(x)}/x\to H$ and $\partial_t q_s=O(H/x^2)$ by the
+derivative formula above. Thus $\dot R'/R'\to H$ as well.
+Eventually $\partial_t h_t$ is positive, $p$ is nonincreasing and the
+remaining affine length is infinite.

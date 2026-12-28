@@ -1,0 +1,23 @@
+\bpage{Which larger groups work?}
+Why should the obstruction stop at three? The same marginal that defeats two groups of three also defeats two groups of six. There is a complete divisibility rule.
+
+\begin{corollary}[Admissible group sizes]\label{ch:class}
+Under the hypotheses of Theorem~\ref{ch:block}, a positive integer $m$ works for every such marginal if and only if $4$ divides $m$.
+\end{corollary}
+\begin{proof}
+Take the marginal with $P(i\tau)=0$ and $Q(i\tau)\ne0$. We obtained a continuous odd orthogonal matrix $O(\tau u)$ for unit vectors $u\in S^2$. A direction with its sign forgotten is a point $[u]$ of the real projective plane. Let $\lambda$ denote the real line bundle whose fibre there is $\mathbb R u$.
+
+Write $O_{ij}$ for the entries of the matrix. For each column $j$, form the tuple
+\[
+ \big(O_{1j}(\tau u)u,\ldots,O_{mj}(\tau u)u\big).
+\]
+Changing $u$ to $-u$ changes both signs in each product. The tuple is therefore a well-defined continuous section of the direct sum of $m$ copies of $\lambda$. Orthogonality gives a full frame, so this sum is trivial.
+
+Use the multiplicative rule for total Stiefel--Whitney classes \cite[Theorem~3.1 and Example~3.4]{chVB}. The tautological line has class $1+x$ by restriction from infinite real projective space, where $x$ restricts to the degree-one generator. The mod-two cohomology ring of the plane is $\mathbb F_2[x]/(x^3)$ \cite[Theorem~3.19]{chAT}. Triviality forces
+\[
+        1=(1+x)^m=1+mx+\binom m2 x^2 .
+\]
+Both coefficients after the constant are even. Writing $m=2j$ gives $\binom m2=j(2j-1)$, hence $j$ is even. Conversely use independent repetitions of the four-by-four construction, placing the first group of each repetition together and the second groups together.
+\end{proof}
+
+The obstruction comes from the sphere of imaginary spatial directions. The physical section itself has stayed fixed. The range requirement ties the frequencies together. A purification chosen independently at each real frequency has no reason to pass this test.

@@ -1,0 +1,87 @@
+\bpage{From the charge to all ten linear equations}\label{sec:lin}
+A test which rules out a proposed source need not construct a solution when it passes. In a vacuum with positive cosmological constant we can bridge precisely this gap. The problem is deliberately linear. Supply the fluctuating stress as a first-order external tensor and leave the background vacuum unchanged.
+
+Use the expanding flat slicing on an open time interval $J$,
+\[
+     g=-dt^2+a(t)^2 d\mathbf x^2,\qquad a(t)=a_0 e^{Ht},
+       \qquad \Lambda=3H^2,\quad H>0 ,
+\]
+with a cubic torus and $G=1$. Spatial units may absorb a constant conformal factor. Write $\mathcal E h$ for the variation of $G_{ab}+\Lambda g_{ab}$ at $g$ in the direction $h$. Here $G_{ab}$ denotes the Einstein tensor. Set $\rho=S_{00}$ and $j_i=-S_{0i}$ in proper time.
+
+\begin{theorem}[Forced linear gravity on the torus]\label{thm:gravity}
+For a smooth symmetric conserved source $S$ on this spacetime, $\mathcal E h=8\pi S$ admits a smooth periodic solution if and only if
+\[
+                    \int_{\mathbb T^3}j_i(t,\mathbf x)\,d^3x=0
+                    \quad (i=1,2,3).
+\]
+The same equivalence holds distributionally for conserved trace-free sources. On the space of conserved trace-free distributions with vanishing charges a continuous linear solution operator may be chosen. No initial condition for the metric is prescribed.
+\end{theorem}
+
+The charge with the background volume factor $a^3$ is conserved by the translation Killing equations. Thus the smooth test can be made on a single slice. No time translation of the expanding flat quotient has been assumed. The volume expansion will be essential for treating the spatially constant density.
+
+\bpage{Solving four constraints on a slice}
+\begin{proof}[Proof of Theorem~\ref{thm:gravity}, initial data]\renewcommand{\qedsymbol}{}
+Use extrinsic curvature $K=-\tfrac12\mathcal L_n\gamma$ for the future unit normal $n$. At a chosen slice let the spatial perturbation be $a^2q$ and write $Z^j{}_i=\delta(K^j{}_i-\delta^j_i\tr K)$. The background mixed curvature is $-H I$. The Hamiltonian and momentum constraints \cite{adm} linearise to
+\[
+ a^{-2}(\partial_i\partial_jq_{ij}-\Delta\tr q)+2H\tr Z=16\pi\rho,
+ \qquad \partial_j Z^j{}_i=8\pi j_i .
+\]
+All contractions displayed here use the Euclidean coordinates. Indeed $\delta((\tr K)^2-\tr(K^2))=-4H\delta\tr K=2H\tr Z$. The connection variations cancel in the divergence of a scalar multiple of the identity. There is no background matter variation of the unit normal. Integration gives necessity, also as a distribution.
+
+At frequency $\mathbf k\ne0$ write $e=\mathbf k/|\mathbf k|$, $\beta=e\cdot\widehat j$ and $w=\widehat j-\beta e$. Choose
+\[
+ \widehat Z=\frac{8\pi}{i|\mathbf k|}
+ \left(e\otimes w+w\otimes e+\frac\beta2(3e\otimes e-I)\right),
+ \qquad
+ \widehat q=\frac{8\pi a^2\widehat\rho}{|\mathbf k|^2} I .
+\]
+The first tensor has zero trace, its contraction with $i\mathbf k$ is $8\pi\widehat j$, and the second gives the required curvature. At zero take $\widehat q=0$ and $\widehat Z=8\pi\widehat\rho I/(3H)$. These prescriptions respect reality. They act continuously on smooth data on each fixed torus and vary smoothly with the slice.
+
+Choose $h_{0\mu}=0$ initially. Then $\dot q=-2Z+(\tr Z)I$. This follows from $K^j{}_i=-H\delta^j_i-\dot q^j{}_i/2$ to first order on this slice. We still have four free normal derivatives.
+\end{proof}
+
+\bpage{Propagation and the role of the gauge}
+\begin{proof}[Evolution of smooth data]\renewcommand{\qedsymbol}{}
+Put $\bar h=h-\tfrac12 g\tr_g h$, $C_b=\nabla^a\bar h_{ab}$ and
+\[
+       D(C)_{ab}=\nabla_{(a} C_{b)}-\tfrac12g_{ab}\nabla^c C_c.
+\]
+Choose $\partial_t h_{0\mu}$ so $C=0$ initially. The coefficients of the free derivatives in $C_0,C_i$ are $-1/2,-1$ respectively. Solve the reduced system
+\[
+                \mathcal E h-D(C)=8\pi S.
+\]
+The second derivative part is $-\tfrac12\Box\bar h$ by variation of the Ricci tensor. Commuting derivatives adds only curvature terms, as in \cite[Theorem~2.5]{fh}. Trace reversal is invertible. This is a normally hyperbolic system with smooth coefficients.
+
+For clarity, on compact time intervals the spatial Fourier equations after normalisation take the form
+\[
+ \ddot y+a^{-2}|\mathbf k|^2 y
+      =A(t)\dot y+B(t,\mathbf k)y+f,\qquad \|B\|\le C(1+|\mathbf k|).
+\]
+The derivative of $|\dot y|^2+(1+a^{-2}|\mathbf k|^2)|y|^2$ is bounded in modulus by a constant times this energy plus $|f|^2$. The principal terms cancel. Integration in either direction gives smooth solutions by rapid Fourier decay. Additional time derivatives cost only polynomial factors by the equations. These bounds apply on every compact interval.
+
+By the constraints $D(C)_{0\mu}=0$ initially. With $C=0$ this says $\dot C_\mu=0$ since the tangential derivatives vanish. The linearised Bianchi identity at a vacuum solution and conservation give $\nabla^aD(C)_{ab}=0$. Its principal part is $\Box C_b/2$, with only a Ricci term remaining after commutation. Uniqueness gives $C=0$ throughout.
+\end{proof}
+
+\bpage{A source with no value at an instant}
+\begin{proof}[Distributional conclusion]
+A stress fluctuation defined by spacetime smearing need have no restriction to a chosen time. Average the \emph{solutions} from smooth data over the initial time $s$ with weight $\chi\in C_c^\infty(J)$ of integral one. Let $U(t,s)$ propagate the homogeneous first-order wave system, $L_s$ give the full initial data chosen above and $F_s$ insert the forcing. Put $\alpha(u)=\int_{s\le u}\chi(s)\,ds$. The averaged data vector at $t$ is
+\begin{align*}
+ &\int U(t,s)L_s S(s)\chi(s)\,ds\\
+ &+\int_{u<t}U(t,u)F_uS(u)\alpha(u)\,du
+   -\int_{u>t}U(t,u)F_uS(u)(1-\alpha(u))\,du .
+\end{align*}
+This formula is linear and continuous on distributions by transposition. Indeed after pairing with a compact smooth test in $t,\mathbf x$, integrate first in $t$. The first term gives a smooth test in $s$ by the evolution bounds and the spatial multiplier estimates. For the other terms differentiating the moving integration endpoint contributes smooth boundary values. Derivatives in the initial time of $U$ cost polynomial factors by $\partial_s U(t,s)=-U(t,s)A_{\rm sys}(s)$ for the first-order generator. The resulting tests are supported inside the compact time hull of the original test and $\operatorname{supp}\chi$. The same bounds control bounded sets of tests.
+
+In conformal coordinates, $g=a^2\eta$, smooth the covariant tensor $a^2S_{\mu\nu}$ by spacetime convolution with periodic spatial variables. It is flat conserved and trace-free, since $\nabla_\mu S^\mu{}_\nu=a^{-4}\partial_\mu(a^4 S^\mu{}_\nu)$ for trace-free symmetric tensors. The zero momentum condition is preserved. Undo the scaling. This supplies smooth approximants on every interior interval containing the required hull. Passing to the distributional limit in the equations proves the assertion.
+\end{proof}
+
+\bpage{What the linear solution preserves}
+Take the open interior of an interval of the flat expanding slicing with conformal duration $U$ as in the field problem. The rescaled flat improved stress of the free fields is conserved and traceless. Under the conformal change its covariant fluctuating part acquires the factor $a^{-2}$ up to constant units. Local curvature contributions to the mean disappear upon centring \cite[eq.~(2.9)]{noise}. On the flat section the spatial integral of the improvement is a spatial derivative for the momentum components. This is exactly the charge already tested. A proper-time covariant momentum component has one additional inverse scale factor.
+
+One admissible external model is a real centred Gaussian distribution with covariance the symmetrised connected stress two-point function. Positivity on real tests follows by squaring the smeared self-adjoint fluctuation. For the regular free states this is a continuous distribution on test pairs. The two contractions in a connected product have the same frequency orientation and the Hadamard wavefront condition permits their product \cite[Theorems~7 and~9]{chKM}. A continuous positive covariance gives a Gaussian generalised field. Concretely on each compact chart use smooth cutoffs and Fourier tests. The joint Gaussian coefficients have at most polynomial second-moment growth by distributional continuity. A larger polynomial bounds them almost surely by summing the tail probabilities. A countable exhaustion gives compatible distributions by equality on a countable dense family of tests.
+
+Zero variance of a linear identity gives that identity almost surely, again by a countable dense family. Thus the stated conservation and trace conditions hold and Theorems~\ref{ch:test} and~\ref{thm:gravity} decide solvability for this model. A nonzero charge variance rules out an almost sure solution. The construction uses only the second moments of the stress and supplies no identification of its higher quantum correlations with Gaussian moments.
+
+\feature{There is a cost to the sufficiency argument. The inverse spatial derivatives use the entire torus. Agreement of source laws in one past therefore does not imply agreement of the resulting full metric laws there.}
+
+The following construction takes up that different demand with a different source. No passage from first order to finite amplitude is implicit in it.

@@ -1,0 +1,13 @@
+charge | 640 tests of 8 fields at 128 vectors, including zero
+charge | independent Wick contractions and trace identities agree to 2e-12
+charge | 127 scalar energy splits and 127 field rotations
+Dust model, H=A_*=K=m=1
+Conformal distance by quadrature and beta function: 2.225825349
+10 signed profiles confirmed on 12001 radial samples each.
+Rest mass ratios within 2e-12 of 1 for every profile.
+320 shell derivative and speed comparisons, relative derivative errors < 1e-7.
+54 endpoint cases, including both critical equalities, checked on 101 scales.
+500 Fourier constraint tests, including the homogeneous density equation
+Dimension 2 | all 16 words once per offset, 4 offsets
+Dimension 3 | all 256 words once per offset, 8 offsets
+225 additional inversions, window sides 3 to 5

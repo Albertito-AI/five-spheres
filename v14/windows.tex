@@ -1,0 +1,76 @@
+\bpage{What can one lifetime contain?}\label{sec:window}
+Leave the field model aside. Use the exact dust solutions just constructed. Fix $h>2b$ and place a ball at each point of $h\mathbb Z^3$. Give it one of the amplitudes $+\alpha_0,-\alpha_0$ of section~\ref{sec:mass}. There is genuine information in the arrangement. Each bit can be read by a curvature and expansion measurement at its centre. No coordinate labels are etched into the dust.
+
+Consider any future-directed causal observer through a specified event $p$ at time $t_0$, with spatial coordinate $x_0$. The observer may follow a rule based on earlier measurements. Include the pasts of all its events, even those before $p$. Along a lift, the path stays within $D$ of $x_0$. Any signal to it, including a signal relayed through arbitrarily many stations, also travels at most $D$. Thus the entire accessible region lies inside the open coordinate ball of radius $2D$ about $x_0$. For an event before $p$ its past is already in the past of $p$. The generous factor two makes the bound independent of the future choice of trajectory.
+
+Choose an integer $w$ with
+\[
+                         wh>4D+2b+2h .
+\]
+At a spatial anchor write $x_0=h n+y$ with $y\in[-h/2,h/2)^3$. The $w$ contiguous lattice sites per coordinate centred as nearly as possible at $n$ include every ball which could meet that cylinder. Indeed any omitted site has at least one coordinate separation at least $(w-1)h/2>2D+b$. Use one fixed rule to resolve ties.
+
+If each period is at least $wh$, the cylinder lifts injectively. Matching these $w^3$ bits and the offset $y$ identifies the metrics and dust throughout it. Moreover this identifies the full pasts in question. Every causal path reaching the observer stays inside by the very same bound in either spacetime. A hypothetical shortcut through the unmatched exterior would contradict that bound.
+
+\bpage{A compact universe with the same local frequencies}\label{sec:torus}
+\begin{theorem}[Two deterministic solutions]\label{thm:pair}
+There are two fixed smooth, globally hyperbolic solutions on $0<t<\infty$ with the same $\Lambda>0$, positive irrotational dust, a simultaneous bang and future causal completeness. One has compact rectangular torus slices, the other has slices diffeomorphic to $\mathbb R^3$ and admits no nonidentity spatial translation of the marked lattice preserving the pattern. They have the following properties.
+\begin{enumerate}
+\item For every observer in either solution there is a counterpart in the other with isometric lifetime past, preserving the time orientation, metric and dust. For each anchor one may match all trajectories through that anchor at once.
+\item At any fixed age, averaging the anchor over the compact section or taking increasing centred coordinate cubes on the infinite section gives the same limiting law of rooted observations. This holds under coordinate volume, proper volume or rest mass, each normalised separately.
+\item One may take the three periods to be $wh\,2^{m_i}$, where $\sum m_i=w^3$ and the nonnegative integers $m_i$ differ by at most one.
+\end{enumerate}
+\end{theorem}
+
+For the frequency statement we compare the full local chart data and hence every bounded measurable rule on that data which is the same in the two spaces, without absolute cell addresses. A rule may use independent randomisation. This formulation avoids any choice of a measurable space of isometry classes. The agreement is stronger than matching a finite collection of distance or redshift measurements.
+
+The classical question of matching pasts has a substantial history \cite{man}. The finite combinatorial problem is related to higher-dimensional de Bruijn arrays \cite{isaak}. We allow each word to occur more than once, provided its frequency is exact. This concession permits a short construction with nearly equal side lengths.
+
+\bpage{A carry in the arithmetic of a universe}
+\begin{proof}[Proof of Theorem~\ref{thm:pair}, periodic side]\renewcommand{\qedsymbol}{}
+Partition the lattice into blocks of side $w$. Write a site uniquely as $w q+r$, $0\le r_i<w$. Assign the $w^3$ residues bijectively to pairs
+\[
+                 (i,j),\qquad 1\le i\le3,\quad 0\le j<m_i .
+\]
+At the site of residue assigned to $(i,j)$ use bit $j$ of $q_i$ modulo $2^{m_i}$, numbering from the least significant bit. This array descends to the proposed torus.
+
+Start a window at $w q+s$ for fixed residue $s$. Every residue $r$ occurs once in the window. The value it supplies is bit $j$ of
+\[
+                    q_i+\mathbf1_{\{r_i<s_i\}}\pmod {2^{m_i}} .
+\]
+Even if different residues use different increments, these bits recover $q$. For a given axis, read the bits in order from the least significant. The carry into position $j$ is determined by the increment and the already recovered lower bits of $q_i$. Subtraction modulo two recovers the required bit. This also deals with wrap-around.
+
+For fixed $s$ the window map is consequently a bijection between $2^{w^3}$ choices of $q$ and all binary windows. Each window occurs $w^3$ times among all starts. Translation to the anchoring convention of section~\ref{sec:window} just permutes the starts.
+\end{proof}
+
+An array containing every such word must have at least $2^{w^3}$ sites in any finite period cell, by counting starts. Here the volume in sites is $w^3 2^{w^3}$, so the excess in its base-two logarithm is $3\log_2 w$. This is a bound for the imposed catalogue. It is no estimate of the smallest possible physical universe. A causal observer need not have access to all the corners of our window.
+
+\bpage{A single infinite solution, fixed once and for all}
+\begin{proof}[Conclusion of the proof]
+On the infinite lattice there exists a colouring in which \emph{every} finite rectangular binary word has its fair frequency in growing cubes. To see this, initially colour independently with fair bits. For a fixed word divide starts by residue modulo its three side lengths. Within each class the blocks are disjoint. In a cube of side $2N+1$ the variance of the average in each class is $O(N^{-3})$. Chebyshev's inequality and summability give convergence almost surely, first at rational tolerances and then exactly. Intersect the countably many events and choose one realisation. We now dispense with the probability space.
+
+No nonzero integer translation can preserve this colouring. Some finite word puts opposite bits at that displacement and has positive frequency. Since the centres are intrinsic, a translation of the exterior lattice would have to preserve their marks. In particular the infinite pattern is not the periodic lift of the compact pattern. The spatial topologies alone already exclude a global isometry preserving dust age.
+
+All the $w$-windows occur on both sides. Match anchor offsets at equal ages and apply the cylinder argument. For the frequency statement take a bounded function of the rooted data. In each anchor cell integrate it against $dy$ or against $dy$ times the proper volume density or the proper rest mass density at the chosen age. The resulting number depends only on the window. The same holds for the integral of one, and the weights are bounded and positive at every fixed age. The frequencies on the two sides therefore give identical ratios. Boundary cells contribute a vanishing fraction in growing cubes. This proves the theorem.
+\end{proof}
+
+The matching is allowed to depend on the anchor. One cannot ask for a single simultaneous map of all comoving worldlines preserving their entire spatial incidence. Such a map would have to reconcile the different global patterns. Nor does changing to rest mass amount to the same selection procedure as choosing a coordinate uniformly. Each procedure separately gives equality across the two solutions.
+
+\bpage{Where the comparison fails}\label{sec:failure}
+Compare two labs separated by one period in the first direction on the lifted lattice. Bring their readings together by an external mathematical comparison. On the compact section these would refer to the same centre. On the infinite section their signs disagree at exactly half of the starts in the frequency limit, by counting the words containing the two sites. Thus single-laboratory equality is consistent with a discrepancy of at least $1/2$ in the variation distance of this specified two-site statistic. The comparison deliberately uses the covering coordinates and a separation too large for the data to meet in one past. It tests the order of the quantifiers. No such communication is assumed.
+
+\fig{windows.pdf}{A two-dimensional analogue of the counting construction for a square of side two. The same four bits can be read across a block boundary using the lower-bit carries. The highlighted translated square need not be a whole block.}
+
+\lead{What if the horizon is removed?}
+The positive cosmological constant entered the proof through finite conformal length. On the same lattice, suppose instead there is a uniform \emph{upper} spatial bound $h_t\le C^2 a(t)^2 I$ and $\int_{t_0}^\infty dt/a(t)=\infty$. Then any two fixed comoving stations can send data to a third, by following straight segments at coordinate speed below $1/(Ca)$. In particular an observer at a fixed station can eventually collect the marks of any specified finite region. A periodic pattern and a realisation containing all words can then be separated given the marked grid and its proposed periods. This argument concerns a different causal bound. It does not continue the ball solutions through $\Lambda=0$.
+
+\bpage{A second construction without a lattice}\label{sec:random}
+Some objections concern the regular placement of the centres. We can remove the grid at the price of comparing probability laws. Start on each section with a homogeneous Poisson process of intensity $\lambda>0$ in coordinate volume, marking each point independently with a fair sign. Keep only points with no other point within $2b$. Put the corresponding balls there. This local exclusion produces a locally finite collection almost surely. All of the differential estimates remain deterministic.
+
+\begin{proposition}[Equality in law at a prescribed anchor]\label{thm:random}
+If the shortest torus period exceeds $4D+6b$, the law of all data in the lifetime cylinder of a fixed anchor is the same as in the infinite model. The law in the infinite space is invariant under Euclidean motions, and cylinder data at anchors more than $4D+6b$ apart there are independent.
+\end{proposition}
+\begin{proof}
+Only retained points within $2D+b$ can affect the cylinder. The decision to retain them uses the original marked process only within $2D+3b$. This larger ball embeds by the period bound. Every neighbour within the exclusion distance of a candidate has a lift in that ball, so no extra check of a distant image is needed. The restrictions of the Poisson processes have the same law since volumes of measurable subsets agree, with independent counts on disjoint subsets. Use identical points and marks there. For distant anchors in the infinite model the two determining balls are disjoint. Invariance follows from the distance rule and radial profiles.
+\end{proof}
+
+The compact model can be empty of balls with positive probability. Its unbounded counterpart almost surely is not. Conditioning only one model on a global count would in general spoil the argument. This version supplies a common local law, whereas the preceding theorem exhibited a fixed pair. The distinction matters whenever an observer's location has itself been selected by a global rule.

@@ -1,0 +1,203 @@
+\bpage{What the total momentum tests}
+A prescription for the energy of a field leaves two decisions to be made. One must still apportion that energy between the two Cauchy data and choose their correlation. Even a prescription for both variances can leave freedom to correlate one species with another. The integrated equation is sensitive to these choices.
+
+Take $N$ real, free, massless conformal scalars in the units of the previous paper. Use real canonical field and momentum coordinates with commutator matrix $i\Omega$, where $\Omega$ has blocks $0,I,-I,0$ in row order. Each species has its own canonical pair. A centred translation invariant Gaussian law is specified by the spatial Fourier multiplier $V(\mathbf k)$ of its symmetrised Cauchy covariance. Write $r=|\mathbf k|$. Assume
+\[
+ V=V^*,\qquad V(-\mathbf k)=\overline{V(\mathbf k)},\qquad V\pm i\Omega/2\ge0.
+\]
+Both signs follow from one by reality. The matrix is positive definite, since a null vector of $V$ would be null for both positive forms and hence for $\Omega$. Its inverse Fourier entries have support in $[-1,1]^3$. At large $r$ the differences from $\operatorname{diag}(I/(2r),rI/2)$ decrease faster than any power. We shall call these data regular. No inversion symmetry is imposed on cross correlations.
+
+\begin{theorem}[The summed current]\label{ch:test}
+On sampling at $\mathbf k\in(2\pi/\ell)\mathbb Z^3$ with $\ell>2$, the three integrated momenta have zero variance simultaneously if and only if
+\begin{equation}\label{ch:pure}
+                      V(\mathbf k)\Omega V(\mathbf k)=\Omega/4
+       \quad\text{on the entire real frequency space.}
+\end{equation}
+This condition gives pure Gaussian states on the cover and on the torus.
+\end{theorem}
+
+For the even scalar marginals used below each mean momentum is zero. The theorem itself concerns variances. The matrix condition is familiar in finite Gaussian systems. The point is that an integrated test on one periodic section forces an identity also between the sampled frequencies.
+
+\bpage{Why the missing frequencies are determined}
+\begin{proof}\renewcommand{\qedsymbol}{}
+Define
+\[
+ H=iV^{1/2}\Omega V^{1/2},\qquad
+ d(\mathbf k)=\tfrac12\operatorname{tr}(H^2)-N/4.
+\]
+Conjugating the two inequalities by $V^{-1/2}$ gives $I\pm H^{-1}/2\ge0$. Thus the $2N$ eigenvalues of the Hermitian $H$ have modulus at least $1/2$. Hence $d\ge0$ with equality precisely when $H^2=I/4$, equivalent to \eqref{ch:pure}.
+
+For each unordered pair $\{\mathbf k,-\mathbf k\}$ away from zero, use the orthonormal real cosine and sine coordinates. Stack their canonical vectors as $R=(R_c,R_s)$ and put
+\[
+ \Omega'=\operatorname{diag}(\Omega,\Omega),\quad
+ J=\begin{pmatrix}0&I\\-I&0\end{pmatrix},\quad G=J\Omega'.
+\]
+Their real covariance $W$ is the real representation of $V(\mathbf k)$ up to the choice of sign for sine. Indeed the two complex travelling components are conjugates and translation acts by plane rotations. Thus $WJ=JW$ and traces of real representations are twice the real parts of the complex traces.
+
+The contribution to the $j$th momentum is $k_j R^t G R/2$ up to an overall sign, by integrating the product of the time and space derivatives. The improvement integrates to zero. For $R^tGR/2$ the two connected Gaussian contractions with $W+i\Omega'/2$ give
+\[
+ \tfrac12\operatorname{tr}(GWGW)+\tfrac18\operatorname{tr}(G\Omega'G\Omega')
+ =-\tfrac12\operatorname{tr}((\Omega'W)^2)-N/2=2d(\mathbf k).
+\]
+The second sign matters. Subtracting the mean alone would leave an erroneous vacuum contribution in a calculation using commuting Gaussian amplitudes.
+
+Distinct unordered pairs have no connected terms by homogeneity. The constant pair has no spatial derivative. A symmetric cutoff may be removed in mean square since $d$ decreases rapidly. For the even scalar marginals below the mean momenta vanish. More generally when $H^2=I/4$, $H$ has the inertia of $i\Omega$ by congruence, so $\tr H=0$. The mean $\tr(GW)/2$, up to the sine convention, is proportional to this trace and vanishes too.
+\end{proof}
+
+\bpage{From the sampled law to a pure state}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{ch:test}]
+For the total charges $\mathcal P_i$ this gives
+\[
+ \ell^{-3}\operatorname{Cov}(\mathcal P_i,\mathcal P_j)
+ =\ell^{-3}\sum_{\mathbf k} k_i k_j d(\mathbf k)
+ =\int k_i k_j d(\mathbf k)\,\frac{\mathrm d^3\mathbf k}{(2\pi)^3}.
+\]
+Indeed $\operatorname{tr}(H^2)=-\operatorname{tr}(\Omega V\Omega V)$ is polynomial in the entries. The inverse transform of the integrand without its measure is smooth, supported in $[-2,2]^3$. Periodise and evaluate at the origin. Only the central copy contributes. Summing over $i=j$ and using positivity and continuity forces $d=0$ everywhere, including zero. The converse follows immediately.
+
+For completeness write $V$ also for the real convolution operator on test columns. The bound from uncertainty is
+\[
+ |\langle f,\Omega g\rangle|^2\le
+      4\langle f,Vf\rangle\langle g,Vg\rangle.
+\]
+Under \eqref{ch:pure}, $g=\Omega Vf$ gives equality for each nonzero $f$. This is an allowed smooth compact test because the convolution kernel is compactly supported. The Gaussian purity criterion \cite[Theorem~2(d), (34)]{chKM} therefore applies on either space, with the symplectic form of the direct sum.
+\end{proof}
+
+Here and below the cover and the periodised joint state agree inside every stipulated past. On the initial ball each separation has length less than $\ell-1$. A nonzero period shift takes a coordinate beyond the support cube. Wave propagation and Gaussian contraction give agreement for all the species together. The high frequency condition gives smooth differences from the cover vacuum locally after propagation, hence the Hadamard singularity. At the origin the vacuum singularity $1/r$ is locally integrable in three dimensions. The sampled constant mode instead has a finite prescribed positive canonical covariance, with no division by its frequency.
+
+\bpage{A factor with two prescribed parities}
+We need a real version of classical spectral factorisation. Compare Krein's theorem as given in \cite[Lemma~5]{chL}. We include the argument to keep control of support and parity simultaneously. The Fourier phase is $e^{-izt}$.
+
+\begin{lemma}\label{ch:factor}
+Let $g$ be continuous, even, nonnegative and rapidly decreasing on the real line, with inverse Fourier support in $[-2,2]$. Then
+\[
+                   g=A^2+C^2
+\]
+where $A$ is even and $C$ odd, both real on the real axis, rapidly decreasing there and entire with inverse support in $[-1,1]$. We can require $A(0)\ge0$.
+\end{lemma}
+\begin{proof}
+Periodise $g$ with period $2\pi n$. The sums converge locally uniformly to $g$ as $n\to\infty$ and are uniformly bounded. Their Fourier coefficients vanish for $|j|>2n$ by integration over one period and unfolding. Each sum is a nonnegative trigonometric polynomial $|p_n(e^{ix/n})|^2$ with $p_n$ of degree at most $2n$ and real coefficients. To see this last assertion, multiply the Laurent polynomial of actual degree $h$ by $z^h$. Its nonzero roots occur in reciprocal and conjugate pairs. Take the outer roots and half the multiplicities of all circle roots, which are even by nonnegativity. This selection is closed under conjugation. The resulting real polynomial times its reciprocal Laurent polynomial agrees up to a positive constant, absorbed in the scale. Constants and zero cause no difficulty.
+
+Centre by setting $F_n(z)=e^{-iz}p_n(e^{iz/n})$. The maximum principle inside the unit circle for $p_n$ and its degree-$2n$ reversal yields $|F_n(z)|\le M e^{|\operatorname{Im}z|}$ with fixed $M$. A subsequence converges locally uniformly to an entire $F$. On the real line $F(-x)=\overline{F(x)}$ and $|F(x)|^2=g(x)$. The real-axis bound gives distributional convergence, so the inverse support remains in $[-1,1]$. Take the even and odd parts of $F$, dividing the latter by $i$, and choose the overall sign.
+\end{proof}
+
+\bpage{A pure field at a prescribed energy spectrum}
+Write $f(r)=P(r)+r^2Q(r)$ for the sum of the momentum and gradient spectra. In these units the vacuum gives $r$. We first ask to preserve $f$ at every frequency. This requirement is stronger than fixing its integral and weaker than fixing the original state.
+
+\begin{theorem}[A change of canonical data]\label{ch:scalar}
+For every regular radial scalar covariance of range at most one there is another of the same range bound, with the same $f$, satisfying \eqref{ch:pure}. Consequently the infimum of the energy per field in this pure radial class is $\pi^2/30$, unattained, using \cite[Theorems~7 and~9]{chX}.
+\end{theorem}
+\begin{proof}\renewcommand{\qedsymbol}{}
+Restrict to a line. The inverse one-dimensional transforms of the entries are supported in $[-1,1]$ by projection. The uncertainty inequality gives $f(x)\ge |x|$. Apply Lemma~\ref{ch:factor} to
+\[
+                 g(x)=f(x)^2-x^2.
+\]
+It is rapidly decreasing by the vacuum asymptotics, and its inverse support follows by convolution. Since $f(0)>0$, we have $A(0)=f(0)$. Set
+\[
+ \widetilde P=\frac{f+A}{2},\qquad
+ \widetilde Q=\frac{f-A}{2x^2},\qquad
+ \widetilde B=\frac{C}{2x}.
+\]
+Both divisions are removable by parity. For $x\ne0$, $|A|< f$, and
+\[
+    \widetilde P\widetilde Q-\widetilde B^2
+      =\frac{f^2-A^2-C^2}{4x^2}=\frac14.
+\]
+Continuity gives the same identity at zero, with $\widetilde P(0)>0$ and therefore $\widetilde Q(0)>0$. The entries have the required high frequency asymptotics. In particular $\widetilde B$ is a smooth correction in position space.
+\end{proof}
+
+\bpage{Range, energy and the second field}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{ch:scalar}]
+Division by $x$ or $x^2$ above does not increase inverse support. The inverse distribution before division has respectively vanishing mass or vanishing mass and first moment. Its first or second primitive from the left thus vanishes to the right of the support as well. With the appropriate constant Fourier factors this gives the entire quotients by continuity.
+
+For an even transform $u$ with compact inverse $h$ on $[-1,1]$ the radial lift is $u(|\mathbf k|)=\langle h(t),\cos(t|\mathbf k|)\rangle$. The inverse spatial kernel of the cosine is supported in the ball of radius $|t|$ by finite propagation. Pairing first with any spatial test supported outside the closed unit ball proves the range assertion, including endpoint distributions. Thus all three entries lift. Their common excess spectrum $(f-r)/2$ preserves the energy and every frequency moment. The earlier radial bounds transfer both ways, since setting the mixed entry to zero is also admissible and leaves $f$ unchanged.
+\end{proof}
+
+One can start without any extremal input. Let $w$ be a normalised square of the Fourier transform of a nonzero real even smooth bump supported in $[-1/2,1/2]$. The function $f=|\cdot|*w$ is even, majorises $|x|$ and has rapidly decreasing excess by the zero first moment and rapid tails of $w$. Its inverse support follows from $f''=2w$. The proof just given applies directly.
+
+Take two independent copies of the new covariance with respective mixed entries $\widetilde B$ and $-\widetilde B$. Rotate their species coordinates and momenta by the same orthogonal sum and difference matrix, normalised by $1/\sqrt2$. Each resulting field has entries $\widetilde Q,\widetilde P,0$. The cross field--momentum entry is $\widetilde B$. Their summed charge vanishes in mean square although each separate charge has strictly positive variance by the one-field obstruction.
+
+Existence of pure matched states is prior work \cite[Theorem~3.1]{chV}. The question here concerns control of the whole energy spectrum. The larger class with cubic support has strictly smaller energy infimum \cite[Theorem~14]{chXI}. No factorisation in three independent variables was used.
+
+\bpage{When even the marginal must be kept}
+Suppose now that the marginal at the outset is fixed, with entries $Q,P,0$. A common construction at a single frequency pairs a mixed Gaussian system with a reference of equal size \cite[(50)]{chG}. The square root in the usual construction need not have compact inverse support. How many copies permit the correlations to have the required range?
+
+Use two groups of $m$ species each. Within each group require exactly the product of $m$ copies of the specified original marginal. Correlations between the two groups are free, subject to the joint regularity and range hypotheses of Theorem~\ref{ch:test}. Each field has the original energy. The total energy is $2m$ times that value.
+
+\begin{theorem}[Least universal size of the two groups]\label{ch:block}
+For every regular radial marginal of range at most one with zero mixed entry, $m=4$ suffices for zero total momentum in mean square. The joint kernels can have range at most one. No smaller positive $m$ suffices in general, even allowing joint support in the unit cube and arbitrary anisotropic cross correlations. The obstruction occurs arbitrarily close to the radial energy infimum.
+\end{theorem}
+
+\begin{proof}[Construction]\renewcommand{\qedsymbol}{}
+Factor $D(r)=Q(r)P(r)-1/4=A(r)^2+C(r)^2$ by Lemma~\ref{ch:factor}. For
+\[
+ Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\qquad
+ X=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+\]
+put $J_1=Z\otimes I_2$, $J_2=X\otimes Z$ and $J_3=X\otimes X$. These real symmetric involutions anticommute in pairs. Thus
+\[
+ T(\mathbf k)=A(r) I_4+i\frac{C(r)}{r}\sum_{j=1}^3 k_j J_j,
+ \qquad TT^*=T^*T=D I_4.
+\]
+The apparent division at zero was dealt with above. The multipliers $k_j$ only differentiate the spatial kernels. In particular $T(-\mathbf k)=\overline{T(\mathbf k)}$ and every entry has the required range.
+\end{proof}
+
+\bpage{The correlations between the groups}
+\begin{proof}[Construction, continued]
+Order all eight field coordinates before all eight momenta. Put
+\[
+ B_* = \begin{pmatrix}0&T\\T^*&0\end{pmatrix},\qquad
+ V=\begin{pmatrix}QI_8&B_*\\B_*&PI_8\end{pmatrix}.
+\]
+The diagonal group restrictions are exactly the requested products. Since $B_*$ is Hermitian with square $D I_8$, the Schur complement of $QI_8$ in $V$ is $I_8/(4Q)$. In $V\pm i\Omega/2$ it is zero. This verifies both positivity conditions and direct multiplication gives \eqref{ch:pure}. The rapid fall of $D$ gives the corresponding fall of $T$, so the cross correlations introduce no singularity. Theorem~\ref{ch:test} now applies.
+\end{proof}
+
+The construction respects reality while permitting a preferred orientation in correlations between differently labelled species. Demanding that each labelled cross entry itself be radial would remove precisely this freedom. Nor have we simply repeated one random field under different names. Any group viewed on its own is a collection of independent canonical fields.
+
+\begin{proof}[The obstruction, first step]\renewcommand{\qedsymbol}{}
+For the lower bound suppose that for some $\tau>0$ the one-dimensional entire continuations satisfy
+\[
+                       P(i\tau)=0,\qquad Q(i\tau)\ne0 .
+\]
+The imaginary arguments refer to analytic continuations. The associated numbers have no interpretation as physical variances. We will construct such marginals. Order the coordinates by group and put
+\[
+ S=\begin{pmatrix}0&I_m\\-I_m&0\end{pmatrix},\;
+ M=\begin{pmatrix}QI_m&0\\0&PI_m\end{pmatrix},\;
+ V(\mathbf k)=\begin{pmatrix}
+ M&L(\mathbf k)\\L(-\mathbf k)^t&M
+ \end{pmatrix},\; L=\begin{pmatrix}U&Y\\Z'&W\end{pmatrix}.
+\]
+The transpose at the opposite argument gives the analytic continuation of the lower block. Replacing it by conjugation at the same complex argument would invalidate the proof.
+\end{proof}
+
+\bpage{A sphere of imaginary frequencies}
+\begin{proof}[The obstruction, second step]\renewcommand{\qedsymbol}{}
+If the total charge vanishes, \eqref{ch:pure} gives
+\[
+ MSL+LSM=0,\qquad MSM+L(\mathbf k)S L(-\mathbf k)^t=S/4 .
+\]
+These equations continue along every complex line through zero in a real direction, because all inverse kernels are compact. At $\mathbf k=i\eta$ with $|\eta|=\tau$, the diagonal blocks use the same radial values on the whole sphere. The first equation yields $Z'=Y$ and $W=0$. The upper right block of the second gives
+\[
+                       Y(i\eta)Y(-i\eta)^t=-I_m/4.
+\]
+Each entry of $Y(i\eta)$ is real, being the transform of a real compact distribution evaluated against a real exponential.
+
+Thus $F(\eta)=2Y(i\eta)$ is real invertible with $F(-\eta)=-F(\eta)^{-t}$. Its orthogonal polar factor $O=F(F^t F)^{-1/2}$ is continuous and odd. Indeed if $F=OH$ with $H$ positive, $F^{-t}=OH^{-1}$. For odd $m$, the determinant would have opposite signs at antipodes of a connected sphere. For $m=2$, the first column would be an odd continuous map of the two-sphere to the unit circle. Such a map has a continuous real angle $\theta$ since the sphere is simply connected. The difference $\theta(-\eta)-\theta(\eta)$ would be a constant odd multiple of $\pi$ by continuity, yet would reverse sign at the antipode. This excludes $m=1,2,3$.
+
+There is an additional restriction if all the labelled entries are required to be even under inversion. Then $Y(i\eta)=Y(-i\eta)$, so the displayed product is impossible for every $m$. The odd part of the constructive factor serves a purpose.
+\end{proof}
+
+\bpage{Hard marginals at arbitrarily small extra cost}
+\begin{proof}[Conclusion of the proof of Theorem~\ref{ch:block}]
+Begin with a regular radial zero-mixed pair arbitrarily close to the radial infimum and of range $a<1$. Such a pair follows by a small contraction from \cite[Theorem~9]{chX}. Specifically $Q_0(r)=a Q(ar)$ and $P_0(r)=a^{-1}P(ar)$ multiply the energy by $a^{-4}$.
+
+Let $v$ be the one-dimensional Fourier transform of a nonnegative even smooth bump positive on $(-1/2,1/2)$ and zero outside. In particular $v(iy)>0$. If $P_0(i\tau)=0$ already for some $\tau>0$, keep it. Otherwise $P_0(iy)>0$ for all $y\ge0$. For large $\tau$ take
+\[
+ P(r)=P_0(r)+\lambda r^2 v(r)^2,\qquad
+ \lambda=\frac{P_0(i\tau)}{\tau^2 v(i\tau)^2}.
+\]
+At the chosen imaginary argument the two terms cancel. On the real axis the added term only increases the variance. The range is at most one by radial lifting. For some fixed $c,s$ the compact distribution estimate gives $|P_0(i\tau)|\le c(1+\tau)^s e^{a\tau}$. The integral of the bump on a subinterval of $(a/2,1/2)$ gives $v(i\tau)\ge c_b e^{b\tau}$ for some $b>a/2$ and $c_b>0$. Thus $\lambda$ tends to zero. Its energy cost is a fixed finite multiple of $\lambda$.
+
+Finally, if $Q_0(i\tau)=0$ add an arbitrarily small positive multiple of $v(r)^2$ to $Q_0$. This preserves the uncertainty bound, the regularity and the range, with arbitrarily small further energy cost. The preceding obstruction applies.
+\end{proof}
+
+This count concerns a specified experiment with equal groups and independent marginals within each. It gives no lower bound of eight species when an auxiliary system may have any law, when only one field must be retained or when the joint law may be non-Gaussian. Passing the integrated test is one condition on the source. It is not a construction of the remaining gravitational data.
