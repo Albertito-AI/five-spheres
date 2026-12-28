@@ -4,6 +4,8 @@
 
 ## What Does It Cost to Hide a Universe? Finite correlations, gravitating matter and the shape of space
 
+[Zenodo · 10.5281/zenodo.25705648](https://doi.org/10.5281/zenodo.25705648)
+
 **Version 10.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
 [32-page paper](v10/Five_Spheres_X.pdf) · [Offline experiment](v10/Five_Spheres_X_Lab.html) · [Mathematical source](v10/Five_Spheres_X.tex) · [Numerical checks](v10/checks.txt)
