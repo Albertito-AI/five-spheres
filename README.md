@@ -4,6 +4,8 @@
 
 ## Can Gravity Betray a Hidden Universe? A retarded tensor response and an obstruction to total momentum
 
+[Zenodo · 10.5281/zenodo.25707556](https://doi.org/10.5281/zenodo.25707556)
+
 **Version 13.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
 [33-page paper](v13/Five_Spheres_XIII.pdf) · [Offline experiment](v13/Five_Spheres_XIII_Lab.html) · [Mathematical source](v13/Five_Spheres_XIII.tex) · [Numerical checks](v13/checks.txt)
