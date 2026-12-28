@@ -1,0 +1,54 @@
+\bpage{Can one put the missing momentum beyond the horizon?}
+\label{sec:glue}
+Suppose each laboratory is promised its old current covariance, whilst someone elsewhere corrects the excess momentum. It is unnecessary to give any one laboratory access to a whole spatial section to test consistency of this promise. Every \emph{pair} of small patches will suffice, even if the receiving event changes with the pair.
+
+Let $V=\ell^3$ and $D_\ell=\sqrt3\ell/2$ be the diameter for shortest distance on the flat spatial torus. For one component of the rescaled current use its real symmetrised covariance $C_I$, or a real random field with that covariance. Define
+\[
+ \mathfrak d(C,C')=
+ \sup_{f,h}\big|C(f,h)-C'(f,h)\big|
+\]
+on real smooth compact spacetime tests $f,h$ of unit $L^1$ norm whose joint support fits strictly inside one past. The discrepancy may be infinite. Compare with all positive semidefinite continuous covariance forms $C'$ for which the spatial integral vanishes in mean square as a time distribution. These forms need not be translation invariant or arise from a quantum field. We seek the least price of satisfying the integrated constraint alone.
+
+\begin{theorem}[The price of removing a charge]\label{thm:glue}
+When $D_\ell<2U$, equivalently $\ell>4+2\sqrt3$,
+\[
+              \boxed{\displaystyle \inf_{C'}\mathfrak d(C_I,C')
+                                   =\frac{\Gamma}{V}.}
+\]
+The same value holds when the tests must be nonnegative. Simultaneous subtraction of the three spatial means attains the value for each component.
+\end{theorem}
+
+Homogeneity and conservation make the answer depend only on the variance of the spatial mean. The local comparison may equally use the cover's covariance on each allowed pair. Periodisation agrees exactly with it there.
+
+\bpage{An average of genuine laboratory tests}
+\begin{proof}
+Subtract the constant random variable $\mathcal P_i/V$ from $I_i$. This is well defined by smearing the conserved integral with any time bump of mass one. Spatial homogeneity makes the distribution $\operatorname{Cov}(I_i,\mathcal P_i)$ constant in space, and its integral is $\operatorname{Var}(\mathcal P_i)=V\Gamma$ at every time in the distributional sense. Hence the new covariance is
+\[
+              C'(f,h)=C_I(f,h)-\frac{\Gamma}{V}\int f\int h .
+\]
+It is positive by construction. It gives the upper bound even without a restriction on where the two tests can be placed. No conditioning of a non-Gaussian field is asserted.
+
+Choose $\tau,r>0$ so small that $\tau+r+D_\ell/2<U$. Take a nonnegative time bump $b$ of unit mass supported in $(0,\tau)$ and a nonnegative smooth spatial bump $u$ of unit mass supported in a ball of radius $r$. Write $f_y(t,x)=b(t)u(x-y)$. Every pair $f_y,f_z$ fits in one past. Use the midpoint of a shortest segment for the spatial position of its apex and choose its time strictly between $\tau+r+D_\ell/2$ and $U$.
+
+The uniform average of $f_y$ over the torus is $b(t)/V$. Thus the double average of $C_I(f_y,f_z)$ over independent uniform $y,z$ is the variance of $\mathcal P_i/V$, which is $\Gamma/V$. For every admissible $C'$ this average is zero. Continuity of the distributions justifies averaging the translated smooth functions. Some pair therefore has absolute discrepancy at least $\Gamma/V$. The construction uses only nonnegative tests.
+\end{proof}
+
+There is no need to observe products directly. Put $Z_f=I_i(f)$. Then
+\[
+ C_I(f,h)=2\operatorname{Var}Z_{(f+h)/2}
+             -\tfrac12\operatorname{Var}Z_f-\tfrac12\operatorname{Var}Z_h .
+\]
+Thus for nonnegative unit-mass tests at least one variance changes by at least $\Gamma/(3V)$. The maximising choice can depend on the proposed correction.
+
+\bpage{A sharp boundary for the geometric argument}
+The preceding inequality in the diameter is strict. If $D_\ell>2U$, an alternative stationary model can cancel a charge without changing even one accessible pair. This example concerns general covariance forms. It does not claim a new conformal field preparation.
+
+Take periodic spatial white noise smoothed by a real smooth bump of integral one and radius $r$ with $2r<D_\ell-2U$. Hold the resulting Gaussian field $Z$ constant in time. Its covariance $K_0$ is the autocorrelation of the bump, supported within distance $2r$ of zero. Its integral over space as a random variable has variance $V$. Translate by $d=(\ell/2,\ell/2,\ell/2)$ and put
+\[
+              Z'(x)=\big(Z(x)-Z(x+d)\big)/\sqrt2 .
+\]
+The total is zero for every realisation. As $2d=0$ modulo the periods, its covariance is $K_0(z)-K_0(z+d)$. For $|z|_{\mathbb T}<2U$ the translate vanishes by the triangle inequality. Every allowed pair has just such a separation. Hence $\mathfrak d=0$ although the original mean has strictly positive variance.
+
+\fig{charge.pdf}{A triangular illustration of the opposite shift along a diagonal. The drawing uses a tent profile for clarity. The extra negative lobe removes the integral. Below the threshold it can fit wholly outside the measured separations. The construction in the proof is three dimensional.}
+
+At $D_\ell=2U$, use spatial white noise itself as a distribution, constant in time. Now the two kernels differ only by a delta distribution at the antipodal displacement. Every allowed pair misses it strictly. Thus the geometric threshold is sharp for general covariance distributions, including equality. The endpoint for the specific conformal current remains open.

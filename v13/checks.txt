@@ -1,0 +1,4 @@
+Signed tensor checks passed for 32 finite Gaussian systems. Reflected=False. Negative interference in 5/32.
+Signed tensor checks passed for 32 finite Gaussian systems. Reflected=True. Negative interference in 32/32.
+20 orientations x 256 azimuths verified, critical period 7.464101615137754
+Three finite grids verified for the average shift and exact homogeneous projection.

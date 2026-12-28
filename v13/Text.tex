@@ -1,0 +1,57 @@
+\par\smallskip{\footnotesize\color{slate}A periodic spatial cell and its cover. On the right the early past diameter first exceeds the greatest separation on the cell. Only then can all the covariance pairs used below be tested with room to spare.}
+\lead{Abstract}
+Can a gravitational measurement reveal the spatial identification hidden from a quantum field observer? For a prescribed expansion and one conformal scalar I prove equality of compact tensor readings in a common past under a switched linear response. For an explicit family of receivers the least variance grows logarithmically as the mean energy approaches the supported infimum. A separate sharp formula describes which signed averages can suppress the leading term. The full momentum constraint raises a different objection. For periods exceeding twice the gap, a prescribed total current from this field alone fails the integrated constraint whenever the determinant inequality is strict anywhere on the cover. At zero mixed covariance the discrepancy has a positive floor. For sufficiently large period in gap units I compute the least change to local current covariances required to remove the total momentum.
+\lead{Guide to the results}
+The receiver law is on page~\pageref{thm:receiver}, the sharp comparison on page~\pageref{thm:sharp}, the charge test on page~\pageref{thm:charge} and the local cost of correction on page~\pageref{thm:glue}.
+\input{cover.inc}
+
+\bpage{What the field asks of the geometry}
+A single laboratory may receive precisely the same fluctuations in two universes. To predict the effect of these fluctuations on a piece of apparatus it seems natural to let the source send out a wave and to record what returns. To make the source a part of the universe, however, we must also ask what data could have been placed on a whole spatial section.
+
+Each question admits a calculation. Their answers point in different directions.
+
+A wave equation can be tested by sending the instrument backwards through its adjoint equation. If that test remains in a region of agreement of the two fields, its variance is the same in both places. The difficulty here is that the usual separation of a tensor wave from its source involves a spatial projection of infinite range. We shall construct tests for which that projection disappears from the answer.
+
+A momentum constraint has no such freedom. On a periodic spatial section the integral of a divergence must vanish. The integral of a fluctuating current need not. A mechanism which cancels it somewhere beyond one observer's horizon may inconvenience another observer. How large a change must at least one observer concede?
+
+\feature{We shall encounter a model with identical gravitational readings, a proposed completion of that model which is impossible, and a precise cost for one necessary correction. The experiments compared in these three statements are different.}
+
+The treatment is linear. I prescribe the expansion, use a free field to supply a covariance and first retain only the tensor response. Later I test a proposed total current against a necessary equation for the full system. I do not infer from a large linear response that the corresponding nonlinear solution exists or is close to the prescribed background.
+
+\bpage{Two spatial sections and one unit of length}
+Use $c=\hbar=1$. The spatial sections are $\R^3$ and the torus obtained by imposing a common period $L$ on the three comoving coordinates. The conformal time interval is $[0,T)$ with $L>2T$. Write
+\[
+ \delta=L-2T,\qquad \ell=L/\delta,\qquad U=T/\delta=(\ell-1)/2,
+ \qquad g=(\delta a(t))^2(-\dd t^2+\dd x^2)
+\]
+in coordinates divided by $\delta$. Here $a$ is smooth and positive on $[0,U)$. Every compact laboratory considered below lies strictly inside the past cone of a single event before $U$. The cone lifts to the cover, since every spatial slice has radius less than $\ell/2$. Different laboratories may use different events.
+
+Take a real free massless conformally coupled scalar. Its rescaling $\phi$ by $\delta a$ obeys the flat wave equation. Use a centred homogeneous Gaussian state. In Fourier variables the initial symmetrised field and momentum covariance entries are $Q,P,B$ with $B$ the mixed entry. With $k=|\mathbf k|$ and $\dd\sigma=\dd^3\mathbf k/(2\pi)^3$, assume
+\[
+ Q,P>0,\qquad QP-B^2\ge1/4,\qquad
+ n=(P+k^2 Q-k)/2,\quad E=\int n\dd\sigma,\quad J=\int k n\dd\sigma .
+\]
+The entries are continuous, invariant under signed permutations and have inverse Fourier transforms supported in $K=[-1,1]^3$. The regular class has rapidly decreasing differences from $1/(2k),k/2,0$ at high frequency. Compact support refers to the full covariances on the initial surface. It need not hold on later surfaces.
+
+The density $n$ is nonnegative by the matrix inequality. The vacuum-subtracted mean in physical units scales as $E/(\delta a)^4$ for the state-dependent part. We compare centred fluctuations, so local c-number curvature subtractions drop out. See \cite[eq.~(2.9) and Appendix]{noise} for the conformal scaling of the two-point stress noise.
+
+\bpage{What is assumed from the earlier work?}
+Periodise all three initial distributions. Equivalently take Fourier coefficients $\ell^{-3}$ times the entries sampled on $(2\pi/\ell)\mathbb Z^3$. The same matrix inequality holds, including at the origin. Any two points of the initial ball of a lifted past have separation less than $\ell-1$. Adding a nonzero translation by a period makes some coordinate have magnitude greater than one. All other images therefore vanish on the relevant open set. Finite propagation for the scalar and the common commutator give identical local two-point distributions. Gaussian contraction gives equality of the connected correlations used here. No claim of a converse to this support criterion is made.
+
+The vacuum differences are smooth after wave propagation on compact time intervals, and the local singularities are of Hadamard form. In each connected Wick product between two stress insertions the two propagators have the same ordering. Their wavefront covectors at the first argument cannot add to zero. This permits distributional multiplication before spacetime smearing \cite[Theorems 7 and 9]{KM}. The centred symmetrised covariance is positive on real tests, hence can also be used as the covariance of a real Gaussian random source. Such a replacement preserves the second moments. It does not make the stress operator Gaussian.
+
+\lead{The single variational input}
+Write $C_{\square}$ for the infimum of $E$ in this regular cubic class. The logarithmic conclusion uses the estimate from the preceding working paper \cite[Theorem 4 and the regularisation in its proof]{XII}\ given by
+\[
+ 0<C_{\square}<\infty,\qquad
+ \inf_{E\le C_{\square}+\epsilon} J\asymp\log(1/\epsilon)
+             \quad(\epsilon\downarrow0).
+\]
+Setting $B$ to zero preserves $E,J$ and admissibility. The upper sequence can be taken with $B=0$. The notation $\asymp$ allows different positive constants. Only conclusions about the rate as $\epsilon$ decreases require this input. All comparisons at fixed energy, including the obstruction to total momentum, can be read independently of that rate. A regular radial example for use below is supplied in \cite{X}.
+\input{metric}
+\input{rays}
+\input{cancel}
+\input{sharp}
+\input{constraint}
+\input{glue}
+\input{closing}

@@ -1,0 +1,62 @@
+\bpage{Can interference actually hide a large moment?}
+\label{sec:cancel}
+A failure of a lower bound need not be a physical cancellation. Here the cancellation can be realised by the mixed covariance.
+
+\begin{proposition}[An early signed test]\label{prop:cancel}
+There exists a fixed compact smooth transverse, trace-free test $W$ with $\min_s A_W(s)>0$ and a sequence of regular radial supported states at one fixed finite energy such that $J\to\infty$ but $\operatorname{Var} X_W$ stays bounded.
+\end{proposition}
+\begin{proof}[Proof, the test]
+Fix $0<\tau<1$. Take a smooth even nonnegative temporal bump $\alpha$ of positive integral supported in $(-\tau/2,\tau/2)$ and put
+\[
+ W^{ij}(t,x)=\alpha'(t-\tau/2)T^{ij}(x).
+\]
+Here $T$ is a compact smooth spatial tensor. For definiteness choose the polynomial multiplier
+\[
+ \widehat T(z)=\big[(D e)(D e)^{\mathsf T}
+                  -\tfrac12(e^{\mathsf T}De)D\big]\widehat u(z),
+ \qquad D=|z|^2 I-zz^{\mathsf T}
+\]
+for a fixed unit vector $e$ and a real compact smooth bump $u$ of positive integral. This is transverse and trace-free since $Dz=0$ and $D^2=|z|^2 D$.
+
+For every $s$, the polynomial in $s^{\mathsf T}\widehat T(z)s$ is nonzero in some direction. If $s\cdot e\ne0$, choose a unit $z\perp s$ along the projection of $e$ onto $s^\perp$, or any such $z$ if that projection vanishes. The polynomial equals $(s\cdot e)^2/2$. If $s\perp e$, take $z$ perpendicular to both, giving $-1/2$. Tilt slightly so $s\cdot z\ne0$, then shrink $z$ towards zero. The temporal Fourier factor is nonzero for small nonzero $s\cdot z$ by the derivative formula. Hence $A_W>0$ uniformly by continuity.
+
+Reflection in time gives $g_s(y)=-g_{-s}(y+\tau s)$. In particular
+$C_s(-\tau s)=-A_W(s)$. The displacement lies inside the permitted cube.
+\end{proof}
+
+\bpage{Putting the opposite phase into a supported state}
+\begin{proof}[Proof of Proposition~\ref{prop:cancel}, construction]
+Take a regular radial reference with $B_0=0$ compressed to radius $r<1/3$. Write $D_0=P_0+k^2 Q_0=k+2n_0$. This has a positive lower bound. Choose a nonnegative radial Schwartz function $H$ of inverse support in that ball with $D_0H\ge 2|v_0|$. Indeed convolve a nonnegative radial Schwartz function of that inverse support, positive near zero, with $\sup_{|y-\mathbf k|\le1}|v_0(y)|$ and multiply by a sufficiently large constant. The supremum decreases rapidly, so differentiation on the smooth factor gives a Schwartz convolution. Its inverse support is preserved. Squaring the transform of a narrower real even bump supplies the smooth factor.
+
+Take a nonzero nonnegative radial Schwartz function $\chi$ of the same inverse support. For $R$ large put $w=c_R R^{-3}\chi(\mathbf k/R)$ with $c_R>0$. Set
+\begin{align*}
+ N_*&= k^2(D_0 w^2+wH), & V_*&=k^2 w\cos(\tau k),\\
+ Q&=Q_0+(N_*-V_*)/k^2,& P&=P_0+N_*+V_*,\\
+ B&=-k w\sin(\tau k), & f&=-v_0-k^2 w e^{i\tau k}.
+\end{align*}
+Cancel $k^2$ before evaluating at zero. The cosine and $k\sin(\tau k)$ are wave multipliers, the latter obtained by temporal differentiation, with inverse supports of radius at most $\tau$. All entries therefore have inverse support of radius at most $\max(r+2r/R,\tau+r/R)<1$. Regularity at high frequencies follows from rapid decay.
+
+The new $n$ equals $n_0+N_*$. In the determinant inequality $n(k+n)\ge|f|^2$, the left side increases by $D_0N_*+N_*^2$, at least $k^4w^2+2|v_0 V_*|$. This covers the entire increase on the right. The positive sum $P+k^2Q$ and positive determinant imply positivity for $k>0$, and continuity gives the matrix inequality at zero.
+\end{proof}
+
+\bpage{A bounded variance at fixed energy}
+\begin{proof}[Conclusion of Proposition~\ref{prop:cancel}]
+Choose $c_R$ so $\int N_*\dd\sigma$ equals a fixed $b>0$. This is a quadratic with positive leading coefficient tending, by rescaling, to $\int k^3\chi^2\dd\sigma>0$ and nonnegative linear coefficient $O(R^{-3})$. Thus $c_R$ tends to a positive finite limit. The total energy is constant, and for $p(\mathbf k)=k^2 w$,
+\[
+ \int|kn-p^2|\dd\sigma=O(1),\qquad
+ \|p\|_2^2\asymp R,\qquad \|\nabla p\|_2=O(R^{-1/2}).
+\]
+Indeed $kn-p^2=kn_0+2k^3 n_0w^2+k^3 wH$. The last two norm estimates follow by rescaling. In particular $J\asymp R$.
+
+Use the principal expression for $L$ in the proof of Theorem~\ref{thm:rays}. Terms containing $v_0$ are bounded by its integrability and boundedness, uniform decay of $c_s(z)$ and $\sup p=O(R^{-1})$. What remains, up to $O(1)$, is
+\[
+ \iint p(\mathbf k)p(\mathbf l)e^{i\tau(l-k)}c_{s_{\mathbf k}}(\mathbf k-\mathbf l).
+\]
+Replacing $p(\mathbf l)$ by $p(\mathbf k)$ costs $O(1)$ by
+$\|p(\cdot-z)-p\|_2\le|z|\,\|\nabla p\|_2$ and Cauchy--Schwarz. Replacing $l-k$ by $-s_{\mathbf k}\cdot z$ costs $O(1)$ since the phase error is at most $\tau |z|^2/(2k)$ and $\int p^2/k\,\dd\sigma=O(1)$. Fourier inversion now gives
+\[
+ L=\int p^2 C_{s_{\mathbf k}}(-\tau s_{\mathbf k})\dd\sigma_{\mathbf k}
+       +O(1)=-J_W+O(1).
+\]
+Thus the unbounded normal term cancels to bounded error. This example has no claim to energy optimality. Its fixed budget includes both the compressed reference and the added mass.
+\end{proof}

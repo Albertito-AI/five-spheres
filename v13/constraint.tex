@@ -1,0 +1,111 @@
+\bpage{The three equations an expansion cannot remove}
+\label{sec:momentum}
+A periodic universe has no boundary through which a surplus of momentum can leave. On an expanding flat torus there are still three spatial translations. They test the proposed source before any choice of retarded propagator.
+
+Write $\gamma$ for the spatial metric, $D$ for its connection, $\mathsf K$ for the extrinsic curvature with sign $-\tfrac12\mathcal L_{\nu}\gamma$ and $\nu$ for the future unit normal. The Einstein momentum constraint in this convention is \cite[eq.~(4.94)]{ADM}
+\[
+ D_j A^j{}_i=8\pi G j_i,\qquad
+ A^j{}_i=\mathsf K^j{}_i-\delta^j_i\operatorname{tr}\mathsf K,\qquad
+ j_i=-T(\nu,\partial_i).
+\]
+The unperturbed mixed tensor $A^j{}_i$ is a function of time times the identity. The two variations of the connection in its divergence cancel. In Cartesian coordinates on the flat slices, first variations therefore satisfy
+\[
+ \partial_j A^{(1)j}{}_i=8\pi G j^{(1)}_i,\qquad
+ \int_{\mathbb T^3_\ell} j^{(1)}_i(t,x)\,\dd^3x=0.
+\]
+The last equality holds distributionally in time. The background volume factor is spatially constant and the background momentum is zero.
+
+\lead{Which source is at issue?}
+Prescribe the \emph{total} first variation of normal momentum to be the fluctuating scalar current alone, expressed in the background frame. This is a hypothesis on a proposed model. It includes no induced matter current, compensating species or correlated change of the initial data. With metric $(\delta a)^2(-\dd t^2+\dd x^2)$ the centred covariant stress scales by $(\delta a)^{-2}$ and the normal contributes another $(\delta a)^{-1}$. Thus it suffices to test the spatial integral of the rescaled flat current. No choice of periodic metric perturbation can change the integral of the divergence.
+
+\bpage{Opposite travelling waves}
+Denote the rescaled flat centred momentum density by $I_i=-T^{\rm flat}_{0i}$ with its mean subtracted, and its spatial integral by $\mathcal P_i$. The improvement term is a spatial derivative. On the torus set $\mathbf k\in(2\pi/\ell)\mathbb Z^3$, $k=|\mathbf k|$. Each nonzero momentum has plane wave $\ell^{-3/2} e^{-ikt+i\mathbf k\cdot x}/\sqrt{2k}$, with $[a_{\mathbf k},a_{\mathbf l}^\dagger]=\delta_{\mathbf k\mathbf l}$. Integration gives
+\[
+ \mathcal P_i=-\int_{\mathbb T^3_\ell}{:}\dot\phi\,\partial_i\phi{:}\,\dd^3x
+      =\sum_{\mathbf k\ne0} k_i a^\dagger_{\mathbf k}a_{\mathbf k}.
+\]
+Indeed the two annihilator terms at opposite momenta cancel in pairs, as do their adjoints. The constant oscillator drops out. The mean vanishes by inversion.
+
+The only independent oscillator contractions, besides those fixed by commutation and adjunction, are
+\begin{align*}
+ \langle a_{\mathbf k}^\dagger a_{\mathbf l}\rangle
+   &=N_{\mathbf k}\delta_{\mathbf k\mathbf l},&
+ N_{\mathbf k}&=n(\mathbf k)/k,\\
+ \langle a_{\mathbf k}a_{\mathbf l}\rangle
+   &=M_{\mathbf k}\delta_{\mathbf k,-\mathbf l},&
+ M_{\mathbf k}&=(kQ-P/k)/2+iB .
+\end{align*}
+These follow by writing the annihilator in terms of the two initial data. For the occupation numbers, Wick contraction gives connected covariance
+\[
+ N_{\mathbf k}(1+N_{\mathbf k})\delta_{\mathbf k\mathbf l}
+             + |M_{\mathbf k}|^2\delta_{\mathbf k,-\mathbf l}.
+\]
+The second term enters the momentum variance with a \emph{minus} sign. In fact
+\[
+ N_{\mathbf k}(1+N_{\mathbf k})-|M_{\mathbf k}|^2
+    =Q P-B^2-\tfrac14 =: D_*(\mathbf k)\ge0.
+\]
+One may first use a symmetric mode cutoff. Rapid decay of the regular vacuum differences gives convergence in the state norm. Equivalently smear in time with any smooth compact test of integral one. The integrated current is conserved.
+
+\bpage{An exact comparison with the cover}
+\begin{theorem}[The momentum obstruction]\label{thm:charge}
+For the regular cubic preparations define
+\[
+ \Gamma=\frac13\int k^2 D_*(\mathbf k)\,\dd\sigma_{\mathbf k},
+ \qquad \dd\sigma_{\mathbf k}=\frac{\dd^3\mathbf k}{(2\pi)^3}.
+\]
+For every $\ell>2$ one has
+\begin{equation}\label{eq:charge}
+ \frac{\operatorname{Cov}(\mathcal P_i,\mathcal P_j)}{\ell^3}
+ =\frac{1}{\ell^3}\sum_{\mathbf k} k_i k_j D_*(\mathbf k)
+ =\int k_i k_j D_*(\mathbf k)\,\dd\sigma_{\mathbf k}
+ =\Gamma\delta_{ij}.
+\end{equation}
+Consequently the prescribed source passes the three integrated momentum constraints in mean square if and only if $QP-B^2=1/4$ on the entire cover.
+\end{theorem}
+\begin{proof}
+The first equality follows from the preceding contraction. Products of the Fourier entries have inverse transforms supported in $K+K=2K$, by convolution of compact distributions. The constant subtracts a point mass at the origin. Multiplication by $k_i k_j$ differentiates without enlarging support. The resulting inverse transform is smooth since $D_*$ decreases rapidly and is regular at zero.
+
+Periodise this smooth function and evaluate at zero. Its Fourier series gives the sum in \eqref{eq:charge}. Each nonzero translate misses the origin since $\ell>2$. Only the value on the cover remains. The copies may overlap elsewhere. Signed permutations give the last equality. Continuity and nonnegativity force $D_*$ to vanish everywhere if the trace is zero. A centred source with zero charge variance has zero charge in mean square.
+\end{proof}
+
+For a stochastic source using the symmetrised stress covariance the same test applies, since the integrated momenta commute. With $\Gamma>0$ even an almost sure distributional solution of the stated constraint is impossible. A lone failed integral suffices. Passing the test does not establish existence for the other equations.
+
+\bpage{A positive lower bound without a mixed entry}
+\begin{theorem}\label{thm:chargefloor}
+For each finite ceiling $E_0$ with a nonempty regular class there is $c(E_0)>0$ such that
+\[
+  E\le E_0,\qquad B=0\quad\Longrightarrow\quad \Gamma\ge c(E_0).
+\]
+The constant is independent of the period for the normalisation in \eqref{eq:charge}.
+\end{theorem}
+\begin{proof}
+Suppose $\Gamma\to0$ along such a sequence. The bounds $P,k^2Q\le k+2n$ control the two entries against rapidly decreasing weights away from zero. For the missing estimate take a smooth compact bump $b$ with $|\widehat b|\ge1/2$ on $k\le1$. Translate its autocorrelation by a fixed $y$ far enough to miss $K$. Then
+\[
+ \int |\widehat b|^2 Q\,\dd\sigma
+ =\int |\widehat b|^2(1-\cos(\mathbf k\cdot y))Q\,\dd\sigma
+ \le \tfrac12|y|^2\int |\widehat b|^2(k+2n)\,\dd\sigma.
+\]
+Thus both entries have uniformly bounded integrals against $(1+k)^{-8}$. Convolution with the Fourier transform of a smooth cutoff equal to one near $K$ reproduces each entry. Its rapidly decreasing derivatives give local uniform bounds on every derivative. Extract locally uniform limits by compactness and a diagonal sequence. The weighted bounds give convergence against Schwartz tests, hence the limits retain the support condition. They are even and positive by the determinant inequality. Fatou's lemma for $n$ gives finite energy, and for $k^2(QP-1/4)$ gives $QP=1/4$ everywhere.
+
+On each complex line through zero in a real direction, both limiting entries are entire with at most polynomial times exponential growth by compact support. Their product is $1/4$ by continuation. Hence $\log|Q|$ is harmonic there with absolute value growing at most linearly. Interior estimates on increasing discs kill its second derivatives. Evenness makes it constant, so $Q$ itself is constant on the line. Both entries are therefore constant everywhere, contradicting finite energy.
+\end{proof}
+
+\bpage{What the obstruction does and does not cost}
+Throughout this discussion assume $\ell>2$. The last proof uses the compactness and entire function arguments of Five Spheres XII. Its conclusion applies to the regular approximations with $B=0$ used there to approach the energy infimum. The obstruction already occurs well away from the infimum.
+
+For the same $Q,P$, setting $B$ to zero preserves the energy. Thus a necessary condition for any admissible preparation with $E\le E_0$ to pass the integrated test is
+\[
+ \int k^2 B^2\,\dd\sigma\ \ge\ 3c(E_0).
+\]
+It does not follow that such an entry exists for a given pair. Mode by mode one needs $B^2=QP-1/4$ and the square root with its choices of sign must still have the prescribed inverse support.
+
+\lead{Relation to the first frequency moment}
+Put $v=(P-k^2Q)/2$. Direct multiplication gives
+\[
+ 3\Gamma= J+\int (n^2-v^2-k^2B^2)\,\dd\sigma,\qquad
+ J=\int k n\,\dd\sigma .
+\]
+In particular $3\Gamma\le J+C(1+E)E$. Indeed if $U$ is the Fourier transform of the preceding cutoff, then $n=U*n+(U*k-k)/2$ with convolution against $\dd\sigma$. The first term is bounded by $\|U\|_\infty E$, the second by $\tfrac12\int |U(h)|\,|h|\,\dd\sigma_h$, since $U$ has unit mass. The negative terms in the identity prevent us from inferring logarithmic growth of $\Gamma$ from that of $J$ alone.
+
+\feature{The constraint rules out a prescribed total source on the compact geometry. It neither gives a local observation of topology nor rules out a compensating gravitational and matter response. A change of source demands a new comparison of the two local laws.}

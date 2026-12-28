@@ -1,0 +1,38 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Can every pair of laboratories compare notes?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d42;background:#f5f4f0;font:17px/1.55 Georgia,serif}
+main{margin:0 auto;max-width:940px;padding:clamp(15px,4vw,48px)}header,small,label,strong,button,output,footer{font-family:system-ui,sans-serif}
+header,footer{color:var(--a);font-size:13px;font-weight:660;letter-spacing:.09em}header{border-bottom:1px solid #ccd3d3;padding-bottom:16px}h1{font-size:clamp(32px,5vw,48px);line-height:1.13;margin:24px 0 10px}p{margin:10px 0 18px}section{padding:clamp(14px,3vw,25px);background:white;border-radius:12px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}label,output{font-weight:640;font-size:14px}output{float:right;color:var(--a)}input{display:block;accent-color:var(--a);width:100%;margin:13px 0 8px}
+svg{display:block;margin:12px auto;width:100%;max-width:680px}svg text{font:16px system-ui;fill:#152d42}strong{font-size:24px;color:var(--a);display:block}
+button{background:var(--a);color:white;border:0;font-weight:620;padding:11px 16px;border-radius:5px;cursor:pointer}
+small{display:block;font-size:14px}footer{letter-spacing:0;margin-top:18px}a{color:inherit}button:focus-visible{outline:3px solid #d48c48;outline-offset:2px}
+@media(max-width:580px){.controls,.grid{grid-template-columns:1fr} body{font-size:16px}svg text{font-size:20px}}
+</style>
+<body style="--a:#00635c"><main><header>ATLAS OPEN MATHEMATICS &nbsp; / &nbsp; FIVE SPHERES XIII</header><h1>Can every pair of laboratories compare notes?</h1><p>Take a cubic universe with opposite faces identified. Place two equally small regions at the greatest possible separation. Move the period and see whether an event before the horizon could receive a signal from both.</p>
+<section><div class="controls"><label>Period in gap units, ℓ<output id="a0v"></output><input type="range" id="a0" min="3.5" max="22" step="0.1" value="10"></label><label>Charge variance per volume, Γ<output id="a1v"></output><input type="range" id="a1" min="0.1" max="6" step="0.1" value="1"></label><label>Test radius, r<output id="a2v"></output><input type="range" id="a2" min="0.01" max="0.45" step="0.01" value="0.03"></label><label>Latest time, τ<output id="a3v"></output><input type="range" id="a3" min="0.01" max="0.9" step="0.01" value="0.07"></label></div><svg id="plot" viewBox="0 0 520 226" role="img" aria-label="The past of a possible receiver and two test supports, projected along the longest diagonal."></svg>
+<div class="grid" aria-live="polite"><div><small>Diameter margin for the selected pair</small><strong id="left"></strong></div><div><small>Mean subtraction cost, Γ / ℓ³</small><strong id="right"></strong></div></div><p id="note"></p>
+<button id="reset">Restore example</button></section><p>The tests are normalised to unit integral. Their joint support must fit strictly in one past. A positive margin certifies that every spatial translate of this pair fits. Even if these particular bumps are too large, smaller ones work when ℓ exceeds 4 + 2√3. In that range Γ / ℓ³ is the least possible maximum covariance change for a correction imposing zero total charge. Below it the formula is the cost of this correction alone. Γ is an input, not a prediction of the unknown optimal spectrum.</p>
+<footer>Albert Tan Sin Hon · 28 December 2026 · <a href="https://github.com/Albertito-AI/five-spheres/tree/main/v13">Source and paper</a> · CC BY 4.0 / MIT</footer></main>
+<script>
+const el=id=>document.getElementById(id), txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>', rect=(x,y,w,h,col)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+col+'"/>'
+const controls=[...document.querySelectorAll('input')];
+const run=()=>{let args=controls.map(a=>{el(a.id+'v').textContent=a.value;return Number(a.value)});update(...args)}
+controls.forEach(c=>c.oninput=run);el('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);run()}
+
+function update(l,g,r,t){
+ let D=Math.sqrt(3)*l/2, U=(l-1)/2,H=U-t-r-D/2;
+ let X=x=>260+x*380/l,Y=y=>186-y*144/U;
+ let h='<polygon points="260,42 '+X(-U)+',186 '+X(U)+',186" fill="#d7ebe7" stroke="#00635c" stroke-width="1.6"/>';
+ for(let p of [-D/2,D/2]){
+ let c=H>0?'#00635c':'#a44225';
+ h+=rect(X(p-r),Y(t),Math.max(2,X(p+r)-X(p-r)),Math.max(2,186-Y(t)),c);
+ h+='<circle cx="'+X(p+Math.sign(p)*r)+'" cy="'+Y(t)+'" r="3.2" fill="'+c+'"/>';
+ }
+ el('plot').innerHTML=h+txt(195,23,'Horizon limit')+txt(148,215,'Longest separation '+D.toFixed(2));
+ el('left').textContent=(2*H).toFixed(4);el('right').textContent=(g/l**3).toPrecision(5);
+ el('note').textContent=(H>0?'Every such pair fits. ':'The selected supports lack a strict guarantee. ')+(l>4+2*Math.sqrt(3)?'The minimax theorem applies at this period.':'The all-pairs theorem does not apply at this period.');
+}
+run()
+</script></body></html>

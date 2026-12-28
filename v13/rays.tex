@@ -1,0 +1,142 @@
+\bpage{What a signed tensor average sees}
+\label{sec:rays}
+The difficulty is interference. A transverse, trace-free test need not be positive even in a single direction. To examine its variance we shall follow two rays, travelling in opposite directions, back to the initial surface.
+
+Let $W^{ij}$ be a smooth real symmetric spatial tensor of compact spacetime support. In this calculation even transversality and zero trace may be dropped. Write
+\[
+ X_W=\int W^{ij}(t,x){:}\partial_i\phi\,\partial_j\phi{:}\,\dd t\,\dd^3x,
+ \qquad g_s(y)=\int s_i s_j W^{ij}(t,y+st)\,\dd t,\quad |s|=1 .
+\]
+Use the spatial Fourier sign $-i$ and temporal sign $+i$. Thus
+$\widehat g_s(z)=s_i s_j\widehat W^{ij}(s\cdot z,z)$. Put
+\begin{align*}
+ A_W(s)&=\int |g_s(y)|^2\dd^3y,&
+ C_s(a)&=\int g_s(y)g_{-s}(y-a)\,\dd^3y,\\
+ b_W(s)&=\tfrac12[A_W(s)+A_W(-s)]+\min_a C_s(a),&
+ J_W&=\int A_W(s_{\mathbf k})\,k n\,\dd\sigma_{\mathbf k},
+\end{align*}
+where $s_{\mathbf k}=\mathbf k/k$. All the profiles have support in a common ball. Consequently the minimum is attained, is nonpositive and depends continuously on $s$.
+
+\begin{theorem}[The two ray profiles]\label{thm:rays}
+For the regular supported states with $E\le E_0$, uniformly in the mixed entry, and for each $\eta>0$,
+\[
+ \int b_W(s_{\mathbf k})\, k n\,\dd\sigma_{\mathbf k}-\eta J-O_\eta(1)
+ \ \le\ \operatorname{Var} X_W\ \le\ 2 J_W+O(1).
+\]
+If $C_s$ vanishes in a neighbourhood of $K$ for every $s$, then
+\[
+                  \operatorname{Var} X_W=J_W+O(1).
+\]
+The constants may depend on $W,K,E_0$. The estimates are uniform for families of tests with common compact support and bounded smooth seminorms.
+\end{theorem}
+In fact $2b_W(s)=\min_a\|g_s+g_{-s}(\,\cdot-a)\|_2^2$. Even two nonzero profiles can give zero in this test if one is a translated negative of the other. This is a criterion for the lower bound, not a converse about the variance.
+
+\bpage{The oscillator calculation, including the low frequencies}
+\begin{proof}[Proof of Theorem~\ref{thm:rays}, first step]
+Use waves $e^{-ikt+i\mathbf k\cdot x}/\sqrt{2k}$ and their conjugates. Write $N_{\mathbf k}$ for the coefficient of $\delta_\sigma(\mathbf k-\mathbf l)$ in $\langle a_{\mathbf k}^\dagger a_{\mathbf l}\rangle$ and $M_{\mathbf k}$ for that of $\delta_\sigma(\mathbf k+\mathbf l)$ in $\langle a_{\mathbf k}a_{\mathbf l}\rangle$. The deltas refer to $\dd\sigma$. Inversion makes both densities even. Expressing the oscillators through the initial data gives
+\[
+ kN_{\mathbf k}=n,\qquad f(\mathbf k):=kM_{\mathbf k}=-v+ikB,\qquad
+ |f|^2\le (k+n)n ,
+\]
+where $v=(P-k^2Q)/2$ and the last inequality is $QP-B^2\ge1/4$.
+
+There is a uniform bound on $n$. Let $U$ be the Fourier transform of a compact smooth cutoff equal to one near $K$. With convolution using $\dd\sigma$, the support of the inverse transform of $n+k/2$ gives
+\[
+ n=U*n+\tfrac12(U*k-k).
+\]
+The first term is bounded by $E\sup|U|$. The second is bounded by half the absolute first moment of $U$, since $\int U\,\dd\sigma=1$ and the norm is Lipschitz. Consequently
+\[
+ \int |f|^2\,\dd\sigma\le J+O(1),\qquad
+ \int \left(\frac{|f|^2}{1+k}+|B|^2\right)\dd\sigma=O(1).
+\]
+For $B$ use $|B|^2\le (k+n)n/k^2$, integrable at zero by the uniform bound and in the tail by the energy. The mode expressions at the single point $k=0$ need no definition in this continuum calculation. The equality of local fields transfers the result to the periodic space without discarding a discrete zero mode.
+\end{proof}
+
+\bpage{Which contractions survive the averaging?}
+\begin{proof}[Proof of Theorem~\ref{thm:rays}, second step]
+Write $z=\mathbf k-\mathbf l$, $k=|\mathbf k|$, $l=|\mathbf l|$. Substitution gives the coefficient $H$ of $a_{\mathbf k}^\dagger a_{\mathbf l}$ and $S/2$ of $a_{\mathbf k}a_{\mathbf l}$, with the adjoint of the pair term understood,
+\begin{align*}
+ H(\mathbf k,\mathbf l)&=\sqrt{kl}\,U_{\mathbf k\mathbf l},
+ & U_{\mathbf k\mathbf l}&=(s_{\mathbf k})_i(s_{\mathbf l})_j\widehat W^{ij}(k-l,z),\\
+ S(\mathbf k,\mathbf l)&=-\sqrt{kl}\,(s_{\mathbf k})_i(s_{\mathbf l})_j
+                \widehat W^{ij}(-k-l,-\mathbf k-\mathbf l).
+\end{align*}
+Here the subscripted $U$ denotes the normalised kernel. All double integrals use the product of the two $\dd\sigma$ measures.
+
+After centring, Wick's rule leaves two contractions between the quadratics. Every term involving $S$ or its adjoint is uniformly bounded. Indeed each contracted frequency brings a factor $k$ from the two spatial derivatives and the mode normalisations. Its contraction factor is at most $1+N_{\mathbf k}$, since $|M|^2\le N(1+N)$. The pair kernel supplies arbitrary decay in $k+l$. The resulting bound is a constant times
+\[
+ \iint (k+n_{\mathbf k})(l+n_{\mathbf l})(1+k+l)^{-12}=O(1).
+\]
+This includes the cross terms with $H$. Smooth time averaging is used here.
+
+For the number preserving quadratic the two contractions give, respectively,
+\begin{align*}
+ I&=\iint |H|^2 N_{\mathbf k}(1+N_{\mathbf l}),\\
+ L&=\iint \overline{f(\mathbf k)}f(\mathbf l)
+                 U_{\mathbf k\mathbf l}U_{-\mathbf k,-\mathbf l}.
+\end{align*}
+Hence $\operatorname{Var}X_W=I+L+O(1)$. The last integral $L$ is real by Hermitian symmetry. Cauchy--Schwarz gives $|L|\le I$ by pairing $|H|\sqrt{N_{\mathbf k}(1+N_{\mathbf l})}$ with the inverted kernel carrying the exchanged occupation factors. These estimates also justify removal of finite band cutoffs by absolute convergence for each regular state.
+\end{proof}
+
+\bpage{Replacing the frequencies by their directions}
+\begin{proof}[Proof of Theorem~\ref{thm:rays}, third step]
+Put $s=s_{\mathbf k}$. For each integer $m>0$,
+\[
+ |U_{\mathbf k\mathbf l}-\widehat g_s(z)|
+       \le C_m (1+k)^{-1}(1+|z|)^{-m}.
+\]
+Indeed for $k\ge1$ and $|z|\le k/2$, the direction changes by at most $2|z|/k$ and $k-l=s\cdot z+O(|z|^2/k)$. Apply the mean value theorem using rapid spatial Fourier decay also for the temporal frequency derivative. In the complementary region $1+k\le 3(1+|z|)$ and one extra power of decay suffices. The same argument with both vectors inverted gives the profile $\widehat g_{-s}(-z)$.
+
+The quadratic occupation term in $I$ is $O(E^2)$ because $|H|\le C\sqrt{kl}$. Its linear term has integrand $n_{\mathbf k} l|U_{\mathbf k\mathbf l}|^2$. Replacing $l$ by $k$ costs at most a constant times $E$ since $|l-k|\le|z|$. The displayed estimate and Plancherel then give
+\[
+ I=J_W+O(1),\qquad
+ L=\iint \overline{f(\mathbf k)} f(\mathbf l)c_s(z)+O(1),
+ \quad c_s(z)=\widehat g_s(z)\widehat g_{-s}(-z).
+\]
+For the second formula every error kernel is bounded by $C(1+k)^{-1}(1+|z|)^{-8}$. To integrate it, put $h=|f|/\sqrt{1+k}$. Since $(1+l)/(1+k)\le 1+|z|$, the error is bounded by a constant times
+\[
+ \iint h(\mathbf k) h(\mathbf l)(1+|z|)^{-7}\lesssim \|h\|_2^2=O(1)
+\]
+by Cauchy--Schwarz on each translate. The upper estimate follows already from $|L|\le I$. In the principal term the inverse Fourier transform of $c_s$ is exactly $C_s$. Its direction, however, still depends on the integration variable.
+\end{proof}
+
+\bpage{A lower bound without a sign assumption}
+\begin{proof}[Proof of Theorem~\ref{thm:rays}, fourth step]
+Choose finitely many real smooth functions $\chi_j$ on the sphere with $\sum_j\chi_j^2=1$, each supported in a patch of diameter at most $\nu$ about a point $s_j$. Such functions follow by dividing a smooth partition by the square root of its sum of squares. Insert
+\[
+                 \sum_j\chi_j(s_{\mathbf k})\chi_j(s_{\mathbf l})
+\]
+into the principal integral for $L$. The difference of this factor from one is bounded by $C_\nu(1+|z|)/(1+k)$ by the same direction estimate. Thus the error is $O_\nu(1)$ by the previous page.
+
+Replace $c_s$ in each term by $c_{s_j}$. Its directional derivatives decay rapidly in $z$ by smoothness and common compact support of the ray profiles. Since $\sum_j|\chi_j(s)\chi_j(s')|\le1$, the total additional error is at most $C\nu\|f\|_2^2$ with $C$ independent of the partition. Put $m_s=\min_a C_s(a)\le0$. Plancherel for each fixed convolution, acting on $\chi_j f$, gives
+\begin{align*}
+ L &\ge \sum_j m_{s_j}\|\chi_j f\|_2^2-C\nu(J+1)-O_\nu(1)\\
+   &\ge \int m_{s_{\mathbf k}}\, k n\,\dd\sigma_{\mathbf k}
+                         -C'\nu(J+1)-O_\nu(1).
+\end{align*}
+The second line uses $|f|^2\le kn+n^2$, the uniform bound on $\int n^2\dd\sigma$, and Lipschitz continuity of $m_s$, which follows from uniform directional derivative bounds for $C_s$. All frequency norms here use $\dd\sigma$.
+
+Choose $\nu$ sufficiently small for the given $\eta$. By parity of $n$, replacing $A_W(s)$ in $J_W$ by its average at $s$ and $-s$ changes nothing. Adding $I$ gives the asserted lower estimate.
+\end{proof}
+
+\bpage{When the returning rays miss the initial support}
+\begin{proof}[Conclusion of Theorem~\ref{thm:rays}]
+There is a case in which one can keep the exact leading coefficient. Suppose $C_s$ vanishes near $K$ for every $s$. In the principal term for $L$, hold $\mathbf k$ fixed, so that $s=s_{\mathbf k}$ is fixed too. Each of the convolutions
+\[
+       c_s*v,\qquad c_s*B,\qquad c_s*(\mathbf l_j B)
+\]
+vanishes identically. On the initial surface these operations multiply distributions supported in $K$, or their derivatives, by $C_s$. This step uses support of the mixed covariance as well as of the other entries.
+
+In $f(\mathbf l)=-v(\mathbf l)+i l B(\mathbf l)$ we may therefore replace the right side, inside this convolution, by
+\[
+             i(l-s\cdot\mathbf l)B(\mathbf l).
+\]
+Since $|z|^2=(k-l)^2+2k(l-s\cdot\mathbf l)$, the nonnegative factor is at most $|z|^2/(2k)$. For $k<1$ use $2l\le2(1+|z|)$ instead. The principal term in absolute value is consequently bounded by
+\[
+ C\iint \frac{|f(\mathbf k)|}{1+k}\, |B(\mathbf l)|\,(1+|z|)^{-7}
+ \lesssim \left\|\frac{f}{1+k}\right\|_2\|B\|_2=O(1).
+\]
+Thus $L=O(1)$, proving the last assertion. The constants throughout require only fixed compact supports and finitely many smooth bounds on the tests.
+\end{proof}
+
+For example suppose the time support starts at $t_0>0$ and the spatial projection of the support has diameter $D$. A pair contributing to $C_s(a)$ must satisfy $a=x-x'-(t+t')s$. Hence $|a|\ge2t_0-D$. For the unit cube the strict inequality $2t_0-D>\sqrt3$ suffices. It refers to the support of the effective source test, which can extend earlier and farther than the apparatus.

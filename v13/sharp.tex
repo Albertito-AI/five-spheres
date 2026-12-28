@@ -1,0 +1,125 @@
+\bpage{The sharp comparison at a prescribed energy}
+\label{sec:sharp}
+Two restrictions on the interference have yet to be used together. The phases must come from the initial cube. Moreover, a change made in one direction is repeated in every direction equivalent to it by the symmetry of that cube. The position of the phase must rotate with the direction.
+
+Write $\mathcal G$ for the signed permutations and use the profiles of Theorem~\ref{thm:rays}. Define
+\[
+ \bar A(s)=\frac1{|\mathcal G|}\sum_{g\in\mathcal G} A_W(gs),
+ \qquad
+ \bar C_s(a)=\frac1{|\mathcal G|}\sum_{g\in\mathcal G} C_{gs}(ga).
+\]
+The same displacement $a$ is used before each rotation or reflection. Put
+\[
+ m_s^K=\min\{0,\min_{a\in K}\bar C_s(a)\},
+ \qquad \kappa_W=\min_{|s|=1}\big(\bar A(s)+m_s^K\big).
+\]
+\begin{theorem}[Optimal comparison with the spectral moment]\label{thm:sharp}
+Fix $E_0>C_{\square}$. Among the regular preparations with all three entries supported in the unit cube in position space and invariant under $\mathcal G$,
+\[
+ \boxed{\displaystyle
+ \lim_{R\to\infty}\ \inf_{E=E_0,\ J\ge R}
+          \frac{\operatorname{Var} X_W}{J}=\kappa_W .}
+\]
+The same formula holds with $E\le E_0$. For these statements $W$ is fixed.
+\end{theorem}
+
+The coefficient is nonnegative. Indeed
+\[
+ \bar A(s)+\bar C_s(a)=\frac{1}{2|\mathcal G|}
+ \sum_{g\in\mathcal G}\|g_{gs}(\,\cdot\,)+g_{-gs}(\,\cdot-ga)\|_2^2 ,
+\]
+where the subscript on a ray profile is its unit direction. This also gives an exact zero test. Either every profile on some orbit vanishes or one displacement in the cube gives cancellation simultaneously throughout an orbit.
+
+This theorem concerns a large moment at fixed energy. A zero coefficient alone says nothing about how small a variance can be when the energy itself must tend to its infimum.
+
+\bpage{Why only displacements inside the cube matter}
+\begin{proof}[Proof of Theorem~\ref{thm:sharp}, lower bound]
+Use the principal formula for $L$ in Theorem~\ref{thm:rays}. Changing both frequency variables by $g\in\mathcal G$ leaves $f=-v+ikB$ unchanged. Average these identities. The new kernel in $z$ is the average of $c_{gs}(gz)$, with inverse transform $\bar C_s(a)$. Likewise $J_W=\int \bar A(s_{\mathbf k}) k n\,\dd\sigma_{\mathbf k}$. Repeat the angular partition argument there with patches of diameter $\nu$. Writing $u_j=\chi_j(s_{\mathbf k})f(\mathbf k)$ and denoting the inverse transform by a check, we obtain
+\[
+ L=\sum_j\int \bar C_{s_j}(a)|\check u_j(a)|^2\dd^3a
+                  +O(\nu)(J+1)+O_\nu(1).
+\]
+
+Fix $\gamma>0$. Choose a smooth cutoff $\theta$ supported within distance $\gamma$ of $K$ and equal to one near $K$. The multiplier $\xi(\mathbf k)=\chi_j(s_{\mathbf k})$ obeys
+\begin{align*}
+ |\xi(\mathbf k)-\xi(\mathbf l)|&\le C_j(1+|z|)/(1+l),\\
+ |k\xi(\mathbf k)-l\xi(\mathbf l)|&\le C_j |z|.
+\end{align*}
+The first follows by comparing directions when $|z|<l/2$ and using boundedness otherwise. The second uses the same comparison and $|k-l|\le |z|$. As $v=\widehat\theta*v$ and $B=\widehat\theta*B$, subtract $\widehat\theta*u_j$ from $u_j$. The resulting integrands contain just these two differences multiplying $v(\mathbf l)$ and $iB(\mathbf l)$ respectively, times $\widehat\theta(z)$. The triangle inequality on translates gives
+\[
+ \|(1-\theta)\check u_j\|_2
+ \le C_{j,\gamma}\big(\|v/(1+k)\|_2+\|B\|_2\big)=O_{j,\gamma}(1).
+\]
+Thus outside this neighbourhood the integrated squared modulus is uniformly bounded. No claim of exact support for the angular pieces is necessary.
+\end{proof}
+
+\bpage{A packet and all its images}
+\begin{proof}[Proof continued]
+Within the neighbourhood $\bar C_{s_j}\ge m_{s_j}^K-C\gamma$ by smoothness. These lower weights are nonpositive. Use $|f|^2\le kn+n^2$ as before and Lipschitz continuity of $m_s^K$. Adding the normal contribution gives
+\[
+ \operatorname{Var} X_W\ge
+    \big[\kappa_W-C'(\nu+\gamma)\big]J-O_{\nu,\gamma}(1).
+\]
+Let $J$ tend to infinity before reducing the two widths. This proves the lower bound even under a ceiling.
+
+For the converse fix a direction $s$ with all $gs$ distinct, and a point $a$ in the interior of $K$. Choose a regular cubic base $Q_b,P_b$ with $B_b=0$ and energy $E_b<E_0$. By compressing slightly, preserving the strict budget, take its inverse supports in $(1-r)K$ for some $0<r<1$. Write $D_b=P_b+k^2Q_b$. As in Proposition~\ref{prop:cancel}, choose a nonnegative cubic Schwartz function $H$ with inverse support inside $K/2$ and $D_bH\ge2|v_b|$. The convolution proof works unchanged since the local supremum inherits cubic symmetry.
+
+Take a nonzero nonnegative radial Schwartz function $\chi$ with inverse support inside $K/2$. For a large frequency $R$, put
+\[
+ s_g=gs,\quad a_g=ga,\quad
+ w_g(\mathbf k)=c_R R^{-9/4}\chi\big((\mathbf k-Rs_g)/\sqrt R\big),
+ \qquad w=\sum_g w_g.
+\]
+With $c_R>0$ to be chosen, define
+\begin{align*}
+ N_*&=k^2(D_b w^2+wH),&
+ V_*&=k^2\sum_g w_g\cos(a_g\cdot\mathbf k),\\
+ B&=-\sum_g(\mathbf k\cdot s_g)w_g\sin(a_g\cdot\mathbf k),\qquad&
+ Q&=Q_b+(N_*-V_*)/k^2,\qquad P=P_b+N_*+V_* .
+\end{align*}
+Here too the factor $k^2$ is cancelled at zero. The linear multiplier in $B$ has magnitude at most $k$ and equals $k$ on the central ray of its packet.
+\end{proof}
+
+\bpage{The cost and the uncertainty of the packets}
+\begin{proof}[Proof continued]
+The sums are real and invariant under signed permutations by reindexing. Each $w_g$ has inverse support inside $K/(2\sqrt R)$. Modulation translates this small set to $\pm a_g$. Thus the shifted terms and the products with $D_b,H$ have inverse support inside $K$ for all sufficiently large $R$. All changes decrease rapidly in frequency.
+
+The increments of $n$ and $v$ are $N_*$ and $V_*$. Each term in $V_*-ikB$ has modulus at most $k^2 w_g$. Hence
+\[
+ |V_*-ikB|^2+2|v_b V_*|
+    \le k^4 w^2+2|v_b|k^2 w\le D_b N_* .
+\]
+The determinant and positivity now follow as in Proposition~\ref{prop:cancel}. One may also set both $V_*$ and $B$ to zero with the same $N_*$.
+
+Choose $c_R$ to give $\int N_*\dd\sigma=E_0-E_b=:b$. The linear coefficient tends to zero by rapid decay of $H$. The quadratic coefficient tends to $|\mathcal G|\int\chi^2\dd\sigma>0$. To see this, substitute $\mathbf k=Rs_g+\sqrt R\,y$ in each diagonal integral at $c_R=1$. The factor $k^2 D_b/R^3$ tends to one with a fixed polynomial bound. In each cross integral the translated second bump tends to zero with a uniform bound since the directions are distinct. Thus $c_R$ tends to a positive constant.
+
+Set $p_g=k^2w_g$. The same substitutions, with any continuous angular factor $A$, give
+\[
+ \frac1R\int A(s_{\mathbf k})kn\,\dd\sigma
+    \longrightarrow \frac b{|\mathcal G|}\sum_g A(s_g),
+ \qquad \frac{\|p_g\|_2^2}{R}\longrightarrow \frac b{|\mathcal G|}.
+\]
+In particular $J/R\to b$. With $V_*=B=0$ the function $f$ is unchanged from the base, so $L=O(1)$. This realises the option $\bar A(s)$.
+\end{proof}
+
+\bpage{The displacement recorded by a packet}
+\begin{proof}[Conclusion of Theorem~\ref{thm:sharp}]
+For the modulated choice,
+\[
+ f(\mathbf k)=-\sum_g p_g(\mathbf k)e^{ia_g\cdot\mathbf k}+o_{L^2}(\sqrt R).
+\]
+Indeed $v_b$ has bounded norm and the missing factor $1-s_{\mathbf k}\cdot s_g$ in each sine term tends to zero in the preceding rescaling. The error in $L$ is $o(R)$ since the kernel is dominated by an integrable function of $z=\mathbf k-\mathbf l$ and the norms are $O(\sqrt R)$.
+
+Consider the term with packets $g,h$ in the two variables. For each fixed $z$, its inner integral after division by $R$ has integrand
+\[
+ R^{-1}p_g(\mathbf k)p_h(\mathbf k-z)
+  e^{i(a_h-a_g)\cdot\mathbf k-ia_h\cdot z}c_{s_{\mathbf k}}(z)
+\]
+against $\dd\sigma_{\mathbf k}$. Its integral in absolute value is bounded by $C_m(1+|z|)^{-m}$ for any $m$ by Cauchy--Schwarz. Use $\mathbf k=Rs_g+\sqrt R\,y$ again. If $h\ne g$, the second bump vanishes in the limit. If $h=g$, the phase is independent of $\mathbf k$. The weight tends to the same one as for $\|p_g\|_2^2/R$. For fixed $z$, domination follows from a polynomial times the first Schwartz bump. Thus the inner integral tends in the diagonal case to
+\[
+        \frac b{|\mathcal G|}\,e^{-ia_g\cdot z}c_{s_g}(z).
+\]
+The minus sign in the phase evaluates $C_{s_g}$ at $-a_g$ under our transform convention. Integrating in $z$ and summing therefore gives $L/R\to b\bar C_s(-a)$.
+
+Consequently the ratio approaches $\bar A(s)+\bar C_s(-a)$. The cube is centrally symmetric. Its interior is dense, as are directions with distinct images, since the exceptional directions lie in finitely many proper fixed subspaces. Continuity now gives the stated infimum.
+\end{proof}

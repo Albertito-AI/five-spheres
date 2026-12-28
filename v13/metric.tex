@@ -1,0 +1,86 @@
+\bpage{Which part of gravity is being evolved?}
+Let $\mathcal H=a'/a$ and $\mathcal L=\partial_t^2+2\mathcal H\partial_t-\Delta$. Write the spatial metric as $\gamma_{ij}=(\delta a)^2(\delta_{ij}+h_{ij})$. The tensor response has zero incoming perturbation and satisfies
+\[
+ \mathcal L h_{ij}=g_0\,\lambda(t)a(t)^{-2}
+              \mathbb P_{\TT} \mathsf T_{ij},\qquad
+ g_0=\frac{16\pi G}{\delta^2}.
+\]
+Here $\mathsf T$ is the centred flat improved stress of $\phi$. The projection is onto transverse, trace-free spatial tensors at each nonzero spatial frequency. The switch $\lambda$ is real, smooth and compactly supported in $(0,U)$. The tensor source is separately conserved on the background when extended by zero temporal components, since its spatial divergence and trace vanish. Switching the full stress by this rule would not in general preserve conservation.
+
+For normalisation see \cite[eqs.~(2)--(5)]{W}. The ordinary-time tensor equation has source $16\pi G$ times the mixed anisotropic stress. Changing to $t$ multiplies this source by $(\delta a)^2$. The state-dependent mixed stress scales by $(\delta a)^{-4}$. The resulting units are those of the displayed dimensionless equation. Our equation omits the change in matter caused by $h$ and the nonlocal response of the renormalised stress. A full stochastic gravity equation has additional terms \cite[pp.~9--11]{HRV}.
+
+The solution is used in weak form on compact transverse, trace-free tests. The homogeneous mode of the projection is immaterial on the tests below. Equivalently one can first project and propagate with spatial frequency cutoffs and pass to the limit on these tests. This definition does not require a spatially pointwise random tensor field.
+
+\feature{The following calculation measures a metric response. It is possible to perform it without assuming that the unprojected stress alone can satisfy all the other gravitational equations.}
+
+\bpage{A test for which the projection disappears}
+Let $F^{ij}$ be real, smooth, symmetric, compactly supported in one past and satisfy $\partial_iF^{ij}=0$ and $F^{ii}=0$, summing repeated indices. Put $Y_F=\int F^{ij}h_{ij}\dd t\,\dd^3x$. A coordinate change adds to the dimensionless spatial metric a symmetrised gradient and a term proportional to $\mathcal H$ times the identity. Integration by parts annihilates both. This is the elementary tensor case of compact gauge-invariant smearing \cite[eqs.~(3.1)--(3.6)]{FHH}.
+
+Write $G_{\rm adv}^*$ for the advanced solution operator of
+\[
+        \mathcal L^* u=\partial_t^2u-2\partial_t(\mathcal H u)-\Delta u
+\]
+with respect to $\dd t\,\dd^3x$. It vanishes to the future of the source. The effective weight is
+\[
+                   W^{ij}=\lambda a^{-2}G_{\rm adv}^* F^{ij}.
+\]
+It is smooth, compact and in the same past. The smooth hyperbolic equation has unit characteristic speed and the switch stays away from zero time. Trace and spatial derivatives commute with the propagator. Thus the projector on the source can be transferred to the test where it is the identity. For a compact divergence-free tensor in the lift the spatial integral of every component vanishes by integrating $\partial_l(x_i F^{lj})$. The same holds for $W$ and for its periodisation.
+
+The spatial improved stress differs from $:\!\partial_i\phi\partial_j\phi\!:$ by trace and double gradient terms, apart from centring. These vanish against $W$ by the two test conditions. Consequently
+\[
+           Y_F=g_0\,(X_W-\langle X_W\rangle),\qquad
+           X_W=\int W^{ij}{:}\partial_i\phi\partial_j\phi{:}\,\dd t\,\dd^3x .
+\]
+Periodising the lifted advanced solution gives the periodic one by uniqueness. All effective tests in the same past therefore have identical joint second moments on both spaces. For a Gaussian stochastic source the joint laws agree.
+
+\bpage{Five components of a gravitational receiver}
+Take a smooth nonnegative compact scalar weight $\psi$ of positive integral in the laboratory, and a nonnegative nonzero switch lying strictly earlier in time. Define $D_{ij}=-\Delta\delta_{ij}+\partial_i\partial_j$. For a constant real symmetric trace-free matrix $S$ use the test
+\[
+ F_S^{ij}=\left(D_{ik}D_{jl}-\tfrac12D_{ij}D_{kl}\right) S_{kl}\psi
+                       =:(\mathcal P_S\psi)^{ij}.
+\]
+The symbol of $D$ is $|z|^2I-zz^{\mathsf T}$. Its square is $|z|^2 D$ in symbol notation and its trace is $2|z|^2$. The test is therefore transverse and trace-free. Derivatives have not enlarged support. Write $Y_S=Y_{F_S}$.
+
+\begin{theorem}[A retarded metric measurement]\label{thm:receiver}
+With the fixed geometry and tests above, $G>0$, for every finite energy ceiling the following inequalities hold with common $c,C>0$ for all settings with $\tr(S^2)=1$. The estimates are
+\[
+       cJ-C\ \le\ g_0^{-2}\operatorname{Var}Y_S\ \le\ C(1+J).
+\]
+In particular
+\[
+  \boxed{\quad
+   \inf_{E\le C_{\square}+\epsilon}
+      \operatorname{Var}Y_S\asymp g_0^2\log(1/\epsilon)
+              \quad(\epsilon\downarrow0).\quad}
+\]
+Both spaces give the same answer for each preparation. In an orthonormal basis of the five-dimensional matrix space, every eigenvalue of the symmetrised covariance satisfies the same first pair of estimates, after division by $g_0^2$.
+\end{theorem}
+Each setting is a compact tensor average. Five independent settings concern five linear functionals of a field. They do not count the polarisations of a plane wave.
+
+\bpage{Proof that there is no blind direction}
+\begin{proof}
+Write $W_S=\mathcal P_S w$ with $w=\lambda a^{-2}G_{\rm adv}^*\psi$. The integral of $w$ is strictly positive. For the spatial integral the forward equation is $(a^2 h')'=a^2 f$, with kernel
+\[
+       K(t,v)=a(v)^2\int_v^t a(u)^{-2}\dd u\qquad (v<t).
+\]
+Its adjoint therefore pairs the positive mass of $\psi$ with each earlier time in the switch. This argument uses the scalar seed before spatial differentiation.
+
+For a unit direction $s$ and unit $z$ not parallel to $s$, let $r$ be the normalised projection of $s$ onto $z^\perp$ and $l$ the unit vector perpendicular to both. Contracting the polynomial symbol with $s$ twice gives
+\[
+  \tfrac12(1-(s\cdot z)^2)(r^{\mathsf T}Sr-l^{\mathsf T}Sl).
+\]
+For this to vanish for every $z\perp s$ the restriction of $S$ to $s^\perp$ must be the scalar $s^{\mathsf T}Ss$ times the identity. The trace condition makes that scalar zero. Tilting $z$ from any such direction towards $s$ now tests the mixed entry between $s$ and that direction. If all contractions vanish then $S=0$.
+
+The two opposite ray profiles defined on page~\pageref{sec:rays} have Fourier transforms with the same nonzero homogeneous term of degree four at the origin, namely this contraction at general frequency times $\int w$. A translation preserves that term. One profile cannot be a translated negative of the other. Thus $b_{W_S}(s)>0$ in Theorem~\ref{thm:rays}. Joint continuity and compactness give a positive minimum over all settings and directions. Apply that theorem with $\eta$ below half the minimum. The variational input gives both sides of the logarithmic law. Applying the first inequality to each unit linear combination gives the covariance assertion.
+\end{proof}
+
+\bpage{How the hypotheses can be tested}
+For a receiver aligned along a unit vector $e$, put $S=ee^{\mathsf T}-I/3$ before normalisation. The scalar matrix does not affect $\mathcal P_S$. In the plane $z\perp s$ with $|z|=1$, write $u=(e\cdot s)^2$. The contraction is $(u-(1-u)\cos^2\alpha)/2$ for an azimuth $\alpha$. Its mean square is
+\[
+                 \frac{19u^2-14u+3}{32}\ \ge\ \frac1{76}.
+\]
+This uses the circle means $1/2$ and $3/8$ of the second and fourth powers of a cosine. The minimum occurs at $7/19$. The plane has measure zero. The proof uses continuity near such directions, and the leading polynomial at small frequencies, to get positive norm. The displayed constant alone is not a variance coefficient.
+
+\fig{angles.pdf}{The left curve is the azimuthal average for a rank-one setting before normalisation. The right lines illustrate the two opposite paths in the ray integral. A time derivative in an early window can reverse one profile relative to the other.}
+
+For comparison, any smooth compact transverse, trace-free $W$ supported where $\lambda>0$ can be realised by the compact test $F=\mathcal L^*(a^2 W/\lambda)$, extending the quotient by zero outside that open set. This follows from uniqueness of the advanced solution. Such a receiver may overlap the switch. The example on page~\pageref{sec:cancel} belongs to this larger family if the switch and laboratory include the indicated compact support. Its failure of coercivity therefore has an operational counterpart.
