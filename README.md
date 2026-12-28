@@ -4,6 +4,8 @@
 
 ## Can Pressure Reveal a Hidden Universe? Lifetime observations, interacting fluids and the boundary of analyticity
 
+[Zenodo · 10.5281/zenodo.25714092](https://doi.org/10.5281/zenodo.25714092)
+
 **Version 15.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
 [25-page paper](v15/Five_Spheres_XV.pdf) · [Offline experiment](v15/Five_Spheres_XV_Lab.html) · [Mathematical source](v15/Five_Spheres_XV.tex) · [Numerical checks](v15/checks.txt)
