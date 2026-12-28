@@ -1,0 +1,116 @@
+\bpage{A bound on how quickly the expansion changes}
+\label{sec:ratecap}
+A model can keep $H$ finite at its endpoint while $\dot H$ diverges. A ceiling on the field density alone need not excise a neighbourhood of that endpoint. Consider an independently chosen condition $|\dot H|\le M$, $0<M<\infty$, in the comoving proper time of the model.
+
+\begin{proposition}[A regular cutoff]\label{prop:ratecap}
+The condition holds throughout the future precisely when
+\[
+ K\le K_M=\frac{M}{2}\left(\sqrt{1-d+\sigma^2 M^2}-\sigma M\right).
+\]
+Consequently the effective density ceiling is the smaller of any separate density bound and $B_M=3K_M/(8\pi G)$. The latter lies strictly below the fold.
+\end{proposition}
+\begin{proof}
+The expression $2Ka^{-4}/\sqrt{1-d-4\sigma Ka^{-4}}$ increases with $a^{-4}$. Its maximum is at the initial surface. There the inequality reduces to $4K^2+4\sigma M^2 K\le M^2(1-d)$. The nonnegative root is as stated, and at the root $1-d-4\sigma K_M=4K_M^2/M^2>0$.
+\end{proof}
+
+Keep $M$ and $\lambda$ fixed as $G\downarrow0$ with no tighter ceiling. Write $u(z)=\lambda+Mz^4/2$. Then $K_M=M/2-\sigma(M\lambda+M^2/2)+O(\sigma^2)$. Uniform expansion on the compact interval yields
+\[
+ T_{B_M}=\int_0^1\left[\frac{1}{\sqrt{u(z)}}-
+ \frac{\sigma}{2}\frac{u(z)^2-(M\lambda+M^2/2)z^4}{u(z)^{3/2}}\right]\dd z
+ +O(\sigma^2).
+\]
+Using Theorem~\ref{thm:sandwich} gives
+\[
+ \mathcal L(B_M)=2\int_0^1\frac{\dd z}{\sqrt{u(z)}}+
+       \left(\frac{16\pi C G}{3M}\right)^{1/4}+O(G^{3/4}).
+\]
+The limiting horizon is positive. The cost of preparing the state still enters at order $G^{1/4}$ even though the limiting rate of expansion is finite. The cutoff is imposed by hand. It cannot guarantee that the mean equation remains accurate for every microscopic state.
+
+\bpage{Is the least expensive spectrum compulsory?}
+\label{sec:rigidity}
+Two preparations may have very similar costs for very different reasons. We now ask what the sharp coefficient alone forces, without imposing a range condition or fixing the gravitational constants.
+
+Take any sequence of radial matches with $\delta_j/T_j\to0$ and $\delta_j^4\rho_{*,j}\to C$. Write
+\[
+ g_j(x)=\frac{\delta_j^4 h_j(\delta_j x)}{3c_*}
+       =\int_{\R}e^{iux}\dd\mu_j(u).
+\]
+Here $\mu_j$ puts equal shares of the scaled energy measure
+$\delta_j^4 k^2 n_j(k)\dd k/3$ at $u=\pm\delta_j k$ for $k>0$. It is even and positive, with mass tending to $C/(3c_*)=2\zeta(4)$.
+
+\begin{theorem}[Spectral rigidity]\label{thm:rigid}
+The measures $\mu_j$ converge weakly as finite measures to the same absolutely continuous measure for every such sequence. Its transform is the continuous even function
+\[
+ g(x)=
+ \begin{cases}
+ 2\zeta(4), & x=0,\\[2pt]
+ \displaystyle\sum_{n\in\mathbb Z\setminus\{0,-1\}}
+             \frac{n+1}{(|x|+n)^4},&0<|x|<1,\\[6pt]
+ -|x|^{-4},&|x|\ge1 .
+ \end{cases}
+\]
+The conclusion concerns the sum of the conjugate energies. It does not specify their division between the field and its momentum.
+\end{theorem}
+\begin{proof}[Proof, compactness]
+From any subsequence take a further one converging vaguely to a finite positive measure $\mu$ of mass at most $2\zeta(4)$, by bounded mass and separability of $C_0(\R)$. On $1<|x|<2T_j/\delta_j$ the shell identity gives $g_j(x)=\alpha_j-|x|^{-4}$ for a constant $\alpha_j$. Bounded mass bounds $g_j$ uniformly, so pass also to $\alpha_j\to\alpha$. Testing against smooth bumps gives distributional convergence to the continuous transform $g$ of $\mu$, since the Fourier transforms of the bumps vanish at infinity. Hence $g(x)=\alpha-|x|^{-4}$ for $|x|\ge1$.
+\end{proof}
+
+\bpage{Neither loss at infinity nor a hidden zero mode}
+\begin{proof}[Proof of Theorem~\ref{thm:rigid}, continued]
+The symmetric interval averages of $g$ tend to $\alpha$. Integrating $\sin(Ru)/(Ru)$ against $\mu$ and taking $R\to\infty$ identifies this limit as $\mu(\{0\})$. Remove that atom. The remaining positive measure has transform $g-\alpha$. Test it on $N$ consecutive integer sites with equal weights. This gives
+\[
+       g(0)-\alpha\ge 2\sum_{m=1}^{N-1}(1-m/N)m^{-4}.
+\]
+Letting $N$ grow forces $g(0)-\alpha\ge 2\zeta(4)$. All the mass is therefore retained, with $\alpha=0$. Vague convergence with convergence of total mass is weak convergence here, as one sees by cutting a bounded continuous test off outside a large compact set.
+
+\lead{Two translates determine the missing interval}
+Both $g$ and $xg(x)$ are integrable. Thus $\mu$ has a nonnegative continuously differentiable density $p(u)=(2\pi)^{-1}\int g(x)e^{-iux}\dd x$. Periodise $g$ and $xg(x)$ at period one. The sums converge locally uniformly by the tails. The first periodisation is zero at zero, since $g(0)=2\zeta(4)$. Its Fourier coefficients are $2\pi p(2\pi m)\ge0$. The Fej\'er means at zero converge to zero, forcing every such coefficient to vanish. These points are minima of $p$, so the coefficients $2\pi i p'(2\pi m)$ of the second periodisation vanish too. Both periodisations are identically zero by Fourier uniqueness.
+
+Subtract $x-1$ times the first identity from the second, obtaining
+\[
+                      \sum_{n\in\mathbb Z}(n+1)g(x+n)=0.
+\]
+For $0<x<1$ the term at $n=-1$ disappears and every term except $n=0,-1$ is prescribed by the tail. This proves the formula. The limiting measure is unique by Fourier inversion, so the initial sequence converges.
+\end{proof}
+The periodisation argument also appears in the fixed-range nonattainment proof of \cite{X}. Here the interval on which the tail is known grows with $j$. Without the mass argument, its limit could have retained a constant or lost energy at large momenta.
+
+\bpage{The price of limiting the mean frequency}
+\label{sec:tail}
+The series for $g$ can be differentiated termwise on $[0,1]$ from the interior, with uniform convergence of the differentiated sums. It gives
+\[
+ g'(0+)=-8\zeta(4),\qquad g'(1-)=4-8\zeta(4).
+\]
+Indeed the derivatives sum $-4(n+1)/(x+n)^5$ over $n\ne0,-1$. Evenness and the exterior derivative $g'(1+)=4$ give jumps of $8\zeta(4)$ at both unit endpoints and $-16\zeta(4)$ at zero. The ordinary second derivative is integrable on the complementary intervals. Taking the Fourier transform of the distributional second derivative, the integrable part vanishes at high frequency, leaving
+\[
+ p(u)=\frac{8\zeta(4)}{\pi}\frac{1-\cos u}{u^2}+o(|u|^{-2}),
+ \qquad
+ \mu\{|u|>R\}\sim\frac{16\zeta(4)}{\pi R}.
+\]
+The oscillatory part of the tail integral is $O(R^{-2})$ by integration by parts. Thus the limiting measure has infinite first absolute moment, although each regular preparation has finite moments.
+
+\begin{corollary}[Mean frequency cap]\label{cor:band}
+For every finite $M_1>0$ there exist $\eta,\epsilon>0$ such that all isotropic matches with $\delta/T<\eta$ and
+\[
+              \frac{\int_0^\infty (\delta k) k^2 n(k)\dd k}
+                   {\int_0^\infty k^2 n(k)\dd k}\le M_1
+\]
+satisfy $\rho_*\delta^4\ge C+\epsilon$.
+\end{corollary}
+\begin{proof}
+Otherwise choose a sequence with $\delta_j/T_j<1/j$ and scaled energy below $C+1/j$. Theorem~\ref{thm:sine} forces convergence to $C$. The cap bounds the first absolute moments of the measures in Theorem~\ref{thm:rigid}. Apply weak convergence to $\min(|u|,R)$ and then let $R$ increase. This contradicts the infinite limiting moment.
+\end{proof}
+
+\bpage{A corner which no regular spectrum possesses}
+\label{sec:corner}
+\fig{rigid.pdf}{The limiting transform and the slope of its secant from zero, $(g(0)-g(x))/x$ for $0<x<1$. The latter tends to $8\zeta(4)$ at zero. For each single regular even transform the corresponding limit is zero.}
+
+There is no conflict between convergence of the measures and divergence of their moments. The mass beyond any large fixed frequency is small in the limiting distribution. The first moment nevertheless grows without bound. An arbitrarily small fraction of the energy at large scaled frequency can matter for the validity of a restriction on preparation.
+
+\lead{A consequence for gravitating pairs}
+Impose the cap of Corollary~\ref{cor:band} at the actual gap and duration of each pair. If $Y_B\to\infty$, every such feasible length eventually satisfies
+\[
+                 L-2T_B\ge(1+\epsilon/C)^{1/4}r_B .
+\]
+Indeed $T(\rho_*)\ge T_B$. For $\delta/T(\rho_*)<\eta$ use the corollary and $\rho_*\le B$. In the remaining case $L-2T_B\ge\eta T_B$, which is eventually larger since $r_B/T_B\to0$. The argument uses neither dilation nor filling a deficit within the capped class. Either operation could require a fresh check of the cap.
+
+A bound on the mean frequency weighted by excess energy is a restriction on the state. It is much weaker than requiring every occupied mode to lie below a prescribed frequency. A restriction on the frequencies that a detector can read would change the experiment itself.

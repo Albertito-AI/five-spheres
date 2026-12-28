@@ -1,29 +1,25 @@
 # Five Spheres and the Weight of Light
 
-## Five Spheres X
+## Five Spheres XI
 
-## What Does It Cost to Hide a Universe? Finite correlations, gravitating matter and the shape of space
+## Can the Universe Afford to Hide Itself? Self-consistent horizons, spectral rigidity and cubic symmetry
 
-[Zenodo · 10.5281/zenodo.25705648](https://doi.org/10.5281/zenodo.25705648)
+**Version 11.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
-**Version 10.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
+[36-page paper](v11/Five_Spheres_XI.pdf) · [Offline experiment](v11/Five_Spheres_XI_Lab.html) · [Mathematical source](v11/Five_Spheres_XI.tex) · [Numerical checks](v11/checks.txt)
 
-[32-page paper](v10/Five_Spheres_X.pdf) · [Offline experiment](v10/Five_Spheres_X_Lab.html) · [Mathematical source](v10/Five_Spheres_X.tex) · [Numerical checks](v10/checks.txt)
+What if the field changes the horizon it must hide? For a free conformal scalar on the specified regular expanding branch the paper proves a strictly decreasing threshold for the period of a cubic space at a given density ceiling. It proves a positive cost at every finite period, derives the limiting radial energy distribution and shows that bounding its mean scaled frequency forces a strict penalty.
 
-How much excess energy must a quantum field carry for a cubic space to agree with its infinite cover throughout each individual past?
+The cubic construction is the key test of the assumptions. Symmetry under signed permutations keeps the mean stress isotropic and permits a strictly lower leading cost than a rotationally invariant state. This is a nonconstructive existence proof. The amount saved and the exact cubic optimum are unknown. The model is not an estimate of the size of the physical universe.
 
-For an ordinary periodic conformal scalar with a homogeneous isotropic cover in the stated class, the infimum of cover energy density times the fourth power of the gap tends to π²/30 as the gap divided by conformal duration tends to zero. This coefficient is approached under the quantum uncertainty constraint. The fixed-range infimum is unattained by regular states.
-
-The paper also gives a trichotomy for plane-symmetric gravitating dust with a saturating response, a test for the mean gravitational equation, and two cylinders with equal mean stress and distinct stress correlations. These are separate models. The field calculation requires no statement about the observed size of our universe.
-
-Vemprala, [Hexagon 2612.09744v1](https://hexagonmath.org/pdf/2612.09744v1), already treats matching pure states, a fourth-power order estimate and a semiclassical model. See the paper for the exact distinctions and for the earlier scalar approximation results.
+The [Vemprala preprint](https://hexagonmath.org/pdf/2612.09744v1#page=1) gives earlier matching, fourth-power bounds and a self-consistent example. The radial finite-range construction in Five Spheres X is an input. See the paper for dependencies and scope. The lab distinguishes the necessary and sufficient radial bounds.
 
 ## Reproduction
 
-Open the [version directory](v10/) for the full source. Open the HTML file locally. The numerical code runs separately and requires Python 3.12 and the versions in requirements.txt. The build also needs pdfLaTeX with the packages in style.tex. Run from the version directory in a fresh environment.
+Open the [version directory](v11/) for the full source. Open the HTML file locally. The numerical code runs separately and requires Python 3.12 and the versions in requirements.txt. The build also needs pdfLaTeX with the packages in style.tex. Run from the version directory in a fresh environment.
 
 ```sh
-cd v10
+cd v11
 sha256sum -c SHA256SUMS
 python3 -m pip install -r requirements.txt
 sh build.sh
@@ -33,9 +29,8 @@ Check the supplied files before rebuilding. Platform differences can affect PDF 
 
 ## Earlier edition
 
-[Five Spheres IX · Version 9.0](https://doi.org/10.5281/zenodo.25704376) · [Original source tree](https://github.com/Albertito-AI/five-spheres/tree/8e096783ea5665e6f66d1c309348a427f4f59752)
+[Five Spheres X](https://doi.org/10.5281/zenodo.25705648) · [Source at the previous revision](https://github.com/Albertito-AI/five-spheres/tree/54c28891c87ab7583f03ef8892e415f0c431b413)
 
-OpenAI Codex assisted with research, derivations, writing, illustrations, code and internal adversarial review. This working paper has not been independently peer reviewed. No historical priority is asserted.
+OpenAI Codex assisted with research, derivations, writing, computation, graphics and internal adversarial review. Some reviewers also helped develop the arguments. This working paper has not received independent journal review. Priority remains open.
 
-[CC BY 4.0 for text and figures](LICENSE-CONTENT.md) · [MIT for code](LICENSE)
-
+[CC BY 4.0 for original text and illustrations](v11/LICENSE-CONTENT.md) · [MIT for software](v11/LICENSE)

@@ -1,0 +1,251 @@
+\bpage{A finite test with two sine waves}
+\label{sec:tapertest}
+Suppose $0<\delta=L-2T<2T$. A constant $a_*$ is left undetermined on the shell. A test which suppresses that constant by subtracting two lower bounds would be invalid. We can instead average two positive tests, with weights chosen to remove it.
+
+\begin{theorem}[Two sine waves]\label{thm:sine}
+Let $N\ge2$ be an integer with $(N-1)\delta\le 2T$. Write $\theta=\pi/(N+1)$, and for $p=1,2$ take the unit vectors
+\[
+ v^{(p)}_i=\sqrt{2/(N+1)}\sin(ip\theta),\quad 1\le i\le N,
+ \qquad A^{(p)}_j=\sum_{i\in\mathbb Z}v^{(p)}_i v^{(p)}_{i+j},
+\]
+extending by zero. Set $m=(\sum_i v^{(1)}_i)^2$, $w_1=1/m$, $w_2=1-w_1$. Then
+\[
+ \rho_*\delta^4\ge S_N:=\frac{3}{\pi^2}\sum_{j=1}^{N-1}
+       \frac{w_1 A^{(1)}_j+w_2 A^{(2)}_j}{j^4}
+       \ge C-\frac{\pi^2}{(N+1)^2}.
+\]
+Independently, $\rho_*\delta^4\ge\sqrt3/\pi^2$ throughout this open range of gaps.
+\end{theorem}
+\begin{proof}
+The first vector has strictly positive entries, so $m>1$. Reflection gives $\sum_i v^{(2)}_i=0$. For either unit vector $v$, positivity of $h$ gives
+\[
+ 0\le \rho_* +a_*\big[(\textstyle\sum_i v_i)^2-1\big]
+          -\frac{6c_*}{\delta^4}\sum_{j=1}^{N-1}\frac{\sum_i v_i v_{i+j}}{j^4}.
+\]
+The weighted squared sums average to one. The displayed tests therefore give the first inequality. To bound the loss, let $\tau$ translate a sequence by one step. For $j\ge1$,
+\[
+ 1-A_j^{(p)}=\tfrac12\|v^{(p)}-\tau^j v^{(p)}\|_2^2
+ \le j^2(1-\cos(p\theta))\le 2 j^2\theta^2 .
+\]
+Here $A^{(p)}_1=\cos(p\theta)$ follows from the sine recurrence with zero boundary values. The estimate covers even the discarded tail $j\ge N$. Sum it against $6c_*j^{-4}$, using $6c_*\zeta(4)=C$ and $\zeta(2)=\pi^2/6$. This proves the second inequality.
+\end{proof}
+
+\bpage{What a short shell still tells us}
+\begin{proof}[The independent estimate in Theorem~\ref{thm:sine}]
+The two transforms of the same nonnegative measure of mass $\rho_*$ obey
+\[
+ D(\delta)-h(\delta)=4c_*\delta^{-4}.
+\]
+This identity samples the shell edge by smoothness. The integrand of the difference is $\sin x/x-\cos x$, with $x=k\delta$. Up to $x=\sqrt3$ it equals $\int_0^1 tx\sin(tx)\dd t\le x^2/3$. Beyond that point its modulus is at most $\sqrt{1+x^{-2}}\le 2/\sqrt3$. Integration proves the assertion.
+\end{proof}
+
+\lead{Where the quadratic error comes from}
+For $1\le j<N$ summing the product of two sines gives
+\[
+ A^{(p)}_j=\frac{(N+1-j)\cos(jp\theta)+\sin(jp\theta)\cot(p\theta)}{N+1}.
+\]
+Since $m=2\cot^2(\theta/2)/(N+1)\to\infty$, for fixed $j$ the weighted deficit multiplied by $(N+1)^2$ tends to $2\pi^2 j^2$. The preceding summable bound after division by $j^4$ yields
+\[
+                    (N+1)^2(C-S_N)\longrightarrow\pi^2 .
+\]
+Thus the quadratic order is exact for this test. It need not be the order of the actual error in the least possible energy. Relative to the equal-amplitude test in \cite{X}, tapering both vectors at the ends controls the cost of truncation.
+
+\lead{Beyond the shell}
+Once $L\ge4T$, a shortest translation supplies no open shell of overlapping offsets. It is tempting to suppose that a sufficiently large but finite cell could then be concealed at arbitrarily small cost. A different obstruction survives. It involves overlapping laboratories strung along a loop, even though no single laboratory contains that loop.
+
+Vemprala's cyclicity theorem \cite[Theorem 4.1]{V} uses the compatibility of maps on overlaps to exclude exact matching for cyclic states. Merely excluding the vacuum would leave open a sequence of positive energies tending to zero. For this we need a quantitative continuity statement. It must tolerate large fluctuations of the field at very low frequency.
+
+\bpage{A dense set of tests insensitive to soft modes}
+\label{sec:soft}
+Use complex Cauchy tests $u=(f,g)$, meaning a field smearing and a momentum smearing. They are complex linear combinations of real observables. Use the positive two-point form, including the commutator, and denote its seminorm by $p(u)$. In the flat vacuum the norm is $p_0(u)=\|Z(u)\|_{L^2(\dd\mu)}$, where
+\[
+ Z(u)=\frac{\widehat f}{\sqrt{2k}}+i\sqrt{\frac k2}\widehat g,
+ \qquad \dd\mu=\frac{\dd^3\mathbf k}{(2\pi)^3}.
+\]
+Restrict to $f=-\Delta b$ with $b,g$ smooth of compact support. Write $W_u=(|\widehat f|/k+|\widehat g|)^2$ and
+\[
+ e_u(y)=\left[2y\|W_u\|_\infty+
+           \sqrt y\left(\int k W_u^2\dd\mu\right)^{1/2}\right]^{1/2}.
+\]
+
+\begin{lemma}\label{lem:soft}
+In the homogeneous cover, $|p(u)-p_0(u)|\le e_u(\rho_*)$. The vectors $Z(u)$ with both $b,g$ supported in any prescribed open ball are dense in the complex one-particle space.
+\end{lemma}
+\begin{proof}
+Write $J$ for the real symmetric mixed density, $d_k=(P-k^2Q)/2$. Uncertainty gives $d_k^2+k^2J^2\le kn+n^2$. In the coordinates $(\widehat f/k,\widehat g)$ the difference of the two forms has diagonal entries $n\mp d_k$ and off-diagonal entries $kJ$. Each has modulus at most $2n+\sqrt{kn}$. Integrating against $W_u$ and applying Cauchy--Schwarz gives the squared-norm difference bound $e_u(\rho_*)^2$. Taking square roots proves the claim.
+
+For a vector $\psi$ orthogonal to all the local tests, put $v=\mathcal F^{-1}(\sqrt k\,\psi)\in H^{-1/2}(\R^3)$. Varying $g$ and $b$ gives $v=0$ and $(-\Delta)^{1/2}v=0$ in the ball. Fractional uniqueness \cite[Theorem 1.2]{GSU} gives $v=0$ everywhere. Indeed the harmonic extension with multiplier $e^{-sk}$ has both boundary traces zero there, the second being its normal derivative. Extending by zero across that patch gives a distributionally harmonic function by integration by parts with the distributional traces. Harmonic analyticity forces vanishing throughout the upper half-space. Hence $\psi=0$ almost everywhere.
+\end{proof}
+
+\bpage{A positive cost for every finite circumference}
+\label{sec:loop}
+\begin{theorem}[A finite chain of local tests]\label{thm:loop}
+For each fixed $T>0$ and $2T<L<\infty$ there is $b(T,L)>0$ such that every matching pair has $\rho_*\ge b(T,L)$. The bound uses no range assumption.
+\end{theorem}
+\begin{proof}
+Choose a shortest translation $\ell$. Take a chain $U_0,\ldots,U_m$ of open balls of common radius less than $T$ along the segment from zero to $\ell$, with $U_m=U_0+\ell$ and adjacent balls overlapping. Take $m\ge1$. Let $u_0=(0,g)$ with nonzero smooth $g$ supported compactly inside $U_0$. Set $u_{m+1}$ equal to its translate by $\ell$. Then $D_0=p_0(u_{m+1}-u_0)>0$ by the continuous momentum measure.
+
+For $1\le j\le m$, choose $u_j$ from Lemma~\ref{lem:soft} in a ball inside $U_{j-1}\cap U_j$, with $p_0(u_j-u_0)<\eps$, where $2m\eps<D_0$. Put $z_j=u_{j+1}-u_j$, $0\le j\le m$. Each $z_j$ is supported inside $U_j$. Hence
+\[
+ D_1:=p_0(z_m)-\sum_{j=0}^{m-1}p_0(z_j)>D_0-2m\eps>0.
+\]
+Downstairs the sum of all projected $z_j$ vanishes by periodicity. The triangle inequality therefore gives the reverse weak inequality for their quotient seminorms. Each of those equals its cover counterpart by local matching. Consequently
+\[
+                       D_1\le\sum_{j=0}^m e_{z_j}(\rho_*) .
+\]
+The right side increases continuously from zero to infinity. Its unique positive crossing of $D_1$ is an admissible $b(T,L)$.
+\end{proof}
+The same proof permits mismatches whose sum in the tested seminorms is below $D_1$, by subtracting that sum from the left side. The constant depends on the actual approximants, which may be ill conditioned. No rate in $L$ or claim that one laboratory can implement the chain follows. Global positivity of the quotient state supplies the triangle inequality.
+
+\bpage{One dimensionless function for all horizons}
+\label{sec:profile}
+First hold the conformal duration at one, without a gravitational equation. Let $f(Y)$ be the infimum of cubic periods for which some matching isotropic-cover pair has energy density at most $Y>0$. Use the regular class above throughout. This definition allows mixed states and imposes no range constraint.
+
+\begin{proposition}[Scale comparison]\label{prop:profile}
+The feasible periods contain $(f(Y),\infty)$ and lie in $[f(Y),\infty)$. Moreover
+\[
+ 2<f(Y)\le2+(C/Y)^{1/4},\qquad
+ 1\le\frac{f(Y_1)}{f(Y_2)}\le (Y_2/Y_1)^{1/4}
+                 \quad(0<Y_1\le Y_2).
+\]
+In particular $f$ is continuous, tends to infinity at zero and tends to two at infinity.
+\end{proposition}
+\begin{proof}
+Dilation by $s\ge1$ multiplies period and duration by $s$ and density by $s^{-4}$. Restrict the resulting free evolution to duration one. This proves upward closure, and taking $s=(Y_2/Y_1)^{1/4}$ gives the upper ratio bound. The lower ratio follows by inclusion. The finite-range designs give the stated upper length. The obstruction at and below two, followed by Theorem~\ref{thm:sine} for gaps tending to zero, yields strict separation from two at finite $Y$.
+
+The ratios give continuity. If $f$ stayed bounded as $Y\downarrow0$, a single finite period strictly above this bound would be feasible at arbitrarily small densities, contrary to Theorem~\ref{thm:loop}. The upper length gives the other limit.
+\end{proof}
+
+\lead{Filling a density deficit}
+For any feasible period $x>2$, add to both states independent classical Gaussian momentum noise with cover density $t|\widehat b|^2$, where $t\ge0$ and $b$ is a nonzero real radial smooth bump of support radius less than $(x-2)/2$. Use its periodised covariance downstairs. No image enters a matched initial ball. The added smooth form preserves positivity and raises the density by $t\int |\widehat b|^2\dd\mu/2$. Thus any feasible pair can spend exactly the ceiling, without assuming that the original pair came from periodisation.
+
+\bpage{The horizon and the budget move together}
+\label{sec:frontier}
+Return to the lower branch with $0<d=4\sigma\lambda<1$. The fold density is $\rho_{\rm f}=135(1-d)/(4G^2)$. Write $B\in(0,\rho_{\rm f}]$ for the effective upper density, with equality of the actual density to the fold always excluded. Let $K_B=8\pi GB/3$, $T_B=T(B)$ by continuous extension at the fold, and $Y_B=B T_B^4$. Let $\mathcal L(B)$ denote the infimum of feasible initial periods at this budget, with the mean equation imposed.
+
+\begin{theorem}[Moving frontier]\label{thm:frontier}
+On this interval
+\[
+ \boxed{\displaystyle\mathcal L(B)=T_B f(Y_B)>2T_B.}
+\]
+The frontier is continuous and strictly decreasing from infinity to a positive limit. Every length above it works, every length below it fails. Equality requires the actual density to equal $B$ and hence fails at the fold or any excluded ceiling.
+\end{theorem}
+\begin{proof}
+At a fixed regular density $y$, rescaling to unit duration makes the budget $yT_y^4$. Conversely rescale a unit-duration pair back, filling its density to the budget first. The mean source is then precisely the prescribed one. Thus the fixed-density infimum is $T_y f(yT_y^4)$.
+
+Write $X_-(u)=(1-\sqrt{1-4\sigma u})/(2\sigma)$. Although $T_B$ decreases strictly, the scaled budget increases strictly, since
+\[
+  Y_B=\frac{3}{8\pi G}
+     \left(\int_0^{K_B^{1/4}}
+     \frac{\dd x}{\sqrt{X_-(\lambda+x^4)}}\right)^4.
+\]
+This is the substitution $x=K_B^{1/4}/a$. The integrand is continuous up to the fold and strictly positive. Hence the product $T_B f(Y_B)$ decreases strictly and is continuous, also at the upper endpoint. At zero $T_B$ has a positive finite limit and $Y_B\to0$. Proposition~\ref{prop:profile} now proves the claims by taking the infimum over regular densities.
+\end{proof}
+No assertion of attainment at an included ceiling is needed. For each $L>\mathcal L(\rho_{\rm f})$ the inverse function gives a unique critical budget in the open branch.
+
+\bpage{How much can longer correlations save?}
+\label{sec:sandwich}
+Let $r_B=(C/B)^{1/4}$. The finite-range design achieves every length above $2T_B+r_B$ by taking a regular density sufficiently close to $B$. We can measure the possible saving from allowing arbitrary correlations.
+
+\begin{theorem}[A two-sided estimate]\label{thm:sandwich}
+Write $\Delta_B=\mathcal L(B)-2T_B$. If $r_B<2T_B$, take $N=1+\lfloor 2T_B/r_B\rfloor$. Then
+\[
+  r_B\left(\frac{\max\{S_N,\sqrt3/\pi^2\}}{C}\right)^{1/4}
+          \le\Delta_B\le r_B .
+\]
+In particular as $Y_B\to\infty$,
+\[
+      0\le r_B-\Delta_B=O(r_B^3/T_B^2).
+\]
+\end{theorem}
+\begin{proof}
+Use the fixed-duration formulation $T_B f(Y_B)$, even at a fold where it is only a limiting problem. If $\Delta_B<r_B$, take feasible gaps below $r_B$ converging to $\Delta_B$ in that problem. The same $N$ fits all of them. Apply Theorem~\ref{thm:sine}, then pass to the limit. If $\Delta_B=r_B$ the inequality follows directly from $S_N\le C$. The error estimate uses $N+1>2T_B/r_B$ and $r_B/T_B=(C/Y_B)^{1/4}$.
+\end{proof}
+
+\lead{The scale of the conclusion}
+At fixed $G$ and $\lambda$ there is no limit of arbitrarily large $Y_B$ on this branch. One must vary the model. For example, keep the added initial source $K_B>0$ and $\lambda>0$ fixed while $G\downarrow0$. Then $B=3K_B/(8\pi G)$ and
+\[
+ \mathcal L(B)=2\int_0^1\frac{\dd z}{\sqrt{\lambda+K_B z^4}}
+             +\left(\frac{8\pi C G}{3K_B}\right)^{1/4}+O(G^{3/4}).
+\]
+Indeed $X_-(u)=u+O(G)$ uniformly on this compact positive interval. The effect of that replacement is smaller than the uncertainty in the estimated length. The large-density limit at a fixed fraction of the branch has a different ordering of terms.
+
+\bpage{A uniform expansion up to the fold}
+\label{sec:uniform}
+Let $q=4\sigma K_B=4G^2 B/135$ and $d\downarrow0$, with $q_0\le q\le1-d$ for a fixed $q_0>0$. Define
+\[
+ \Phi(u)=\sqrt{\frac{1+\sqrt{1-u}}{2}},\quad
+ A=\int_0^\infty\frac{\dd x}{\sqrt{1+x^4}},\quad
+ J(q)=\int_0^1\frac{1-\Phi(qz^4)}{z^2}\dd z .
+\]
+Set $F(q)=q^{-1/4}(1+J(q))$ and $P_0=\pi/2^{1/4}$. Then the full isotropic frontier satisfies
+\begin{equation}\label{eq:foldexp}
+ \frac{\mathcal L(B)}{4\sqrt\sigma}
+  = A(qd)^{-1/4}+q^{-1/4}\big[P_0-F(q)\big]+O(d^{1/2}).
+\end{equation}
+The constants can depend on $q_0$. This includes the limiting length as the branch ends.
+
+\begin{proof}
+The conformal integral reads
+\[
+ \frac{T_B}{2\sqrt\sigma}
+    =\int_0^1 \frac{\Phi(d+qz^4)}{\sqrt{d+qz^4}}\dd z .
+\]
+Replace $\Phi$ by one. Extending the integral to infinity gives $A(qd)^{-1/4}$ and the removed tail is $q^{-1/2}+O(d)$ by comparison with $q^{-1/2}z^{-2}$ on $[1,\infty)$.
+
+For the correction put $j(u)=(1-\Phi(u))/\sqrt u$ and $j(0)=0$. On $(0,1)$ rationalisation gives
+\[
+ |j'(u)|\le c\big(u^{-1/2}+(1-u)^{-1/2}\big)
+\]
+for an absolute $c$. Shifting the argument $qz^4$ by $d$ in its integral costs $O(d^{3/4})$. Indeed, for $0<s<d$ the integral in $z$ of $(qz^4+s)^{-1/2}$ is at most $A(qs)^{-1/4}$, and that of $(1-qz^4-s)^{-1/2}$ is bounded by $q_0^{-1/2}\int_0^1(1-z^4)^{-1/2}\dd z$. Integrate these bounds in $s$. This avoids a Taylor expansion at the branch singularity.
+\end{proof}
+
+\bpage{The sign of the first correction}
+\begin{proof}[Completion of the expansion]
+At zero shift the correction to subtract is $J(q)/\sqrt q$. Consequently
+\[
+ \frac{T_B}{2\sqrt\sigma}=A(qd)^{-1/4}-q^{-1/4}F(q)+O(d^{3/4}).
+\]
+Direct substitution gives $r_B/(4\sqrt\sigma)=P_0 q^{-1/4}$, so $r_B/T_B=O(d^{1/4})$. Theorem~\ref{thm:sandwich} contributes an error of order $d^{1/2}$ in the normalisation of \eqref{eq:foldexp}. This proves the formula.
+\end{proof}
+
+For a comparison define $L_0=4\sqrt\sigma A(qd)^{-1/4}$. This uses the classical integral extended beyond the actual initial surface to $z=1/a=\infty$. It is a mathematical reference length. No continuation of the chosen semiclassical branch to those times is implied.
+
+\begin{corollary}[A change of sign]\label{cor:crossing}
+There is a unique $q_\circ\in(0,1)$ with $F(q_\circ)=P_0$. If $q$ tends to a positive limit below $q_\circ$, the frontier eventually lies below $L_0$. For a limit above $q_\circ$ it lies above $L_0$.
+\end{corollary}
+\begin{proof}
+Substitute $t=q^{1/4}z$ to obtain
+\[
+ F(q)=q^{-1/4}+\int_0^{q^{1/4}}\frac{1-\Phi(t^4)}{t^2}\dd t,
+ \qquad F'(q)=-\frac{\Phi(q)}{4q^{5/4}}.
+\]
+The function diverges at zero. Since $1-\Phi(u)\le u/2$, $F(1)\le7/6<P_0$. Strict decrease and \eqref{eq:foldexp} prove the assertion.
+\end{proof}
+
+Numerically $q_\circ\simeq0.020603$. Its interpretation depends on the reference. Against the actual twice-horizon $2T_B$, the correction is always positive. Against $L_0$, the cost of the correlations competes with the amount removed by the finite initial surface and the modified expansion. At $q=q_\circ$ the displayed order cancels. A one-sided refinement can still decide the sign there.
+
+\bpage{The transition at a finite value of the coupling}
+\label{sec:finitecross}
+At fixed $G,\lambda$ vary $q$ through the budget $B$ and set
+\[
+ R_d(q)=\frac{q^{1/4}}{4\sqrt\sigma}(\mathcal L(B)-L_0).
+\]
+This is continuous and nondecreasing. Indeed $q^{1/4}L_0$ is constant, while $q^{1/4}\mathcal L(B)$ is proportional to $Y_B^{1/4} f(Y_B)$, nondecreasing by Proposition~\ref{prop:profile} and Theorem~\ref{thm:frontier}. Thus a change of sign cannot be undone by increasing the budget further.
+
+\begin{theorem}[Location of the transition]\label{thm:transition}
+For sufficiently small $d>0$ the zero set of $R_d$ is a nonempty closed interval $[q_-(d),q_+(d)]$, possibly a point. There are fixed $c_1,c_2>0$ with
+\[
+ q_\circ+c_1d^{3/4}\le q_-(d)\le q_+(d)\le q_\circ+c_2d^{1/2}.
+\]
+\end{theorem}
+\begin{proof}
+Fix a compact interval $[a,b]\subset(0,1)$ containing $q_\circ$ in its interior. The expansion gives opposite signs at $a,b$ for small $d$, and $R_d=P_0-F+O(\sqrt d)$ there. Since $-F'$ has a strictly positive minimum there, every zero lies within $O(\sqrt d)$ of $q_\circ$.
+
+For the direction of displacement use $\mathcal L(B)\le2T_B+r_B$ directly. In the proof of \eqref{eq:foldexp} the reduction in the removed tail is at most $d/(10a^{3/2})$, by integrating $d/(2a^{3/2}z^6)$ from one to infinity. But
+\[
+ j(u)=\frac{\sqrt u}{2(1+\sqrt{1-u})(1+\Phi(u))},
+ \qquad j'(u)\ge\frac1{16\sqrt u}.
+\]
+For $0<s<d$ restrict the shift derivative integral to $0<z<s^{1/4}$. There $s+qz^4\le2s$, so the increase in the subtracted correction is at least $\int_0^d s^{1/4}/(16\sqrt{2s})\dd s=d^{3/4}/(12\sqrt2)$. Consequently $R_d\le P_0-F-c_3d^{3/4}$ uniformly on $[a,b]$ for some $c_3>0$ and sufficiently small $d$. Boundedness of $-F'$ there proves the lower displacement bound.
+\end{proof}

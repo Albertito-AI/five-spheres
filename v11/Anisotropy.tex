@@ -1,0 +1,245 @@
+\bpage{What survives if the sky has preferred axes?}
+\label{sec:axial}
+A homogeneous quantum state can respect the rotations of a cube while assigning different correlations to a face normal and a body diagonal. Its mean pressure is still isotropic. The distinction matters to the price of agreement.
+
+Write $D(x)$ for the inverse Fourier transform of the excess energy density in momentum space. We use $x\in\R^3$, $c_*=1/(2\pi^2)$, and
+\[
+ A(x)=D(x)-c_*|x|^{-4}\quad(x\ne0),\qquad
+ D(x)=\int\cos(k\cdot x)\,\dd\mu(k),\quad\mu(\R^3)=\rho_* .
+\]
+Here $\mu$ is the positive even excess spectral measure. The same formula follows from the canonical inequality for homogeneous parity invariant data without rotational symmetry. The ordinary periodic identification along $Le_1$ and local agreement imply, for $\delta=L-2T$ and $0<\delta<2T$,
+\begin{equation}\label{eq:axial}
+ D(se_1)-D((L-s)e_1)=c_*\{s^{-4}-(L-s)^{-4}\},
+ \qquad \delta\le s\le 2T.
+\end{equation}
+The endpoints follow by continuity. For either interior offset, its two representatives have length less than $2T$, so their full kernels agree. No ring of rotated offsets has been assumed.
+
+At $s=\delta$, the estimate $|D|\le\rho_*$ immediately gives
+\[
+ \rho_*\delta^4\ge \tfrac12c_*\{1-(\delta/(2T))^4\}.
+\]
+It sacrifices information. The two cosines which produce each difference have phases tied to the phases of all the other differences.
+
+\begin{theorem}[Axial obstruction]\label{thm:axial}
+Under these assumptions, along every family with $\delta/T\to0$,
+\[
+ \liminf \rho_*\delta^4\ \ge\ c_*\,\kappa,\qquad
+ \kappa=\frac{8}{\pi^2}\int_0^\infty
+              \arctan^2(e^{-t/2})\,\frac{t^3}{6}\,\dd t
+       \simeq 0.780914 .
+\]
+\end{theorem}
+The coefficient is optimal for the polynomial tests specified below. The optimal physical coefficient in this generality is unknown.
+
+\bpage{A parabola in the phase plane}
+\begin{proof}[Proof of Theorem~\ref{thm:axial}]
+Let $p(z)=\sum_{m=1}^M a_m z^m$ have real coefficients with
+\[
+            \Re p(z)+|p(z)|\le1\quad (|z|=1).
+\]
+If $M\delta\le2T$, multiply \eqref{eq:axial} at $s=m\delta$ by $a_m$ and sum. At each frequency the resulting test is
+$\Re[(1-e^{-iLk_1})p(e^{i\delta k_1})]\le1$. Thus
+\begin{equation}\label{eq:axialfinite}
+ \rho_*\delta^4\ge c_*\sum_{m=1}^M a_m
+     \left(m^{-4}-\frac{\delta^4}{(L-m\delta)^4}\right).
+\end{equation}
+First take the lower limit with the polynomial fixed. The remaining sum is
+\[
+       \sum a_m m^{-4}=\int_0^\infty p(e^{-t})\,\frac{t^3}{6}\,\dd t .
+\]
+The conformal map from the unit disc onto $\{\Re w+|w|<1\}$ fixing zero with positive derivative is
+\[
+             F(z)=\frac{8}{\pi^2}(\arctan\sqrt z)^2 .
+\]
+Indeed $\arctan$ maps the disc bijectively onto $|\Re u|<\pi/4$ by the tangent formula. Squaring identifies precisely opposite points, and $\Re(u^2)+|u^2|=2(\Re u)^2$. The power series removes the ambiguity at zero. By convexity the polynomial takes interior values in this domain. Schwarz's lemma applied to $F^{-1}\circ p$ gives $p(r)\le F(r)$ on $0<r<1$, using reality and monotonicity there.
+
+For $0<b<1$, $F(bz)$ maps the closed disc strictly inside the domain. Its Taylor polynomials converge uniformly there and eventually satisfy the test. For fixed $b$ the series is absolutely summable, so we may integrate term by term. Then let $b\uparrow1$ by monotone convergence. This gives exactly $\kappa$ and proves optimality for the stated class.
+\end{proof}
+The relaxation lets the phase $Lk_1$ vary freely when bounding the test. It does not impose the other two lattice directions or full matrix positivity.
+
+\bpage{The freedom in the corners}
+\label{sec:discount}
+In the construction by images, a ball is more than is required. If all initial covariance kernels are supported in
+\[
+                       [-\delta,\delta]^3 ,
+\]
+then every nontrivial translate of a separation of length less than $2T$ has at least one component of modulus greater than $\delta$. Thus every image other than the identity disappears on the lifted initial balls. Propagation gives equality of the local states on all the stipulated pasts. We may use the corners of the cube even though they lie outside the ball.
+
+Let $C_{\square}$ be the infimum of $\rho_*\delta^4$ in this construction, for one real scalar, regular homogeneous Gaussian data invariant under signed permutations, with continuous Fourier densities, zero mixed covariance, pointwise uncertainty and rapid ultraviolet approach to vacuum. Require both Cauchy kernels to have the displayed support. Dilation makes the number independent of $\delta$.
+
+\begin{theorem}[Strict gain from cubic symmetry]\label{thm:cubicaldiscount}
+Put $|j|^2=j_1^2+j_2^2+j_3^2$. Then
+\[
+  -c_*\sum_{j\in\mathbb Z^3\setminus\{0\}}
+       \frac{(-1)^{j_1+j_2+j_3}}{|j|^4}
+      \ \le\ C_{\square}\ <\ \frac{\pi^2}{30}.
+\]
+Every strictly larger value than $C_{\square}$ is attainable in this class.
+\end{theorem}
+\begin{proof}[Lower bound]
+At every nonzero $\delta j$ the full energy kernel vanishes, including at boundary points by smoothness away from zero. Hence $D(\delta j)=c_*\delta^{-4}|j|^{-4}$. Test its positive definite matrix on an $N$ by $N$ by $N$ lattice block with alternating coefficients $(-1)^{j_1+j_2+j_3}$. Divide by $N^3$. Each difference acquires weight $\prod_i(1-|j_i|/N)_+$, tending to one. Absolute summability gives the claim.
+\end{proof}
+The sum is about $0.19571$ after multiplication by $-c_*$. This test is related to the half-shifted lattice in the box approximation problem \cite[proof of Theorem 2 and Theorem 11]{GKM}. A scalar majorant still has to be split into compatible variances.
+
+\bpage{A perturbation on infinitely many spheres}
+\label{sec:perturb}
+The proof of strict improvement is indirect. At the radial trial of \cite{X}, the momentum variance may be reduced so long as it is protected wherever the uncertainty inequality is tight. Those contacts are entire frequency spheres. We shall force a perturbation which is positive on all of them but has negative integral.
+
+Until the gravitational comparison resumes, letters in the construction are local. In particular $d$, $q$, $\Phi$, $P_0$ and $B$ below have no cosmological meaning. Write $k$ for the frequency vector.
+
+Set $\delta=2\pi$, $U=(-2\pi,2\pi)^3$, and
+$S=\{k\in\R^3: |k|=1,2,\ldots\}$. Use the transform
+$\widehat f(k)=\int e^{-ik\cdot x} f(x)\,\dd^3x$. Take $0<16\alpha<2\pi$ and set
+\[
+ w(k)=\int_\alpha^{2\alpha}
+       \left(\frac{\sin(t|k|)}{t|k|}\right)^8\dd t .
+\]
+This is strictly positive and comparable to $(1+|k|)^{-8}$. For large $|k|$ this follows by counting full periods of $\sin^8$ in the integral, and on compact sets by continuity. Its inverse transform is supported in the ball of radius $16\alpha$, since the sinc factor is the transform of uniform probability on the sphere of radius $t$.
+
+\begin{lemma}[A direction of decrease]\label{lem:perturb}
+There are a real signed-permutation invariant $f\in C_c^\infty(U)$ and a number $d>0$ such that $\Phi=\widehat f+d w$ satisfies
+\[
+         \Phi>0\text{ on } S,\qquad \int_{\R^3}\Phi(k)\,\dd^3k<0 .
+\]
+In particular $\Phi$ is positive outside a compact set.
+\end{lemma}
+
+\begin{proof}[Proof, first step]
+Allow arbitrary real $d$. If $\Phi$ is nonnegative on $S$ then $d\ge0$ by rapid decay of $\widehat f$. A perturbation nonnegative there with negative integral would suffice, since adding a sufficiently small positive multiple of $w$ preserves the negative integral. Assume therefore that nonnegativity on $S$ always forces nonnegative integral. This would give a positive formula for integration supported entirely on $S$.
+\end{proof}
+
+\bpage{What a positive formula would imply}
+\begin{proof}[Proof of Lemma~\ref{lem:perturb}, continued]
+Compactify $S$ by a single point at infinity to obtain $Y$. Each restriction $\Phi/w$ extends continuously to $Y$ with value $d$ at that point. On the real vector space of these restrictions define
+\[
+                \mathcal L(\Phi/w)=\int_{\R^3}\Phi(k)\,\dd^3 k .
+\]
+The assumption makes this well defined by applying it with both signs to the difference of two representatives. The domain contains the constant one. Positivity gives norm $\mathcal L(1)$ in the supremum norm. The real Hahn--Banach theorem gives an extension to $C(Y)$ preserving that norm. It is positive since $0\le g\le1$ implies $\mathcal L(1-g)\le\mathcal L(1)$.
+
+Represent the extension by a positive measure on $Y$ using the Riesz representation theorem. On $S$ divide this measure by $w$, and average over signed permutations to obtain a positive measure $\nu$. The point at infinity contributes nothing for $d=0$. Thus
+\begin{equation}\label{eq:quad}
+             \int\widehat f\,\dd\nu=\int\widehat f(k)\,\dd^3k
+                    \qquad(f\in C_c^\infty(U)).
+\end{equation}
+Indeed both integrals see only the group average of $f$, so complex and nonsymmetric tests also follow by linearity.
+
+The measure is bounded on every unit ball by the same constant. Choose a nonnegative Schwartz test $B=|\widehat b|^2$ bounded below by one on the unit ball, with $b$ a smooth bump sufficiently concentrated at zero and suitably normalised. The inverse transform of $B$ is supported in $U$. Translation of $B$ in frequency preserves this support, so \eqref{eq:quad} gives the uniform bound. Covering a sphere of radius $n$ takes $O(n^2)$ such balls, by a maximal separated net and the volume of its unit neighbourhood. Thus $\nu$ is tempered and its mass on that sphere is $O(n^2)$.
+\end{proof}
+In this normalisation \eqref{eq:quad} says that the inverse transform of $\nu$ is the unit point mass at zero throughout the open cube.
+
+\bpage{Why the formula must be rotationally invariant}
+\begin{proof}[Proof of Lemma~\ref{lem:perturb}, harmonic step]
+For a real spherical harmonic $Y_l$ of degree $l>0$ write
+\[
+      b_n=\int_{|k|=n}Y_l(k/n)\,\dd\nu(k).
+\]
+Odd degrees vanish by inversion. For degree two, averaging a traceless quadratic over signed permutations gives zero. Let $l\ge4$ be even. On the open interval $0<r<2\pi$, testing the inverse transform against a radial bump times $Y_l$ gives, in distributions,
+\[
+                 \sum_{n\ge1} b_n j_l(nr)=0 ,
+\]
+where $j_l$ is the spherical Bessel function. Indeed the integral of $e^{inr\omega\cdot u}Y_l(\omega)$ over the unit sphere is $4\pi i^l j_l(nr)Y_l(u)$ by the plane wave expansion. The radial Jacobian is invertible on the open interval. Testing first against a smooth bump justifies summation by rapid decay.
+
+By the Rayleigh differentiation formula \cite{NIST},
+\[
+ j_l(nr)=(-1)^l r^l n^{-l}
+        (r^{-1}\partial_r)^l\frac{\sin(nr)}{nr}.
+\]
+Consequently the continuous periodic function
+\[
+        H_l(r)=\sum_{n\ge1}\frac{b_n}{n^{l+1}}\sin(nr)
+\]
+satisfies $(r^{-1}\partial_r)^l(H_l/r)=0$ there. The series converges absolutely since $b_n=O(n^2)$, and differentiation holds in distributions. Changing variable to $r^2$ gives $H_l(r)=rP(r^2)$ on this interval for a polynomial $P$ of degree at most $l-1$.
+
+This polynomial in $r$ is odd about zero. Since $H_l(2\pi-r)=-H_l(r)$, it is also odd about $\pi$ by polynomial identity. It must therefore be periodic, hence zero. Uniqueness of sine coefficients gives $b_n=0$ at every radius. By density of spherical harmonics in the continuous functions on the sphere, each spherical measure is uniform up to its mass.
+\end{proof}
+
+\bpage{The contradiction and the quantum contact set}
+\begin{proof}[Conclusion of Lemma~\ref{lem:perturb}]
+The inverse transform of $\nu$ is now rotation invariant. Agreement with the point mass on the cube implies agreement on every rotated cube, hence on the ball $|x|<2\pi\sqrt3$ by localisation. Choose a nonzero, nonnegative Schwartz function $B$ as above with inverse transform supported in a ball of radius less than $2\pi(\sqrt3-1)$. Test with
+\[
+                         B(k)\sin^2(\pi|k|).
+\]
+Its inverse transform is smooth and compactly supported in the larger open ball. Indeed $\cos(2\pi|k|)$ is the transform of the time derivative at $2\pi$ of the wave kernel with multiplier $\sin(t|k|)/|k|$. That kernel is supported on the sphere of radius $t$. The test thus integrates equally against $\nu$ and Lebesgue measure. The first integral vanishes and the second is positive, a contradiction.
+\end{proof}
+
+\lead{Where the uncertainty inequality is tight}
+Recall the relaxed radial trial at radius $2\pi$ from \cite{X}, in the notation $x=|k|$,
+\[
+ s(x)=\left(\frac{\sin\pi x}{\pi x}\right)^2,\quad
+ J(x)=2\pi\int_0^\infty\frac{t^4\,\dd t}{(x^2+t^2)\sinh^2(\pi t)},
+ \quad V=x+sJ,\quad W=s/3 ,
+\]
+\[
+               Q_0=(V-W)/(2x^2),\qquad P_0=(V+W)/2 .
+\]
+Use the removable values at zero. We use the support and integral identities established there. Both inverse transforms have range $2\pi$ and the excess energy is $1/(480\pi^2)$. The integrated scalar extremum has a precedent in \cite[Corollary 21(ii)]{CLV}. The essential point now is the exact location of the contacts. For $x>0$,
+\[
+ 4Q_0 P_0-1=\frac{s}{x^2}\left\{2xJ-s(1/9-J^2)\right\}.
+\]
+Equality occurs on $S$. We must exclude any further zeros, including the origin.
+
+\bpage{Lowering the cost without losing positivity}
+\begin{proof}[Proof of the strict upper bound in Theorem~\ref{thm:cubicaldiscount}]
+For $0<x\le1/2$, the estimates of \cite{X} give
+$J\ge(1-6x/5)/(3(1+9x/5))$ and $s\le1-2x^2$. The first follows by bounding $(\pi t/\sinh\pi t)^2$ by $1/(1+81t^2/25)$ in $J(0)-J(x)$, the second by the sine series. Substitution gives
+\[
+ 4Q_0 P_0-1\ge
+ \frac{s(3/5-8x/25+6x^2/5)}{3(1+9x/5)^2}.
+\]
+The limiting lower bound at zero is $1/5$. For $x\ge1/2$, Jensen's inequality gives $J\ge1/(15(x^2+5/7))$ using the moments in \cite{X}. Since $18\pi^2x^3>15(x^2+5/7)$ and $s\le1/(\pi^2 x^2)$, the expression in braces is strictly positive. These checks establish the exact contact set.
+
+Replace $P_0$ by $P_1=P_0+\tau\Phi$ for small $\tau>0$ and keep $Q_0$. The closure of $\{\Phi<0\}$ is compact and disjoint from $S$. The determinant has a uniform positive margin there, and elsewhere it cannot decrease. This proves the pointwise uncertainty inequality and both variances are positive. The inverse supports lie in the closed cube. The change in excess energy is
+\[
+                    \frac{\tau}{2(2\pi)^3}\int\Phi(k)\,\dd^3k<0 .
+\]
+The perturbed pair has finite energy, but its high frequency differences are still only algebraically small. We must regularise before claiming the result for admissible preparations.
+\end{proof}
+
+\lead{Why the argument uses a weighted space}
+Without $w$ the perturbation could be arbitrarily small on distant contact spheres and negative arbitrarily close to them. No fixed positive $\tau$ would follow from checking each sphere separately. The tail of $w$ prevents this failure.
+
+\bpage{Returning the perturbed state to the regular class}
+\begin{proof}[Conclusion of Theorem~\ref{thm:cubicaldiscount}]
+Take a regular radial reference pair of range $2\pi$ from \cite{X}. Scale both it and the perturbed trial by
+\[
+ Q(k)\mapsto qQ(qk),\qquad P(k)\mapsto q^{-1}P(qk),
+ \qquad q=1-\eta/(2\pi),\quad 0<\eta<2\pi.
+\]
+This preserves pointwise uncertainty and puts the supports inside the cube of half-width $2\pi-\eta$. Give the scaled perturbed pair weight $|\widehat b(\eta k)|^2$, where $b$ is a smooth radial nonnegative unit-mass bump of radius $1/2$, and the scaled reference the complementary weight. This is a convex combination at each frequency of positive matrices with the same commutator. The multiplier convolves in space with an autocorrelation of radius $\eta$, so the support condition holds. The rapid decay of the weight restores the vacuum asymptotics to all orders.
+
+After changing variable to $qk$ the two unscaled nonnegative excess spectra dominate the weighted integrand up to the factor $q^{-4}$, bounded for small $\eta$. The energy tends to the perturbed energy by dominated convergence. Thus for small enough $\eta$ it stays strictly below $1/(480\pi^2)$. Multiplication by $(2\pi)^4$ gives the strict upper bound claimed.
+
+Finally scale to any $\delta$ and choose a pair below the target product. Adding a nonnegative multiple of $|\widehat b(\delta k)|^2$ to its momentum variance preserves all conditions and increases the energy linearly without bound. This gives every product strictly above the infimum.
+\end{proof}
+
+\feature{The construction breaks continuous rotation symmetry in the state while preserving it in the mean stress tensor. The signed permutations kill the mean flux and off-diagonal stresses and equate the diagonal pressures. Wave evolution respects those symmetries. Thus the same mean expansion equation applies.}
+The strict improvement is an existence statement. Neither a numerical size for it nor attainment of $C_{\square}$ has been proved.
+
+\bpage{Two gravitational conclusions at the same budget}
+Let $\mathcal L_{\rm cub}(B)$ denote the infimum of feasible periods with signed-permutation invariance on the cover, without a support restriction. Define
+$Z_B=B^{1/4}(\mathcal L_{\rm cub}(B)-2T_B)$. The moving-frontier argument of Theorem~\ref{thm:frontier} applies unchanged to this class. Theorem~\ref{thm:axial} replaces the radial lower bound near contact, Theorem~\ref{thm:loop} is independent of rotations, and the added momentum noise respects cubic symmetry.
+
+\begin{corollary}[Separation of the two frontiers]\label{cor:cubicfront}
+Along any family with $Y_B\to\infty$,
+\[
+ (c_*\kappa)^{1/4}\le\liminf Z_B\le\limsup Z_B
+          \le C_{\square}^{1/4}< C^{1/4}.
+\]
+The radial quantity $B^{1/4}(\mathcal L(B)-2T_B)$ tends to $C^{1/4}$. In particular some periods are feasible under cubic symmetry and impossible under full rotational symmetry at the very same gravitational budget.
+\end{corollary}
+\begin{proof}
+In the equivalent fixed-duration problem at $T_B$ any gap greater than $(C_{\square}/B)^{1/4}$ suffices. This gives the upper bound. Choose feasible gaps approaching the infimum to within $o(B^{-1/4})$ along the family. Their ratio to $T_B$ tends to zero by this upper bound, so Theorem~\ref{thm:axial} applies. The radial limit follows from Theorem~\ref{thm:sandwich}.
+\end{proof}
+
+\lead{Even the sign can change}
+In the notation of \eqref{eq:foldexp}, put
+$P_{\square}=P_0(C_{\square}/C)^{1/4}$. For fixed $q\in(0,1)$ and $d\downarrow0$,
+\[
+ \limsup\frac{\mathcal L_{\rm cub}(B)-L_0}{4\sqrt\sigma}
+        \le q^{-1/4}\big[P_{\square}-F(q)\big].
+\]
+This follows by adding the cube bound to the expansion for $2T_B$. Since $F(q_\circ)=P_0>P_{\square}$, there is an open interval immediately to the right of $q_\circ$ where $P_{\square}<F(q)<P_0$. For each fixed $q$ in that interval and sufficiently small $d$,
+\[
+             \mathcal L_{\rm cub}(B)<L_0<\mathcal L(B).
+\]
+The interval is certified by continuity. Its width is unknown.

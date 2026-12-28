@@ -1,0 +1,76 @@
+\par\smallskip{\footnotesize\color{slate}Cross-sections of two possible supports in units of the gap, at $T=\delta$. The shaded caps mark forbidden image offsets. The dot is available only to the cubic design. Its displacement exceeds the radius of the inscribed ball.}
+\lead{Abstract}
+Can a finite space and its infinite cover agree on every individual past when the field which conceals the difference must also drive the expansion? I work on a regular initial surface with one free conformal scalar and a fixed semiclassical equation. For rotationally invariant cover correlations I obtain a strictly decreasing threshold for the cubic period as a function of the available excess density. Every finite period costs positive energy. Near contact the sharp cost forces a unique limiting excess spectrum with infinite mean scaled frequency. A prescribed bound on that mean raises the cost. The principal distinction is between the symmetry of a state and the symmetry of its gravitational source. A construction invariant under the symmetries of a cube strictly improves on the radial coefficient while preserving an isotropic mean stress. The improvement is proved by existence. Its magnitude and the optimum without rotational symmetry remain unknown.
+\input{cover.inc}
+\input{Setting}
+\input{Frontier}
+\bpage{How to use the two bounds}
+Consider $G=10^{-3}$ and $\lambda=1$ in one consistent system of length units. Keep the same initial scale factor as the ceiling varies. The estimates in Theorem~\ref{thm:sandwich} give the following values, rounded to six decimals. The left endpoint is a necessary lower bound and every length strictly above the right endpoint is sufficient in the radial class. No test decides the whole interval between them here.
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$B$ & $T_B$ & $N$ & Lower estimate & Upper estimate\\\midrule
+1 & 0.999165 & 3 & 2.645569 & 2.755676\\
+10 & 0.991901 & 5 & 2.347772 & 2.409689\\
+100 & 0.936297 & 8 & 2.095215 & 2.112088\\
+1000 & 0.748239 & 12 & 1.626331 & 1.631156\\\bottomrule
+\end{tabular}
+\end{center}
+\fig{budget.pdf}{The left panel uses the parameters of the table. Tapering gives a bound with changes in sample count. The right panel uses the separate small-$d$ normalisation in \eqref{eq:foldexp}. It compares to the extended reference integral, not to the actual past.}
+
+For instance a period of $2.2$ is impossible at the second ceiling and feasible at the third. The extra field energy does two things in this model. It allows a shorter correlation range and it shortens the remaining conformal horizon. Treating the horizon from the second row as an externally fixed clock would solve a different design problem.
+\input{Rigidity}
+\input{Anisotropy}
+\bpage{The three numbers and their proper domains}
+The following constants answer three different lower-bound questions. All use the same energy subtraction. The period is $2T+\delta$.
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}\toprule
+Class or test & Value for $\rho_*\delta^4$\\\midrule
+Axial obstruction, small gap, liminf & $\ge 0.0395615\ldots$\\
+Cube support, lattice test at all gaps & $\ge 0.1957101\ldots$\\
+Radial optimum, small gap, limit & $\pi^2/30=0.3289868\ldots$\\\bottomrule
+\end{tabular}
+\end{center}
+The strict upper inequality of Theorem~\ref{thm:cubicaldiscount} occurs in the middle class. It gives no numerical saving of the size suggested by subtracting the second number from the third. Nor can the middle lower bound be transferred to all cubic states without the support restriction.
+
+\lead{Checking the lattice calculation}
+Put $\vartheta(t)=\sum_{n\in\mathbb Z}(-1)^n e^{-tn^2}$. Since $|j|^{-4}=\int_0^\infty t e^{-t|j|^2}\dd t$ away from zero, absolute summability permits integration of the lattice sum and gives
+\[
+          c_*\int_0^\infty t\,[1-\vartheta(t)^3]\,\dd t .
+\]
+For small $t$ use Poisson summation on the Gaussian to write
+\[
+  \vartheta(t)=2\sqrt{\pi/t}\sum_{n\ge0}\exp[-\pi^2(n+1/2)^2/t].
+\]
+The companion calculation switches expressions at $\pi$. Above $45$ the omitted tail of the integral before the factor $c_*$ has modulus at most $6(46)e^{-45}$, using $0<\vartheta\le1$ there and the alternating-series estimate. Numerical quadratures here illustrate analytic inequalities. They are not interval certificates for the unknown extremum.
+
+\lead{Independent checks}
+The calculation evaluates both the sine products and their closed forms. At $N=1000$ the scaled loss $(N+1)^2(C-S_N)$ is about $9.82003$. The limiting value $\pi^2$ follows from dominated convergence, not a numerical fit.
+
+\bpage{What could still break the conclusion?}
+\lead{The source}
+A homogeneous cubic state has scalar mean pressure. Its stress fluctuations need not be rotationally invariant. If a model couples the expansion or the detector to those fluctuations, the mean equation no longer settles the comparison. The same is true of a different finite curvature counterterm. Our regularity cap controls a rate of expansion. It cannot be used as a substitute for a microscopic validity theorem.
+
+\lead{The experiment}
+The chain in Theorem~\ref{thm:loop} compares norms in one global state. It is not an instruction to send reports around a loop. The theorem would lose its force if the quotient were allowed a different state for each observer. Observers granted only one instrument with a finite bandwidth also have a smaller experiment. Conversely a sensor of a second interacting field could gain information absent from the stipulated algebra.
+
+\lead{The construction}
+The cubic gain relies on a duality argument. Producing explicit covariances with a certified numerical saving is the most immediate problem. The exact infimum could depend on the shape of permitted support, the imposition of purity or the ability to prepare data from a common local dynamical law. The class used here specifies states on a slice. It includes no finite-time preparation machine.
+
+\lead{What remains of the original question}
+The field can drive an expansion that sustains the agreement, and at fixed couplings there is a positive obstruction. Neither answer supplies the topology or dimensions of the observed universe. Even in the chosen equation, reading isotropy of the state off isotropy of the mean stress would give an erroneous limiting price.
+
+\lead{Provenance}
+Albert Tan Sin Hon, 28 December 2026. OpenAI Codex assisted with research, derivations, drafting, graphics, computation and internal adversarial review. Some reviewers also developed the arguments. This working paper has not undergone independent journal review. Historical priority remains open.
+
+\clearpage\begingroup\small
+\begin{thebibliography}{10}
+\bibitem{X} A. Tan Sin Hon. \emph{What Does It Cost to Hide a Universe?} Five Spheres X (2026). \href{https://doi.org/10.5281/zenodo.25705648}{Zenodo 25705648}. The finite-range upper bound and the analytic continuation of the relaxed trial are inputs here.
+\bibitem{V} S. Vemprala. \emph{Pure Hadamard states and the observability of spatial topology}. Hexagon preprint, 27 December 2026. \href{https://hexagonmath.org/pdf/2612.09744v1#page=1}{Hexagon 2612.09744v1}, Theorems 3.1, 4.1, 5.1, Proposition 5.2 and Corollary 5.3. The source is an unrefereed preprint. Its numerical identifier is specific to that platform.
+\bibitem{CLV} E. Carneiro, F. Littmann and J. D. Vaaler. Gaussian subordination for the Beurling--Selberg extremal problem. \emph{Transactions of the American Mathematical Society} 365 (2013), 3493--3534. \pre{1008.4969}, Corollary 21(ii) and (12.12).
+\bibitem{GKM} F. Gon\c{c}alves, M. Kelly and J. Madrid. One-sided band-limited approximations of some radial functions. \pre{1410.3366}, proof of Theorem 2 and Theorem 11.
+\bibitem{KM} I. Khavkine and V. Moretti. Algebraic quantum field theory in curved spacetime and quasifree Hadamard states, an introduction. \pre{1412.5945}, Theorems 2 and 9.
+\bibitem{DFP} C. Dappiaggi, K. Fredenhagen and N. Pinamonti. Stable cosmological models driven by a free quantum scalar field. \pre{0801.2850}, Section II and (6).
+\bibitem{GSU} T. Ghosh, M. Salo and G. Uhlmann. The Calder\'on problem for the fractional Schr\"odinger equation. \emph{Analysis \& PDE} 13 (2020), 455--475. \pre{1609.09248}, Theorem 1.2.
+\bibitem{NIST} National Institute of Standards and Technology. \emph{Digital Library of Mathematical Functions}. \href{https://dlmf.nist.gov/10.49#E14}{Equation 10.49.14}, Rayleigh's formula.
+\end{thebibliography}\endgroup
+

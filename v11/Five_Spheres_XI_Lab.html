@@ -1,0 +1,44 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Can the universe afford this period?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d42;background:#f5f4f0;font:17px/1.55 Georgia,serif}
+main{margin:0 auto;max-width:940px;padding:clamp(15px,4vw,48px)}header,small,label,strong,button,output,footer{font-family:system-ui,sans-serif}
+header,footer{color:var(--a);font-size:13px;font-weight:660;letter-spacing:.09em}header{border-bottom:1px solid #ccd3d3;padding-bottom:16px}h1{font-size:clamp(32px,5vw,48px);line-height:1.13;margin:24px 0 10px}p{margin:10px 0 18px}section{padding:clamp(14px,3vw,25px);background:white;border-radius:12px}
+.controls,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}label,output{font-weight:640;font-size:14px}output{float:right;color:var(--a)}input{display:block;accent-color:var(--a);width:100%;margin:13px 0 8px}
+svg{display:block;margin:12px auto;width:100%;max-width:680px}svg text{font:16px system-ui;fill:#152d42}strong{font-size:24px;color:var(--a);display:block}
+button{background:var(--a);color:white;border:0;font-weight:620;padding:11px 16px;border-radius:5px;cursor:pointer}
+small{display:block;font-size:14px}footer{letter-spacing:0;margin-top:18px}a{color:inherit}button:focus-visible{outline:3px solid #d48c48;outline-offset:2px}
+@media(max-width:580px){.controls,.grid{grid-template-columns:1fr} body{font-size:16px}svg text{font-size:20px}}
+</style>
+<body style="--a:#00635c"><main><header>ATLAS OPEN MATHEMATICS &nbsp; / &nbsp; FIVE SPHERES XI</header><h1>Can the universe afford this period?</h1><p>A larger allowance changes both the field and the horizon. Choose a budget, then move the period through the interval left open by the proof. The test applies to the rotationally invariant cover only.</p>
+<section><div class="controls"><label>Density ceiling B<output id="a0v"></output><input type="range" id="a0" min="1" max="1000" step="1" value="100"></label><label>Cubic period L<output id="a1v"></output><input type="range" id="a1" min="1.45" max="2.9" step="0.001" value="2.105"></label></div><svg id="plot" viewBox="0 0 520 220" role="img" aria-label="Two horizon lengths followed by the additional required clearance. A vertical marker shows the proposed period."></svg>
+<div class="grid" aria-live="polite"><div><small>Necessary lower bound</small><strong id="left"></strong></div><div><small>Sufficient above</small><strong id="right"></strong></div></div><p id="note"></p>
+<button id="reset">Restore example</button></section><p>All quantities use the units of the numerical example with G = 0.001 and λ = 1. The clock is evaluated by composite Simpson quadrature. The band uses the two sine tests and the independent short-shell test. A period strictly above the upper bound is feasible with the finite-range design. The stronger cubic construction has no known numerical discount. This model gives no estimate of the actual size of space.</p>
+<footer>Albert Tan Sin Hon · 28 December 2026 · <a href="https://github.com/Albertito-AI/five-spheres">Source and paper</a> · CC BY 4.0 / MIT</footer></main>
+<script>
+const el=id=>document.getElementById(id), txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>', rect=(x,y,w,h,col)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="2" fill="'+col+'"/>'
+const controls=[...document.querySelectorAll('input')];
+const run=()=>{let args=controls.map(a=>{el(a.id+'v').textContent=a.value;return Number(a.value)});update(...args)}
+controls.forEach(c=>c.oninput=run);el('reset').onclick=()=>{controls.forEach(c=>c.value=c.defaultValue);run()}
+
+const P=Math.PI,C=P*P/30
+function update(B,L){
+ let s=.001/(360*P),K=8*P*.001*B/3,T=0,n=1024;
+ for(let i=0;i<=n;i++){let u=1+K*(i/n)**4;T+=(i==0||i==n?1:i%2?4:2)*Math.sqrt((1+Math.sqrt(1-4*s*u))/(2*u))}
+ T/=3*n;
+ let r=(C/B)**.25,N=1+Math.floor(2*T/r),th=P/(N+1),w=(N+1)/2*Math.tan(th/2)**2,S=0
+ for(let j=1;j<N;j++){
+  const A=p=>((N+1-j)*Math.cos(j*p*th)+Math.sin(j*p*th)/Math.tan(p*th))/(N+1)
+  S+=3/P**2*(w*A(1)+(1-w)*A(2))/j**4
+ }
+ const lo=2*T+r*(Math.max(S,Math.sqrt(3)/P**2)/C)**.25,hi=2*T+r
+ let x=a=>35+450*a/3, line=(a,c)=>rect(x(a)-1,49,2,18,c)+rect(x(a)-1,99,2,15,c)
+ let q=txt(35,27,'Horizon pair and proposed period')+rect(35,70,450,26,'#e4e8e8')+rect(35,70,x(2*T)-35,26,'#276675')+rect(x(2*T),70,x(lo)-x(2*T),26,'#abc9ca')+rect(x(lo),70,Math.max(1,x(hi)-x(lo)),26,'#b44b2f')+line(L,'#192942')
+ for(let j=0;j<=3;j++)q+=txt(x(j)-5,138,j)
+ q+=txt(35,176,'Twice the horizon  '+(2*T).toFixed(5))+txt(35,207,'Sites  '+N+'    ·    Period  '+L.toFixed(3))
+ el('plot').innerHTML=q;el('left').textContent=lo.toFixed(6);el('right').textContent=hi.toFixed(6)
+ el('note').textContent=L<lo-1e-7?'Excluded under the radial assumptions.':L>hi+1e-7?'Feasible. The finite-range construction suffices.':'Undecided by these bounds. The orange interval is enlarged to one pixel if necessary. Values within 0.0000001 of a boundary are reported conservatively.'
+}
+
+run()
+</script></body></html>
