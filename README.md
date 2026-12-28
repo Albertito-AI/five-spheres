@@ -2,6 +2,8 @@
 
 ## Five Spheres IX · How Far Can a Signal Come Home? Cosmic topology, moving observers and primordial correlations
 
+[Zenodo · 10.5281/zenodo.25704376](https://doi.org/10.5281/zenodo.25704376)
+
 **Version 9.0 · 28 December 2026 · Albert Tan Sin Hon · [ORCID](https://orcid.org/0009-0001-8996-7933)**
 
 [26-page working paper](Five_Spheres_IX.pdf) · [Mathematical source](Five_Spheres_IX.tex) · [Offline experiment](Five_Spheres_IX_Lab.html) · [Numerical results](checks.txt)

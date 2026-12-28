@@ -11,6 +11,7 @@ date-released: "2026-12-28"
 url: "https://github.com/Albertito-AI/five-spheres"
 preferred-citation:
   type: report
+  doi: "10.5281/zenodo.25704376"
   title: "How Far Can a Signal Come Home? Cosmic topology, moving observers and primordial correlations"
   authors:
     - family-names: "Tan"
